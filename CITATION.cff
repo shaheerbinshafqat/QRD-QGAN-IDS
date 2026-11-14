@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "QRD-QGAN-IDS: Defending Learning-Based Intrusion Detection Against Hybrid-QGAN Feature-Space Evasion"
+type: software
+license: MIT
+repository-code: "https://github.com/shaheerbinshafqat/QRD-QGAN-IDS"
+authors:
+  - family-names: "Bin Shafqat"
+    given-names: "Shaheer"
+    affiliation: "National University of Computer and Emerging Sciences (FAST-NUCES)"
+  - family-names: "Shafi"
+    given-names: "Qaisar"
+    affiliation: "National University of Computer and Emerging Sciences (FAST-NUCES)"
+preferred-citation:
+  type: article
+  title: "Defending Learning-Based Intrusion Detection Against Hybrid-QGAN Feature-Space Evasion, with a Post-Quantum Provenance Layer"
+  authors:
+    - family-names: "Bin Shafqat"
+      given-names: "Shaheer"
+    - family-names: "Shafi"
+      given-names: "Qaisar"
+  journal: "International Journal of Information Security"
+  status: submitted
+  year: 2026

@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Tampering with the deployed system (seed 42). Metrics show what each change would do if it were loaded; every modification is blocked by the verify-then-load step.}
+\label{tab:tamper_impact}
+\small
+\begin{tabular}{llcccc}
+\hline
+Scenario & Modified & Loaded? & Evasion (\%) & Benign FPR (\%) & Accuracy (\%) \\
+\hline
+Genuine release & none & yes & 9.90 & 12.89 & 94.41 \\
+Model rollback to undefended baselines & 3 model files & blocked & 98.95 & 0.02 & 99.98 \\
+Single model rollback (DNN) & 1 model file & blocked & 24.45 & 2.49 & 98.90 \\
+Override disabled ($\tau$ = 0) & decision config & blocked & 17.20 & 5.37 & 97.65 \\
+Alert flooding ($\tau$ = 0.95) & decision config & blocked & 0.00 & 61.21 & 73.58 \\
+All ensemble weight on weakest model (DNN) & decision config & blocked & 16.80 & 13.16 & 94.29 \\
+Scaler manipulation & scaler (pickle) & blocked & 9.90 & 91.74 & 48.87 \\
+Sign flip of one DNN weight & 1 model file & blocked & 9.90 & 12.89 & 94.41 \\
+\hline
+\end{tabular}
+\par\smallskip{\footnotesize Evasion: QGAN adversarial set of the same generator. FPR and accuracy: cleaned test split.}
+\end{table*}

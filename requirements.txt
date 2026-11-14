@@ -1,0 +1,11 @@
+# Colab provides most of these. Exact versions of the runs: environment_lock.txt in the release archive.
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+matplotlib
+torch
+pennylane
+liboqs-python==0.16.0.2   # R7; builds liboqs 0.16.0 on first run (needs cmake, ninja, gcc)
+cryptography              # R7 (HKDF, AES-256-GCM)

@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering
+\caption{Generator families: fit to benign marginals (KS), share passing the fidelity filter, and coverage of real benign traffic.}
+\label{tab:generators}
+\small
+\begin{tabular}{lccccc}
+\hline
+Generator & Params & Mean KS & Filter pass (\%) & Coverage & Unique samples \\
+\hline
+Hybrid QGAN, 6 layers & 160 & 0.148 $\pm$ 0.002 & 49.9 $\pm$ 2.6 & 0.101 $\pm$ 0.009 & 2000/2000/2000/2000/2000 \\
+Hybrid QGAN, 4 layers & 112 & 0.150 & 51.2 & 0.093 $\pm$ 0.000 & 2000 \\
+Classical GAN (MLP) & 160 & 0.250 $\pm$ 0.009 & 29.9 $\pm$ 4.6 & 0.056 $\pm$ 0.009 & 2000/2000/2000/2000/2000 \\
+VAE & 1368 & 0.559 $\pm$ 0.006 & 100.0 $\pm$ 0.0 & 0.002 $\pm$ 0.000 & 14/588/249/33/1 \\
+\hline
+\end{tabular}
+\par\smallskip{\footnotesize Coverage after Naeem et al. (2020); 1.0 = every real neighbourhood reached. VAE collapsed to few unique samples.}
+\end{table*}

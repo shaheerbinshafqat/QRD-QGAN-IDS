@@ -1,0 +1,18 @@
+# Data and trained artifacts (not versioned; see README and Releases)
+data/
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pkl
+*.enc
+# Private keys must never be committed
+*_secret.bin
+*secret*
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+# OS
+.DS_Store
+Thumbs.db

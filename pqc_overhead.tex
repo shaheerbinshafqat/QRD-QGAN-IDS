@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Overhead of the provenance layer.}
+\label{tab:pqc_overhead}
+\small
+\begin{tabular}{lr}
+\hline
+Operation & Time \\
+\hline
+Build chain (55 artifacts, 323 MiB) & 51.27 s \\
+Verify chain incl. re-hashing every artifact & 2.01 s \\
+Verify signatures, links and head only & 4.6 ms \\
+Load deployed system with / without verification & 52 / 35 ms \\
+Signed decision log, per record (batches of 1,024) & 3.0 $\mu$s \\
+Classifier inference, per flow (3 models) & 206.9 $\mu$s \\
+Encrypt / decrypt deployment bundle (1570 KiB) & 32.0 / 7.4 ms \\
+\hline
+\end{tabular}
+\end{table}
