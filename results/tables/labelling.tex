@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\caption{Effect of the label given to generated samples during retraining (equal-weight ensemble, no temperature).}
+\label{tab:labelling}
+\small
+\begin{tabular}{lcccccc}
+\hline
+Operating point & Label of generated samples & Runs & Benign FPR (\%) & Evasion, same (\%) & Evasion, unseen (\%) & False alarms go to \\
+\hline
+no threshold & nearest centroid (ours) & 5/5 & 3.35 $\pm$ 1.88 & 15.09 $\pm$ 1.70 & 18.04 $\pm$ 2.03 & Botnet \\
+no threshold & Adversarial class & 5/5 & 3.89 $\pm$ 1.59 & 18.78 $\pm$ 3.05 & 22.12 $\pm$ 3.25 & Adversarial \\
+no threshold & binary & 5/5 & 7.58 $\pm$ 4.75 & 15.06 $\pm$ 1.80 & 17.58 $\pm$ 2.23 & Attack \\
+$\tau$ = 0.60 & nearest centroid (ours) & 5/5 & 8.60 $\pm$ 3.58 & 8.90 $\pm$ 1.18 & 10.92 $\pm$ 2.47 & Botnet \\
+$\tau$ = 0.60 & Adversarial class & 5/5 & 12.24 $\pm$ 4.68 & 9.79 $\pm$ 1.46 & 12.22 $\pm$ 2.29 & Adversarial \\
+$\tau$ = 0.60 & binary & 5/5 & 16.71 $\pm$ 10.52 & 8.02 $\pm$ 0.89 & 9.92 $\pm$ 2.22 & Attack \\
+S4's FPR & nearest centroid (ours) & 5/5 & 5.72 $\pm$ 2.77 & 11.33 $\pm$ 2.04 & 13.73 $\pm$ 2.03 & Botnet \\
+S4's FPR & Adversarial class & 5/5 & 5.76 $\pm$ 2.64 & 14.98 $\pm$ 2.55 & 17.81 $\pm$ 1.60 & Adversarial \\
+S4's FPR & binary & 2/5 & 7.77 $\pm$ 3.09 & 14.30 $\pm$ 0.78 & 15.85 $\pm$ 3.96 & Attack \\
+10\% FPR & nearest centroid (ours) & 5/5 & 9.91 $\pm$ 0.13 & 7.73 $\pm$ 3.18 & 9.25 $\pm$ 4.53 & Botnet \\
+10\% FPR & Adversarial class & 5/5 & 9.92 $\pm$ 0.02 & 11.73 $\pm$ 3.50 & 13.98 $\pm$ 4.26 & Adversarial \\
+10\% FPR & binary & 4/5 & 9.79 $\pm$ 0.09 & 11.25 $\pm$ 4.14 & 13.20 $\pm$ 5.52 & Attack \\
+\hline
+\end{tabular}
+\end{table*}
