@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Flows excluded from the data (single-packet; $\le$2 packets without payload) as labelled by the deployed classifier.}
+\label{tab:excluded_flows}
+\small
+\begin{tabular}{lccc}
+\hline
+Flows & True label & Baseline & Full defense \\
+\hline
+no-content & Benign & 100.0 & 86.4 \\
+no-content & Bot & 100.0 & 59.4 \\
+no-content & Brute\_Force\_FTP & 100.0 & 100.0 \\
+no-content & Brute\_Force\_SSH & 99.4 & 7.6 \\
+no-content & Brute\_Force\_Web & 100.0 & 60.0 \\
+no-content & DoS\_HULK & 100.0 & 78.9 \\
+no-content & DoS\_SlowHTTP & 100.0 & 100.0 \\
+no-content & DoS\_Slowloris & 100.0 & 0.4 \\
+single-packet & Benign & 100.0 & 78.0 \\
+single-packet & Botnet & 100.0 & 60.0 \\
+single-packet & BruteForce & 100.0 & 0.3 \\
+single-packet & DDoS & 100.0 & 60.2 \\
+single-packet & DoS & 100.0 & 20.4 \\
+\hline
+\end{tabular}
+\par\smallskip{\footnotesize Their 25-feature vectors coincide across classes; they need a separate count- or rate-based detector.}
+\end{table}

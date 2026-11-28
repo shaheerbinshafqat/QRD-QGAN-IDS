@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\caption{Real attack flows whose 8 controllable features are replaced (500 per class and run).}
+\label{tab:attack_donors}
+\small
+\begin{tabular}{lccccc}
+\hline
+Attack class & 8 features & S0 (\%) & S1 (\%) & S4 (\%) & S4, unseen gen. (\%) \\
+\hline
+Botnet & unmodified & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 \\
+Botnet & copied benign values & 99.40 $\pm$ 0.20 & 19.92 $\pm$ 6.04 & 15.20 $\pm$ 4.42 & 15.07 $\pm$ 1.62 \\
+Botnet & QGAN features & 98.92 $\pm$ 0.33 & 10.32 $\pm$ 4.53 & 6.24 $\pm$ 3.39 & 7.47 $\pm$ 1.28 \\
+BruteForce & unmodified & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 \\
+BruteForce & copied benign values & 61.00 $\pm$ 23.10 & 2.04 $\pm$ 1.35 & 0.24 $\pm$ 0.43 & 0.31 $\pm$ 0.19 \\
+BruteForce & QGAN features & 64.24 $\pm$ 8.54 & 4.68 $\pm$ 4.87 & 0.40 $\pm$ 0.37 & 0.58 $\pm$ 0.17 \\
+DDoS & unmodified & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 \\
+DDoS & copied benign values & 97.16 $\pm$ 0.36 & 17.04 $\pm$ 5.89 & 12.96 $\pm$ 4.09 & 13.40 $\pm$ 1.13 \\
+DDoS & QGAN features & 97.56 $\pm$ 0.61 & 7.68 $\pm$ 2.88 & 4.28 $\pm$ 1.53 & 6.44 $\pm$ 0.55 \\
+DoS & unmodified & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 \\
+DoS & copied benign values & 79.76 $\pm$ 4.48 & 1.40 $\pm$ 2.47 & 0.28 $\pm$ 0.52 & 0.18 $\pm$ 0.10 \\
+DoS & QGAN features & 58.00 $\pm$ 5.09 & 2.84 $\pm$ 2.66 & 0.64 $\pm$ 0.92 & 0.66 $\pm$ 0.41 \\
+\hline
+\end{tabular}
+\end{table*}

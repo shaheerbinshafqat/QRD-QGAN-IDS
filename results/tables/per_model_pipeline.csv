@@ -1,0 +1,19 @@
+,,evasion_same,evasion_same,evasion_unseen,evasion_unseen,benign_FPR,benign_FPR
+,,mean,std,mean,std,mean,std
+model,step,,,,,,
+dnn,Undefended,99.51,0.19,99.53,0.25,0.02,0.01
+dnn,+ Retraining,20.9,3.13,23.85,2.96,6.49,4.84
+dnn,+ Temperature,20.9,3.13,23.85,2.96,6.49,4.84
+dnn,+ Override,16.92,2.81,19.95,2.21,8.06,5.92
+cnn,Undefended,98.99,0.33,99.04,0.09,0.03,0.0
+cnn,+ Retraining,13.69,2.73,17.22,2.88,4.71,2.61
+cnn,+ Temperature,13.69,2.73,17.22,2.88,4.71,2.61
+cnn,+ Override,11.0,2.72,14.46,3.51,7.31,4.93
+lstm,Undefended,97.91,0.45,97.72,0.62,0.08,0.04
+lstm,+ Retraining,27.22,12.08,27.58,12.01,8.13,3.95
+lstm,+ Temperature,27.22,12.08,27.58,12.01,8.13,3.95
+lstm,+ Override,22.99,11.21,23.26,11.24,10.57,4.53
+ensemble,Undefended,99.34,0.1,99.34,0.03,0.03,0.0
+ensemble,+ Retraining,15.09,1.7,18.04,2.03,3.35,1.88
+ensemble,+ Temperature,15.92,2.23,18.94,2.18,3.49,2.01
+ensemble,+ Override,11.15,1.93,13.6,1.72,5.7,2.7

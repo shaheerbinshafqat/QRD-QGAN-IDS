@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Evasion against attacks the defense was not trained on (mean $\pm$ std).}
+\label{tab:generalization}
+\small
+\begin{tabular}{lcc}
+\hline
+Attack & Undefended (\%) & Full defense (\%) \\
+\hline
+QGAN, unseen seeds & 99.34 $\pm$ 0.03 & 13.60 $\pm$ 1.72 \\
+QGAN, 4 layers & 99.33 $\pm$ 0.10 & 11.21 $\pm$ 1.07 \\
+Classical GAN (160 p.) & 98.66 $\pm$ 0.17 & 10.02 $\pm$ 0.31 \\
+Adaptive QGAN & 99.45 $\pm$ 0.15 & 17.83 $\pm$ 4.16 \\
+FGSM (white-box) & 79.72 $\pm$ 16.40 & 28.93 $\pm$ 14.34 \\
+PGD (white-box) & 95.09 $\pm$ 8.00 & 52.21 $\pm$ 9.47 \\
+\hline
+\end{tabular}
+\end{table}

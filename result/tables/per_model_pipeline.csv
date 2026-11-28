@@ -1,5 +1,0 @@
-model,undefended_evasion_pct,retrained_evasion_pct,full_defense_evasion_pct,retrained_benign_fpr_pct
-DNN,99.25,23.63,18.56,7.94
-CNN,98.24,16.48,10.54,5.25
-LSTM,98.37,23.27,18.50,10.01
-Ensemble,98.99,17.84,12.41,4.51

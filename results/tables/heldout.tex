@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\caption{Sessions never used for training: alert rate (\%) on unseen attack tools and false-positive rate on an unseen benign day.}
+\label{tab:heldout}
+\small
+\begin{tabular}{lccccc}
+\hline
+Stage & Benign, unseen day (FPR) & DoS GoldenEye & DoS Slowloris & Web brute force & XSS \\
+\hline
+Baseline & 0.04 $\pm$ 0.00 & 95.89 $\pm$ 1.28 & 0.02 $\pm$ 0.01 & 0.00 $\pm$ 0.00 & 0.00 $\pm$ 0.00 \\
++Retrain & 2.70 $\pm$ 1.46 & 96.05 $\pm$ 2.00 & 0.92 $\pm$ 1.77 & 9.55 $\pm$ 11.74 & 0.51 $\pm$ 0.76 \\
+Full defense & 4.91 $\pm$ 2.32 & 98.21 $\pm$ 1.41 & 14.29 $\pm$ 25.54 & 14.85 $\pm$ 20.75 & 1.20 $\pm$ 1.15 \\
+\hline
+\end{tabular}
+\par\smallskip{\footnotesize DDoS trained on one tool and tested on the other: DDoS LOIC HTTP $\rightarrow$ DDoS HOIC: 0.0\% detected as DDoS; DDoS HOIC $\rightarrow$ DDoS LOIC HTTP: 0.0\% detected as DDoS (gradient-boosted trees).}
+\end{table*}
