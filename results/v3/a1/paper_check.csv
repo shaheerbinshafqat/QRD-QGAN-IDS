@@ -1,0 +1,157 @@
+table,row,col,old,new,feasible,changed
+baseline,DNN,1,99.99 $\pm$ 0.00,99.99 $\pm$ 0.00,,False
+baseline,DNN,2,99.99 $\pm$ 0.00,99.99 $\pm$ 0.00,,False
+baseline,DNN,3,0.025 $\pm$ 0.007,0.025 $\pm$ 0.007,,False
+baseline,DNN,4,100.00 $\pm$ 0.00,100.00 $\pm$ 0.00,,False
+baseline,DNN,5,99.51 $\pm$ 0.19,99.51 $\pm$ 0.19,,False
+baseline,CNN,1,99.98 $\pm$ 0.00,99.98 $\pm$ 0.00,,False
+baseline,CNN,2,99.98 $\pm$ 0.00,99.98 $\pm$ 0.00,,False
+baseline,CNN,3,0.035 $\pm$ 0.003,0.035 $\pm$ 0.003,,False
+baseline,CNN,4,100.00 $\pm$ 0.00,100.00 $\pm$ 0.00,,False
+baseline,CNN,5,98.99 $\pm$ 0.33,98.99 $\pm$ 0.33,,False
+baseline,LSTM,1,99.95 $\pm$ 0.02,99.95 $\pm$ 0.02,,False
+baseline,LSTM,2,99.96 $\pm$ 0.01,99.96 $\pm$ 0.01,,False
+baseline,LSTM,3,0.084 $\pm$ 0.037,0.084 $\pm$ 0.037,,False
+baseline,LSTM,4,100.00 $\pm$ 0.00,100.00 $\pm$ 0.00,,False
+baseline,LSTM,5,97.91 $\pm$ 0.45,97.91 $\pm$ 0.45,,False
+baseline,Ensemble,1,99.98 $\pm$ 0.00,99.98 $\pm$ 0.00,,False
+baseline,Ensemble,2,99.98 $\pm$ 0.00,99.98 $\pm$ 0.00,,False
+baseline,Ensemble,3,0.028 $\pm$ 0.004,0.028 $\pm$ 0.004,,False
+baseline,Ensemble,4,100.00 $\pm$ 0.00,100.00 $\pm$ 0.00,,False
+baseline,Ensemble,5,99.34 $\pm$ 0.10,99.34 $\pm$ 0.10,,False
+nonlearned,QGAN (pipeline trained on it),2,99.34 $\pm$ 0.10,99.34 $\pm$ 0.10,,False
+nonlearned,QGAN (pipeline trained on it),3,15.09 $\pm$ 1.70,15.09 $\pm$ 1.70,,False
+nonlearned,QGAN (pipeline trained on it),4,11.15 $\pm$ 1.93,11.15 $\pm$ 1.93,,False
+nonlearned,QGAN (unseen pipelines),2,99.34 $\pm$ 0.15,99.34 $\pm$ 0.03,,True
+nonlearned,QGAN (unseen pipelines),3,18.04 $\pm$ 1.30,18.04 $\pm$ 2.03,,True
+nonlearned,QGAN (unseen pipelines),4,13.61 $\pm$ 1.10,13.61 $\pm$ 1.72,,True
+nonlearned,(a) independent benign margina,2,99.49 $\pm$ 0.21,99.49 $\pm$ 0.05,,True
+nonlearned,(a) independent benign margina,3,23.66 $\pm$ 0.61,23.66 $\pm$ 3.12,,True
+nonlearned,(a) independent benign margina,4,17.88 $\pm$ 0.75,17.88 $\pm$ 2.01,,True
+nonlearned,(b) another real benign flow,2,99.58 $\pm$ 0.07,99.58 $\pm$ 0.10,,True
+nonlearned,(b) another real benign flow,3,40.75 $\pm$ 1.31,40.75 $\pm$ 1.38,,True
+nonlearned,(b) another real benign flow,4,35.25 $\pm$ 1.24,35.25 $\pm$ 1.75,,True
+nonlearned,(d) unmodified benign flows$^a,2,99.98 $\pm$ 0.02,99.98 $\pm$ 0.01,,True
+nonlearned,(d) unmodified benign flows$^a,3,96.62 $\pm$ 0.24,96.62 $\pm$ 1.96,,True
+nonlearned,(d) unmodified benign flows$^a,4,94.25 $\pm$ 0.21,94.25 $\pm$ 2.81,,True
+generators,"Hybrid QGAN, 6 layers",7,99.27 $\pm$ 0.40,99.34 $\pm$ 0.03,,True
+generators,"Hybrid QGAN, 6 layers",8,13.53 $\pm$ 0.90,13.61 $\pm$ 1.72,,True
+generators,"Hybrid QGAN, 4 layers$^a$",7,99.33,99.33 $\pm$ 0.10,,True
+generators,"Hybrid QGAN, 4 layers$^a$",8,11.21,11.21 $\pm$ 1.07,,True
+generators,Classical GAN $8\to6\to8$,7,98.96 $\pm$ 0.21,98.96 $\pm$ 0.09,,True
+generators,Classical GAN $8\to6\to8$,8,10.62 $\pm$ 1.43,10.62 $\pm$ 1.67,,True
+generators,Classical GAN $8\to8\to8$,7,98.66 $\pm$ 0.17,98.66 $\pm$ 0.17,,False
+generators,Classical GAN $8\to8\to8$,8,10.02 $\pm$ 0.31,10.02 $\pm$ 1.35,,True
+generators,Classical GAN $8\to24\to24\to8,7,98.94 $\pm$ 0.41,98.94 $\pm$ 0.09,,True
+generators,Classical GAN $8\to24\to24\to8,8,12.39 $\pm$ 3.81,12.39 $\pm$ 1.29,,True
+generators,Classical GAN $8\to90\to90\to8,7,98.56 $\pm$ 1.15,98.56 $\pm$ 0.26,,True
+generators,Classical GAN $8\to90\to90\to8,8,10.16 $\pm$ 3.87,10.16 $\pm$ 2.60,,True
+generators,(a) independent benign margina,7,99.49 $\pm$ 0.21,99.49 $\pm$ 0.05,,True
+generators,(a) independent benign margina,8,17.88 $\pm$ 0.75,17.88 $\pm$ 2.01,,True
+generators,(b) another real benign flow,7,99.58 $\pm$ 0.07,99.58 $\pm$ 0.10,,True
+generators,(b) another real benign flow,8,35.25 $\pm$ 1.24,35.25 $\pm$ 1.75,,True
+qvc,Evasion S0 (\%),1,99.27 $\pm$ 0.40,99.34 $\pm$ 0.03,,True
+qvc,Evasion S0 (\%),2,98.66 $\pm$ 0.17,98.66 $\pm$ 0.17,,False
+qvc,Evasion S1 (\%),1,17.87 $\pm$ 0.83,18.04 $\pm$ 2.03,,True
+qvc,Evasion S1 (\%),2,14.23 $\pm$ 0.80,14.23 $\pm$ 1.51,,True
+qvc,Evasion S4 (\%),1,13.53 $\pm$ 0.90,13.61 $\pm$ 1.72,,True
+qvc,Evasion S4 (\%),2,10.02 $\pm$ 0.31,10.02 $\pm$ 1.35,,True
+generalization,"QGAN, unseen runs",1,99.34 $\pm$ 0.03,99.34 $\pm$ 0.03,,False
+generalization,"QGAN, unseen runs",2,18.04 $\pm$ 2.03,18.04 $\pm$ 2.03,,False
+generalization,"QGAN, unseen runs",3,13.60 $\pm$ 1.72,13.61 $\pm$ 1.72,,True
+generalization,"QGAN, 4 layers$^a$",1,99.33,99.33 $\pm$ 0.10,,True
+generalization,"QGAN, 4 layers$^a$",2,15.54,15.54 $\pm$ 1.28,,True
+generalization,"QGAN, 4 layers$^a$",3,11.21,11.21 $\pm$ 1.07,,True
+generalization,Classical GAN (160 p.),1,98.66 $\pm$ 0.17,98.66 $\pm$ 0.17,,False
+generalization,Classical GAN (160 p.),2,14.23 $\pm$ 0.80,14.23 $\pm$ 1.51,,True
+generalization,Classical GAN (160 p.),3,10.02 $\pm$ 0.31,10.02 $\pm$ 1.35,,True
+generalization,Adaptive QGAN,1,99.45 $\pm$ 0.15,99.45 $\pm$ 0.15,,False
+generalization,Adaptive QGAN,2,23.49 $\pm$ 4.37,23.49 $\pm$ 4.37,,False
+generalization,Adaptive QGAN,3,17.83 $\pm$ 4.16,17.83 $\pm$ 4.16,,False
+generalization,"FGSM, white-box",1,79.72 $\pm$ 16.40,79.72 $\pm$ 16.40,,False
+generalization,"FGSM, white-box",2,53.66 $\pm$ 9.53,53.66 $\pm$ 9.53,,False
+generalization,"FGSM, white-box",3,28.93 $\pm$ 14.34,28.93 $\pm$ 14.34,,False
+generalization,"PGD, white-box",1,95.09 $\pm$ 8.00,95.09 $\pm$ 8.00,,False
+generalization,"PGD, white-box",2,63.56 $\pm$ 18.24,63.56 $\pm$ 18.24,,False
+generalization,"PGD, white-box",3,52.21 $\pm$ 9.47,52.21 $\pm$ 9.47,,False
+heldout,"Benign, 27--28 Feb (FPR)",1,0.04 $\pm$ 0.00,0.04 $\pm$ 0.00,,False
+heldout,"Benign, 27--28 Feb (FPR)",2,2.70 $\pm$ 1.46,2.70 $\pm$ 1.46,,False
+heldout,"Benign, 27--28 Feb (FPR)",3,4.91 $\pm$ 2.32,4.91 $\pm$ 2.32,,False
+heldout,DoS-GoldenEye,1,95.89 $\pm$ 1.28,95.89 $\pm$ 1.28,,False
+heldout,DoS-GoldenEye,2,96.05 $\pm$ 2.00,96.05 $\pm$ 2.00,,False
+heldout,DoS-GoldenEye,3,98.21 $\pm$ 1.41,98.21 $\pm$ 1.41,,False
+heldout,DoS-Slowloris,1,0.02 $\pm$ 0.01,0.02 $\pm$ 0.01,,False
+heldout,DoS-Slowloris,2,0.92 $\pm$ 1.77,0.92 $\pm$ 1.77,,False
+heldout,DoS-Slowloris,3,14.29 $\pm$ 25.54,14.29 $\pm$ 25.54,,False
+heldout,Web brute force,1,0.00 $\pm$ 0.00,0.00 $\pm$ 0.00,,False
+heldout,Web brute force,2,9.55 $\pm$ 11.74,9.55 $\pm$ 11.74,,False
+heldout,Web brute force,3,14.85 $\pm$ 20.75,14.85 $\pm$ 20.75,,False
+heldout,Cross-site scripting,1,0.00 $\pm$ 0.00,0.00 $\pm$ 0.00,,False
+heldout,Cross-site scripting,2,0.51 $\pm$ 0.76,0.51 $\pm$ 0.76,,False
+heldout,Cross-site scripting,3,1.20 $\pm$ 1.15,1.20 $\pm$ 1.15,,False
+ablation,S0 Baseline,1,"99.34 [99.22, 99.46]","99.34 [99.22, 99.46]",,False
+ablation,S0 Baseline,2,"99.34 [99.29, 99.38]","99.34 [99.29, 99.38]",,False
+ablation,S0 Baseline,3,"0.03 [0.02, 0.03]","0.03 [0.02, 0.03]",,False
+ablation,S1 +Retraining,1,"15.09 [12.98, 17.20]","15.09 [12.98, 17.20]",,False
+ablation,S1 +Retraining,2,"18.04 [15.52, 20.56]","18.04 [15.52, 20.56]",,False
+ablation,S1 +Retraining,3,"3.35 [1.01, 5.68]","3.35 [1.01, 5.68]",,False
+ablation,S2 +F1 weights,1,"15.08 [13.02, 17.14]","15.08 [13.02, 17.14]",,False
+ablation,S2 +F1 weights,2,"18.02 [15.54, 20.51]","18.02 [15.54, 20.51]",,False
+ablation,S2 +F1 weights,3,"3.34 [1.00, 5.69]","3.34 [1.00, 5.69]",,False
+ablation,S3 +Temperature,1,"15.92 [13.16, 18.68]","15.92 [13.16, 18.68]",,False
+ablation,S3 +Temperature,2,"18.94 [16.23, 21.65]","18.94 [16.23, 21.65]",,False
+ablation,S3 +Temperature,3,"3.49 [1.00, 5.98]","3.49 [1.00, 5.98]",,False
+ablation,S4 +Override,1,"11.15 [8.76, 13.54]","11.15 [8.76, 13.54]",,False
+ablation,S4 +Override,2,"13.60 [11.48, 15.73]","13.61 [11.48, 15.73]",,True
+ablation,S4 +Override,3,"5.70 [2.35, 9.06]","5.70 [2.35, 9.06]",,False
+matched,1\%,1,93.03 $\pm$ 2.22,93.03 $\pm$ 2.22,5,False
+matched,1\%,2,infeasible,infeasible,0,False
+matched,1\%,3,infeasible,infeasible,0,False
+matched,5\%,1,86.10 $\pm$ 5.44,86.10 $\pm$ 5.44,5,False
+matched,5\%,2,13.97 $\pm$ 4.30$^a$,12.20 $\pm$ 1.94,4,True
+matched,5\%,3,14.09 $\pm$ 4.18$^a$,12.40 $\pm$ 2.04,4,True
+matched,10\%,1,82.66 $\pm$ 5.19,82.66 $\pm$ 5.19,5,False
+matched,10\%,2,9.25 $\pm$ 4.53,9.25 $\pm$ 4.53,5,False
+matched,10\%,3,8.92 $\pm$ 4.32,8.92 $\pm$ 4.32,5,False
+matched,S4's FPR (5.7\%),1,84.59 $\pm$ 6.38,84.59 $\pm$ 6.38,5,False
+matched,S4's FPR (5.7\%),2,13.73 $\pm$ 2.03,13.73 $\pm$ 2.03,5,False
+matched,S4's FPR (5.7\%),3,13.61 $\pm$ 1.72,13.61 $\pm$ 1.72,5,False
+tau,"Evasion, same (\%)",1,15.85,15.85,,False
+tau,"Evasion, same (\%)",2,13.31,13.31,,False
+tau,"Evasion, same (\%)",3,11.15,11.15,,False
+tau,"Evasion, same (\%)",4,9.06,9.06,,False
+tau,"Evasion, same (\%)",5,7.35,7.35,,False
+tau,"Evasion, same (\%)",6,5.40,5.40,,False
+tau,"Evasion, same (\%)",7,4.12,4.12,,False
+tau,"Evasion, same (\%)",8,2.95,2.95,,False
+tau,"Evasion, same (\%)",9,1.71,1.71,,False
+tau,"Evasion, unseen (\%)",1,18.86,18.86,,False
+tau,"Evasion, unseen (\%)",2,16.12,16.12,,False
+tau,"Evasion, unseen (\%)",3,13.60,13.61,,True
+tau,"Evasion, unseen (\%)",4,11.11,11.11,,False
+tau,"Evasion, unseen (\%)",5,8.74,8.74,,False
+tau,"Evasion, unseen (\%)",6,6.77,6.77,,False
+tau,"Evasion, unseen (\%)",7,5.12,5.13,,True
+tau,"Evasion, unseen (\%)",8,3.86,3.86,,False
+tau,"Evasion, unseen (\%)",9,2.46,2.47,,True
+tau,Benign FPR (\%),1,3.52,3.52,,False
+tau,Benign FPR (\%),2,4.37,4.37,,False
+tau,Benign FPR (\%),3,5.70,5.70,,False
+tau,Benign FPR (\%),4,9.61,9.61,,False
+tau,Benign FPR (\%),5,12.30,12.30,,False
+tau,Benign FPR (\%),6,15.01,15.01,,False
+tau,Benign FPR (\%),7,20.02,20.02,,False
+tau,Benign FPR (\%),8,27.54,27.54,,False
+tau,Benign FPR (\%),9,36.60,36.60,,False
+baserates,S0 Baseline,1,2.8,2.8,,False
+baserates,S0 Baseline,2,99.97,99.97,,False
+baserates,S0 Baseline,3,97.32,97.32,,False
+baserates,S0 Baseline,4,78.40,78.45,,True
+baserates,S1 +Retraining,1,334.5,334.5,,False
+baserates,S1 +Retraining,2,96.76,96.79,,True
+baserates,S1 +Retraining,3,23.01,25.93,,True
+baserates,S1 +Retraining,4,2.90,3.50,,True
+baserates,S4 Full defense,1,570.4,570.4,,False
+baserates,S4 Full defense,2,94.60,94.65,,True
+baserates,S4 Full defense,3,14.92,16.57,,True
+baserates,S4 Full defense,4,1.72,1.98,,True

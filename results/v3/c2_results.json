@@ -1,0 +1,3520 @@
+{
+ "fold0": {
+  "n": {
+   "train": 630387,
+   "val": 136820,
+   "test": 193069,
+   "test_benign_days": [
+    "2018-02-14",
+    "2018-02-15"
+   ]
+  },
+  "sets": {
+   "QGAN|0": {
+    "generated": 6000,
+    "fidelity_pass_rate": 0.38916666666666666,
+    "n": 2000
+   },
+   "GMM|0": {
+    "generated": 52000,
+    "fidelity_pass_rate": 0.41246153846153844,
+    "n": 736
+   },
+   "QGAN|1": {
+    "generated": 6000,
+    "fidelity_pass_rate": 0.4055,
+    "n": 2000
+   },
+   "GMM|1": {
+    "generated": 52000,
+    "fidelity_pass_rate": 0.4124807692307692,
+    "n": 736
+   }
+  },
+  "models": {
+   "ens": {
+    "clean": {
+     "accuracy": 0.9711812875189699,
+     "macro_F1": 0.9673734975642416,
+     "benign_FPR": 0.009608888888888889,
+     "recall": {
+      "Benign": 0.9903911111111111,
+      "Botnet": 0.8023136486612558,
+      "BruteForce": 0.999363102398981,
+      "DDoS": 0.9908444444444444,
+      "DoS": 0.9986666666666667
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.009386666666666666,
+      "2018-02-15": 0.009831111111111112
+     },
+     "heldout_benign_FPR": 0.00725925925925926,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.21592643609694354,
+     "heldout_alert_DoS_Slowloris": 0.01476676787192934
+    },
+    "alone|1%": {
+     "test_FPR": 0.012391111111111111,
+     "TPR": 0.945725,
+     "TPR_per_class": {
+      "Botnet": 0.8049329457000844,
+      "BruteForce": 0.9992854080320137,
+      "DDoS": 0.9932656909401095,
+      "DoS": 0.9990181201463894
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.011982222222222222,
+      "2018-02-15": 0.0128
+     },
+     "heldout_benign_FPR": 0.008933333333333333,
+     "heldout_Brute_Force_Web": 0.2574626865671642,
+     "heldout_Brute_Force_XSS": 0.0,
+     "heldout_DoS_Golden_Eye": 0.2287703361751238,
+     "heldout_DoS_Slowloris": 0.01476676787192934,
+     "evasion": {
+      "QGAN|0": 0.986,
+      "GMM|0": 0.9864130434782609,
+      "QGAN|1": 0.9835,
+      "GMM|1": 0.9836956521739131
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.010231111111111111,
+     "TPR": 0.9974,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 0.9906617581036186,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.009368888888888888,
+      "2018-02-15": 0.011093333333333334
+     },
+     "heldout_benign_FPR": 0.016,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 0.9836193738133353,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.1105,
+      "GMM|0": 0.20380434782608695,
+      "QGAN|1": 0.121,
+      "GMM|1": 0.20516304347826086
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.05855111111111111,
+     "TPR": 0.9996,
+     "TPR_per_class": {
+      "Botnet": 0.9989683953859139,
+      "BruteForce": 1.0,
+      "DDoS": 0.9996408368501392,
+      "DoS": 0.9999107381951263
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.05559111111111111,
+      "2018-02-15": 0.061511111111111114
+     },
+     "heldout_benign_FPR": 0.03845925925925926,
+     "heldout_Brute_Force_Web": 0.47761194029850745,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 0.965786828487398,
+     "heldout_DoS_Slowloris": 0.017112889870273255,
+     "evasion": {
+      "QGAN|0": 0.877,
+      "GMM|0": 0.8804347826086957,
+      "QGAN|1": 0.8685,
+      "GMM|1": 0.8709239130434783
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.05605333333333333,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.05429333333333333,
+      "2018-02-15": 0.057813333333333335
+     },
+     "heldout_benign_FPR": 0.05795555555555556,
+     "heldout_Brute_Force_Web": 0.9813432835820896,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 0.9999627713041213,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.007,
+      "GMM|0": 0.03804347826086957,
+      "QGAN|1": 0.0075,
+      "GMM|1": 0.03260869565217391
+     }
+    }
+   },
+   "rf|42": {
+    "clean": {
+     "accuracy": 0.9986170747245803,
+     "macro_F1": 0.9985399353111146,
+     "benign_FPR": 0.0,
+     "recall": {
+      "Benign": 1.0,
+      "Botnet": 0.9987872002985353,
+      "BruteForce": 0.9992923359988677,
+      "DDoS": 0.9909333333333333,
+      "DoS": 0.9988
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.0,
+      "2018-02-15": 0.0
+     },
+     "heldout_benign_FPR": 4.4444444444444447e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.0548378690294479,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.006897777777777778,
+     "TPR": 0.999975,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 0.9999102092125348,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.002951111111111111,
+      "2018-02-15": 0.010844444444444445
+     },
+     "heldout_benign_FPR": 0.012518518518518519,
+     "heldout_Brute_Force_Web": 0.0,
+     "heldout_Brute_Force_XSS": 0.008547008547008548,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.562,
+      "GMM|0": 0.6222826086956522,
+      "QGAN|1": 0.5665,
+      "GMM|1": 0.5991847826086957
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.00968,
+     "TPR": 0.998925,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 0.9961389961389961,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.008728888888888888,
+      "2018-02-15": 0.01063111111111111
+     },
+     "heldout_benign_FPR": 0.015644444444444443,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.104,
+      "GMM|0": 0.20380434782608695,
+      "QGAN|1": 0.115,
+      "GMM|1": 0.20516304347826086
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.011555555555555555,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.007324444444444444,
+      "2018-02-15": 0.015786666666666668
+     },
+     "heldout_benign_FPR": 0.018518518518518517,
+     "heldout_Brute_Force_Web": 0.0,
+     "heldout_Brute_Force_XSS": 0.008547008547008548,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.4335,
+      "GMM|0": 0.5271739130434783,
+      "QGAN|1": 0.4405,
+      "GMM|1": 0.5122282608695652
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.04998222222222222,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.04464,
+      "2018-02-15": 0.05532444444444445
+     },
+     "heldout_benign_FPR": 0.059837037037037036,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0045,
+      "GMM|0": 0.036684782608695655,
+      "QGAN|1": 0.0065,
+      "GMM|1": 0.03125
+     }
+    }
+   },
+   "rf_R|42": {
+    "clean": {
+     "accuracy": 0.9985652797704447,
+     "macro_F1": 0.9984740807692288,
+     "benign_FPR": 5.333333333333333e-05,
+     "recall": {
+      "Benign": 0.9999466666666667,
+      "Botnet": 0.9984606773019872,
+      "BruteForce": 0.9992923359988677,
+      "DDoS": 0.9910666666666667,
+      "DoS": 0.9988
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 1.7777777777777777e-05,
+      "2018-02-15": 8.888888888888889e-05
+     },
+     "heldout_benign_FPR": 0.0001037037037037037,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.6331484308104687,
+     "heldout_alert_DoS_Slowloris": 0.0001380071763731714
+    },
+    "alone|1%": {
+     "test_FPR": 0.011146666666666666,
+     "TPR": 0.999975,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 0.9999107381951263
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.011235555555555556,
+      "2018-02-15": 0.011057777777777777
+     },
+     "heldout_benign_FPR": 0.013288888888888888,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.016304347826086956,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.008152173913043478
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.010373333333333333,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.009617777777777777,
+      "2018-02-15": 0.01112888888888889
+     },
+     "heldout_benign_FPR": 0.015748148148148147,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0005,
+      "GMM|0": 0.03804347826086957,
+      "QGAN|1": 0.001,
+      "GMM|1": 0.03125
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.03781333333333333,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.03379555555555556,
+      "2018-02-15": 0.04183111111111111
+     },
+     "heldout_benign_FPR": 0.04103703703703704,
+     "heldout_Brute_Force_Web": 0.7611940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.004076086956521739,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.004076086956521739
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.05207111111111111,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.05043555555555555,
+      "2018-02-15": 0.053706666666666666
+     },
+     "heldout_benign_FPR": 0.05801481481481482,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.004076086956521739,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.004076086956521739
+     }
+    }
+   },
+   "rf|101": {
+    "clean": {
+     "accuracy": 0.9986481516970617,
+     "macro_F1": 0.9985734576310452,
+     "benign_FPR": 0.0,
+     "recall": {
+      "Benign": 1.0,
+      "Botnet": 0.9991137232950835,
+      "BruteForce": 0.9992923359988677,
+      "DDoS": 0.9908888888888889,
+      "DoS": 0.9988
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.0,
+      "2018-02-15": 0.0
+     },
+     "heldout_benign_FPR": 4.4444444444444447e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.07218644130896094,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.007422222222222222,
+     "TPR": 0.999925,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 0.9997306276376043,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.003768888888888889,
+      "2018-02-15": 0.011075555555555556
+     },
+     "heldout_benign_FPR": 0.01205925925925926,
+     "heldout_Brute_Force_Web": 0.0,
+     "heldout_Brute_Force_XSS": 0.03418803418803419,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.5585,
+      "GMM|0": 0.59375,
+      "QGAN|1": 0.5585,
+      "GMM|1": 0.5828804347826086
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.009404444444444444,
+     "TPR": 0.99805,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 0.992996318577714,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.008568888888888888,
+      "2018-02-15": 0.01024
+     },
+     "heldout_benign_FPR": 0.015348148148148149,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.107,
+      "GMM|0": 0.20380434782608695,
+      "QGAN|1": 0.116,
+      "GMM|1": 0.20516304347826086
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.014595555555555556,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.010311111111111111,
+      "2018-02-15": 0.01888
+     },
+     "heldout_benign_FPR": 0.019437037037037037,
+     "heldout_Brute_Force_Web": 0.47761194029850745,
+     "heldout_Brute_Force_XSS": 0.06837606837606838,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.431,
+      "GMM|0": 0.485054347826087,
+      "QGAN|1": 0.4245,
+      "GMM|1": 0.4741847826086957
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.05270222222222222,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.0472,
+      "2018-02-15": 0.05820444444444445
+     },
+     "heldout_benign_FPR": 0.060503703703703705,
+     "heldout_Brute_Force_Web": 0.9776119402985075,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0045,
+      "GMM|0": 0.036684782608695655,
+      "QGAN|1": 0.0065,
+      "GMM|1": 0.03125
+     }
+    }
+   },
+   "rf_R|101": {
+    "clean": {
+     "accuracy": 0.9991453832567632,
+     "macro_F1": 0.999085506935859,
+     "benign_FPR": 5.333333333333333e-05,
+     "recall": {
+      "Benign": 0.9999466666666667,
+      "Botnet": 0.9992536617221756,
+      "BruteForce": 0.9992923359988677,
+      "DDoS": 0.9952888888888889,
+      "DoS": 0.9988
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 1.7777777777777777e-05,
+      "2018-02-15": 8.888888888888889e-05
+     },
+     "heldout_benign_FPR": 0.00013333333333333334,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.7432336845240312,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.010346666666666667,
+     "TPR": 0.999975,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 0.9999107381951263
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.010613333333333334,
+      "2018-02-15": 0.01008
+     },
+     "heldout_benign_FPR": 0.014237037037037038,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.009510869565217392,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.012228260869565218
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.010808888888888889,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.010186666666666667,
+      "2018-02-15": 0.01143111111111111
+     },
+     "heldout_benign_FPR": 0.016074074074074074,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.03804347826086957,
+      "QGAN|1": 0.0005,
+      "GMM|1": 0.02717391304347826
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.03782222222222222,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.03285333333333333,
+      "2018-02-15": 0.04279111111111111
+     },
+     "heldout_benign_FPR": 0.04131851851851852,
+     "heldout_Brute_Force_Web": 0.7611940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.005434782608695652,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.004076086956521739
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.05167111111111111,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.05004444444444445,
+      "2018-02-15": 0.05329777777777778
+     },
+     "heldout_benign_FPR": 0.059081481481481485,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.005434782608695652,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.004076086956521739
+     }
+    }
+   },
+   "rf|202": {
+    "clean": {
+     "accuracy": 0.998632613210821,
+     "macro_F1": 0.9985567899418444,
+     "benign_FPR": 0.0,
+     "recall": {
+      "Benign": 1.0,
+      "Botnet": 0.9989737848679914,
+      "BruteForce": 0.9992923359988677,
+      "DDoS": 0.9908888888888889,
+      "DoS": 0.9988
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.0,
+      "2018-02-15": 0.0
+     },
+     "heldout_benign_FPR": 4.4444444444444447e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.07825471873720263,
+     "heldout_alert_DoS_Slowloris": 0.0001380071763731714
+    },
+    "alone|1%": {
+     "test_FPR": 0.007982222222222222,
+     "TPR": 0.99985,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 0.9994612552752088,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.0038755555555555557,
+      "2018-02-15": 0.012088888888888889
+     },
+     "heldout_benign_FPR": 0.010074074074074074,
+     "heldout_Brute_Force_Web": 0.0,
+     "heldout_Brute_Force_XSS": 0.03418803418803419,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.495,
+      "GMM|0": 0.5366847826086957,
+      "QGAN|1": 0.5135,
+      "GMM|1": 0.532608695652174
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.009404444444444444,
+     "TPR": 0.99745,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 0.9908413396785489,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.008586666666666666,
+      "2018-02-15": 0.010222222222222223
+     },
+     "heldout_benign_FPR": 0.015348148148148149,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.106,
+      "GMM|0": 0.20380434782608695,
+      "QGAN|1": 0.1165,
+      "GMM|1": 0.20516304347826086
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.013093333333333334,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.008497777777777778,
+      "2018-02-15": 0.01768888888888889
+     },
+     "heldout_benign_FPR": 0.017866666666666666,
+     "heldout_Brute_Force_Web": 0.0037313432835820895,
+     "heldout_Brute_Force_XSS": 0.6581196581196581,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.3915,
+      "GMM|0": 0.47146739130434784,
+      "QGAN|1": 0.401,
+      "GMM|1": 0.44565217391304346
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.047253333333333335,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.04195555555555556,
+      "2018-02-15": 0.05255111111111111
+     },
+     "heldout_benign_FPR": 0.05382222222222222,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0045,
+      "GMM|0": 0.036684782608695655,
+      "QGAN|1": 0.0065,
+      "GMM|1": 0.03125
+     }
+    }
+   },
+   "rf_R|202": {
+    "clean": {
+     "accuracy": 0.9985238438071363,
+     "macro_F1": 0.9984372721739586,
+     "benign_FPR": 0.00022222222222222223,
+     "recall": {
+      "Benign": 0.9997777777777778,
+      "Botnet": 0.9990204310103554,
+      "BruteForce": 0.9992923359988677,
+      "DDoS": 0.9910222222222222,
+      "DoS": 0.9988
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.0,
+      "2018-02-15": 0.00044444444444444447
+     },
+     "heldout_benign_FPR": 0.00011851851851851852,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.6034771601950784,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.010497777777777778,
+     "TPR": 0.999975,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 0.9999107381951263
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.010684444444444444,
+      "2018-02-15": 0.010311111111111111
+     },
+     "heldout_benign_FPR": 0.012607407407407407,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.012228260869565218,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.010869565217391304
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.011084444444444444,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.01056,
+      "2018-02-15": 0.011608888888888889
+     },
+     "heldout_benign_FPR": 0.016266666666666665,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0005,
+      "GMM|0": 0.033967391304347824,
+      "QGAN|1": 0.001,
+      "GMM|1": 0.021739130434782608
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.04932444444444444,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.04451555555555556,
+      "2018-02-15": 0.05413333333333333
+     },
+     "heldout_benign_FPR": 0.05921481481481482,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.002717391304347826,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.002717391304347826
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.05105777777777778,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.049617777777777775,
+      "2018-02-15": 0.052497777777777775
+     },
+     "heldout_benign_FPR": 0.05853333333333333,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.005434782608695652,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.005434782608695652
+     }
+    }
+   },
+   "knn": {
+    "alone|1%": {
+     "test_FPR": 0.009884444444444444,
+     "TPR": 0.5616,
+     "TPR_per_class": {
+      "Botnet": 0.2083841320453906,
+      "BruteForce": 1.0,
+      "DDoS": 0.18443027745353327,
+      "DoS": 0.9989288583415157
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.009084444444444444,
+      "2018-02-15": 0.010684444444444444
+     },
+     "heldout_benign_FPR": 0.01645925925925926,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 0.969919213729943,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.098,
+      "GMM|0": 0.19429347826086957,
+      "QGAN|1": 0.109,
+      "GMM|1": 0.19701086956521738
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.05491555555555556,
+     "TPR": 0.651475,
+     "TPR_per_class": {
+      "Botnet": 0.2083841320453906,
+      "BruteForce": 1.0,
+      "DDoS": 0.5061506689413666,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-14": 0.05296,
+      "2018-02-15": 0.05687111111111111
+     },
+     "heldout_benign_FPR": 0.058696296296296295,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0045,
+      "GMM|0": 0.019021739130434784,
+      "QGAN|1": 0.0025,
+      "GMM|1": 0.025815217391304348
+     }
+    }
+   }
+  }
+ },
+ "fold1": {
+  "n": {
+   "train": 630385,
+   "val": 136820,
+   "test": 193071,
+   "test_benign_days": [
+    "2018-02-20",
+    "2018-02-21"
+   ]
+  },
+  "sets": {
+   "QGAN|0": {
+    "generated": 8000,
+    "fidelity_pass_rate": 0.3005,
+    "n": 2000
+   },
+   "GMM|0": {
+    "generated": 52000,
+    "fidelity_pass_rate": 0.3574807692307692,
+    "n": 676
+   },
+   "QGAN|1": {
+    "generated": 8000,
+    "fidelity_pass_rate": 0.30575,
+    "n": 2000
+   },
+   "GMM|1": {
+    "generated": 52000,
+    "fidelity_pass_rate": 0.3574807692307692,
+    "n": 676
+   }
+  },
+  "models": {
+   "ens": {
+    "clean": {
+     "accuracy": 0.9945253300599262,
+     "macro_F1": 0.9944197683883689,
+     "benign_FPR": 0.009164444444444444,
+     "recall": {
+      "Benign": 0.9908355555555556,
+      "Botnet": 0.998833900834927,
+      "BruteForce": 1.0,
+      "DDoS": 0.9999555555555556,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.00887111111111111,
+      "2018-02-21": 0.009457777777777778
+     },
+     "heldout_benign_FPR": 0.007585185185185185,
+     "heldout_alert_Brute_Force_Web": 0.2574626865671642,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.591861807080898,
+     "heldout_alert_DoS_Slowloris": 0.0033121722329561135
+    },
+    "alone|1%": {
+     "test_FPR": 0.013822222222222222,
+     "TPR": 0.99985,
+     "TPR_per_class": {
+      "Botnet": 0.9995315720442196,
+      "BruteForce": 1.0,
+      "DDoS": 0.9999101285162219,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.013457777777777779,
+      "2018-02-21": 0.014186666666666667
+     },
+     "heldout_benign_FPR": 0.010918518518518518,
+     "heldout_Brute_Force_Web": 0.26119402985074625,
+     "heldout_Brute_Force_XSS": 0.0,
+     "heldout_DoS_Golden_Eye": 0.9742005137560031,
+     "heldout_DoS_Slowloris": 0.6295887386144079,
+     "evasion": {
+      "QGAN|0": 0.9935,
+      "GMM|0": 1.0,
+      "QGAN|1": 0.996,
+      "GMM|1": 1.0
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.01168,
+     "TPR": 0.999825,
+     "TPR_per_class": {
+      "Botnet": 0.9993442008619075,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010986666666666667,
+      "2018-02-21": 0.012373333333333333
+     },
+     "heldout_benign_FPR": 0.0144,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 0.9101299281486169,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.1435,
+      "GMM|0": 0.3106508875739645,
+      "QGAN|1": 0.163,
+      "GMM|1": 0.33579881656804733
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.05485333333333333,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.054808888888888886,
+      "2018-02-21": 0.054897777777777775
+     },
+     "heldout_benign_FPR": 0.040325925925925925,
+     "heldout_Brute_Force_Web": 0.48134328358208955,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6911399392768424,
+     "evasion": {
+      "QGAN|0": 0.981,
+      "GMM|0": 0.9970414201183432,
+      "QGAN|1": 0.9875,
+      "GMM|1": 0.9970414201183432
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.060177777777777774,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.05617777777777778,
+      "2018-02-21": 0.06417777777777778
+     },
+     "heldout_benign_FPR": 0.06068148148148148,
+     "heldout_Brute_Force_Web": 0.7649253731343284,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0105,
+      "GMM|0": 0.05621301775147929,
+      "QGAN|1": 0.0075,
+      "GMM|1": 0.060650887573964495
+     }
+    }
+   },
+   "rf|42": {
+    "clean": {
+     "accuracy": 0.9999274878153632,
+     "macro_F1": 0.9999198247838322,
+     "benign_FPR": 8.888888888888888e-06,
+     "recall": {
+      "Benign": 0.9999911111111112,
+      "Botnet": 0.999393628434162,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.0,
+      "2018-02-21": 1.7777777777777777e-05
+     },
+     "heldout_benign_FPR": 7.407407407407407e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.13640594169986225,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.006008888888888889,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.00448,
+      "2018-02-21": 0.007537777777777778
+     },
+     "heldout_benign_FPR": 0.00602962962962963,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.561,
+      "GMM|0": 0.613905325443787,
+      "QGAN|1": 0.577,
+      "GMM|1": 0.6390532544378699
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.011066666666666667,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010115555555555555,
+      "2018-02-21": 0.012017777777777778
+     },
+     "heldout_benign_FPR": 0.014725925925925925,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9829059829059829,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.127,
+      "GMM|0": 0.2943786982248521,
+      "QGAN|1": 0.1465,
+      "GMM|1": 0.3165680473372781
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.012346666666666667,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.01112888888888889,
+      "2018-02-21": 0.013564444444444445
+     },
+     "heldout_benign_FPR": 0.016755555555555555,
+     "heldout_Brute_Force_Web": 0.011194029850746268,
+     "heldout_Brute_Force_XSS": 0.6495726495726496,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.4165,
+      "GMM|0": 0.47928994082840237,
+      "QGAN|1": 0.423,
+      "GMM|1": 0.5281065088757396
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.053066666666666665,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.049244444444444445,
+      "2018-02-21": 0.05688888888888889
+     },
+     "heldout_benign_FPR": 0.06042962962962963,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0095,
+      "GMM|0": 0.047337278106508875,
+      "QGAN|1": 0.0075,
+      "GMM|1": 0.05473372781065089
+     }
+    }
+   },
+   "rf_R|42": {
+    "clean": {
+     "accuracy": 0.9998187195384082,
+     "macro_F1": 0.9998010054106283,
+     "benign_FPR": 0.00013333333333333334,
+     "recall": {
+      "Benign": 0.9998666666666667,
+      "Botnet": 0.9990671206679416,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 7.11111111111111e-05,
+      "2018-02-21": 0.00019555555555555556
+     },
+     "heldout_benign_FPR": 0.0002074074074074074,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.6948363798816127,
+     "heldout_alert_DoS_Slowloris": 0.0001380071763731714
+    },
+    "alone|1%": {
+     "test_FPR": 0.01407111111111111,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010755555555555556,
+      "2018-02-21": 0.01738666666666667
+     },
+     "heldout_benign_FPR": 0.016533333333333334,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.014792899408284023,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.019230769230769232
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.012604444444444444,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.0104,
+      "2018-02-21": 0.014808888888888889
+     },
+     "heldout_benign_FPR": 0.015318518518518518,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0005,
+      "GMM|0": 0.0650887573964497,
+      "QGAN|1": 0.0015,
+      "GMM|1": 0.08431952662721894
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.05653333333333333,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.053582222222222226,
+      "2018-02-21": 0.059484444444444444
+     },
+     "heldout_benign_FPR": 0.05715555555555556,
+     "heldout_Brute_Force_Web": 0.9850746268656716,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.0029585798816568047,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.0029585798816568047
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.06175111111111111,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.05701333333333333,
+      "2018-02-21": 0.06648888888888889
+     },
+     "heldout_benign_FPR": 0.0662962962962963,
+     "heldout_Brute_Force_Web": 0.7276119402985075,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.0029585798816568047,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.004437869822485207
+     }
+    }
+   },
+   "rf|101": {
+    "clean": {
+     "accuracy": 0.9999223083736035,
+     "macro_F1": 0.9999166771208557,
+     "benign_FPR": 0.0,
+     "recall": {
+      "Benign": 1.0,
+      "Botnet": 0.9993003405009562,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.0,
+      "2018-02-21": 0.0
+     },
+     "heldout_benign_FPR": 5.925925925925926e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.06574587692193143,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.004675555555555555,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.004355555555555555,
+      "2018-02-21": 0.004995555555555555
+     },
+     "heldout_benign_FPR": 0.011125925925925926,
+     "heldout_Brute_Force_Web": 0.011194029850746268,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.5315,
+      "GMM|0": 0.6050295857988166,
+      "QGAN|1": 0.561,
+      "GMM|1": 0.6153846153846154
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.011137777777777778,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010311111111111111,
+      "2018-02-21": 0.011964444444444444
+     },
+     "heldout_benign_FPR": 0.014725925925925925,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9829059829059829,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.128,
+      "GMM|0": 0.2958579881656805,
+      "QGAN|1": 0.146,
+      "GMM|1": 0.3136094674556213
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.010826666666666667,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010364444444444445,
+      "2018-02-21": 0.011288888888888888
+     },
+     "heldout_benign_FPR": 0.020474074074074075,
+     "heldout_Brute_Force_Web": 0.011194029850746268,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.3785,
+      "GMM|0": 0.5340236686390533,
+      "QGAN|1": 0.416,
+      "GMM|1": 0.5650887573964497
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.05177777777777778,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.048302222222222226,
+      "2018-02-21": 0.055253333333333335
+     },
+     "heldout_benign_FPR": 0.06463703703703703,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.01,
+      "GMM|0": 0.051775147928994084,
+      "QGAN|1": 0.0075,
+      "GMM|1": 0.05917159763313609
+     }
+    }
+   },
+   "rf_R|101": {
+    "clean": {
+     "accuracy": 0.999844616747207,
+     "macro_F1": 0.9998287901886334,
+     "benign_FPR": 0.00013333333333333334,
+     "recall": {
+      "Benign": 0.9998666666666667,
+      "Botnet": 0.9993003405009562,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 7.11111111111111e-05,
+      "2018-02-21": 0.00019555555555555556
+     },
+     "heldout_benign_FPR": 0.00016296296296296295,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.45668441234503554,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.014275555555555555,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010897777777777777,
+      "2018-02-21": 0.017653333333333333
+     },
+     "heldout_benign_FPR": 0.016933333333333335,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 0.9967238747626671,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.010355029585798817,
+      "QGAN|1": 0.0005,
+      "GMM|1": 0.019230769230769232
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.013395555555555556,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010506666666666666,
+      "2018-02-21": 0.016284444444444445
+     },
+     "heldout_benign_FPR": 0.014948148148148148,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 0.9999627713041213,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0005,
+      "GMM|0": 0.057692307692307696,
+      "QGAN|1": 0.002,
+      "GMM|1": 0.07544378698224852
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.05773333333333333,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.05365333333333333,
+      "2018-02-21": 0.06181333333333333
+     },
+     "heldout_benign_FPR": 0.061955555555555555,
+     "heldout_Brute_Force_Web": 0.9813432835820896,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.0014792899408284023,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.0029585798816568047
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.05936,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.05473777777777778,
+      "2018-02-21": 0.06398222222222222
+     },
+     "heldout_benign_FPR": 0.06557037037037038,
+     "heldout_Brute_Force_Web": 0.7723880597014925,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.0014792899408284023,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.004437869822485207
+     }
+    }
+   },
+   "rf|202": {
+    "clean": {
+     "accuracy": 0.9999378466988827,
+     "macro_F1": 0.9999309363890962,
+     "benign_FPR": 8.888888888888888e-06,
+     "recall": {
+      "Benign": 0.9999911111111112,
+      "Botnet": 0.9994869163673679,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.0,
+      "2018-02-21": 1.7777777777777777e-05
+     },
+     "heldout_benign_FPR": 5.925925925925926e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.07646774133502103,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.0044,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.0041422222222222225,
+      "2018-02-21": 0.004657777777777778
+     },
+     "heldout_benign_FPR": 0.006518518518518518,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.671542920231852,
+     "evasion": {
+      "QGAN|0": 0.5945,
+      "GMM|0": 0.6479289940828402,
+      "QGAN|1": 0.62,
+      "GMM|1": 0.6597633136094675
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.01096,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010008888888888888,
+      "2018-02-21": 0.011911111111111112
+     },
+     "heldout_benign_FPR": 0.01471111111111111,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.1295,
+      "GMM|0": 0.2973372781065089,
+      "QGAN|1": 0.147,
+      "GMM|1": 0.3136094674556213
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.010675555555555556,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010471111111111112,
+      "2018-02-21": 0.01088
+     },
+     "heldout_benign_FPR": 0.014888888888888889,
+     "heldout_Brute_Force_Web": 0.26865671641791045,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.479,
+      "GMM|0": 0.5562130177514792,
+      "QGAN|1": 0.5005,
+      "GMM|1": 0.5665680473372781
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.05173333333333333,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.04856888888888889,
+      "2018-02-21": 0.054897777777777775
+     },
+     "heldout_benign_FPR": 0.05905185185185185,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.009,
+      "GMM|0": 0.05029585798816568,
+      "QGAN|1": 0.007,
+      "GMM|1": 0.057692307692307696
+     }
+    }
+   },
+   "rf_R|202": {
+    "clean": {
+     "accuracy": 0.9998342578636874,
+     "macro_F1": 0.9998152580723355,
+     "benign_FPR": 0.00012444444444444444,
+     "recall": {
+      "Benign": 0.9998755555555555,
+      "Botnet": 0.9991604086011474,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 8.888888888888889e-05,
+      "2018-02-21": 0.00016
+     },
+     "heldout_benign_FPR": 0.00017777777777777779,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.611444101113138,
+     "heldout_alert_DoS_Slowloris": 0.0001380071763731714
+    },
+    "alone|1%": {
+     "test_FPR": 0.014293333333333333,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010524444444444444,
+      "2018-02-21": 0.018062222222222223
+     },
+     "heldout_benign_FPR": 0.017081481481481482,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.014792899408284023,
+      "QGAN|1": 0.0005,
+      "GMM|1": 0.026627218934911243
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.013315555555555556,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010453333333333334,
+      "2018-02-21": 0.016177777777777777
+     },
+     "heldout_benign_FPR": 0.015007407407407407,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.06360946745562131,
+      "QGAN|1": 0.0015,
+      "GMM|1": 0.07396449704142012
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.05643555555555556,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.0528,
+      "2018-02-21": 0.06007111111111111
+     },
+     "heldout_benign_FPR": 0.05877037037037037,
+     "heldout_Brute_Force_Web": 0.9850746268656716,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.0,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.0073964497041420114
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.060853333333333336,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.05580444444444444,
+      "2018-02-21": 0.06590222222222222
+     },
+     "heldout_benign_FPR": 0.0670074074074074,
+     "heldout_Brute_Force_Web": 0.7723880597014925,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.0014792899408284023,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.004437869822485207
+     }
+    }
+   },
+   "knn": {
+    "alone|1%": {
+     "test_FPR": 0.011253333333333334,
+     "TPR": 0.517175,
+     "TPR_per_class": {
+      "Botnet": 0.003372681281618887,
+      "BruteForce": 1.0,
+      "DDoS": 0.2742877684910578,
+      "DoS": 0.9462317411954476
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.010435555555555556,
+      "2018-02-21": 0.01207111111111111
+     },
+     "heldout_benign_FPR": 0.01482962962962963,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 0.91768735341201,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.1275,
+      "GMM|0": 0.2943786982248521,
+      "QGAN|1": 0.1455,
+      "GMM|1": 0.30177514792899407
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.058755555555555554,
+     "TPR": 0.59715,
+     "TPR_per_class": {
+      "Botnet": 0.008338017612891137,
+      "BruteForce": 1.0,
+      "DDoS": 0.5031005661903478,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-20": 0.05488,
+      "2018-02-21": 0.06263111111111111
+     },
+     "heldout_benign_FPR": 0.06365925925925926,
+     "heldout_Brute_Force_Web": 0.5074626865671642,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.003,
+      "GMM|0": 0.034023668639053255,
+      "QGAN|1": 0.0035,
+      "GMM|1": 0.02514792899408284
+     }
+    }
+   }
+  }
+ },
+ "fold2": {
+  "n": {
+   "train": 603530,
+   "val": 136820,
+   "test": 193070,
+   "test_benign_days": [
+    "2018-02-23",
+    "2018-03-02"
+   ]
+  },
+  "sets": {
+   "QGAN|0": {
+    "generated": 8000,
+    "fidelity_pass_rate": 0.278125,
+    "n": 2000
+   },
+   "GMM|0": {
+    "generated": 52000,
+    "fidelity_pass_rate": 0.337,
+    "n": 516
+   },
+   "QGAN|1": {
+    "generated": 8000,
+    "fidelity_pass_rate": 0.273375,
+    "n": 2000
+   },
+   "GMM|1": {
+    "generated": 52000,
+    "fidelity_pass_rate": 0.337,
+    "n": 516
+   }
+  },
+  "models": {
+   "ens": {
+    "clean": {
+     "accuracy": 0.9995752835759051,
+     "macro_F1": 0.9993945575241204,
+     "benign_FPR": 0.0007288888888888888,
+     "recall": {
+      "Benign": 0.9992711111111111,
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.001351111111111111,
+      "2018-03-02": 0.00010666666666666667
+     },
+     "heldout_benign_FPR": 0.00022222222222222223,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.5986002010349577,
+     "heldout_alert_DoS_Slowloris": 0.000690035881865857
+    },
+    "alone|1%": {
+     "test_FPR": 0.009457777777777778,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.012302222222222223,
+      "2018-03-02": 0.006613333333333333
+     },
+     "heldout_benign_FPR": 0.008948148148148148,
+     "heldout_Brute_Force_Web": 0.48134328358208955,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 0.9907672834220618,
+     "heldout_DoS_Slowloris": 0.6614683963566106,
+     "evasion": {
+      "QGAN|0": 0.9555,
+      "GMM|0": 0.9844961240310077,
+      "QGAN|1": 0.961,
+      "GMM|1": 0.9786821705426356
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.01263111111111111,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.014702222222222222,
+      "2018-03-02": 0.01056
+     },
+     "heldout_benign_FPR": 0.015851851851851853,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 0.9999627713041213,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.078,
+      "GMM|0": 0.2248062015503876,
+      "QGAN|1": 0.097,
+      "GMM|1": 0.19186046511627908
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.04784888888888889,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.055786666666666665,
+      "2018-03-02": 0.03991111111111111
+     },
+     "heldout_benign_FPR": 0.045674074074074075,
+     "heldout_Brute_Force_Web": 0.48134328358208955,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.855,
+      "GMM|0": 0.9689922480620154,
+      "QGAN|1": 0.8725,
+      "GMM|1": 0.9534883720930233
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.0512,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.05688888888888889,
+      "2018-03-02": 0.04551111111111111
+     },
+     "heldout_benign_FPR": 0.06157037037037037,
+     "heldout_Brute_Force_Web": 0.9813432835820896,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0015,
+      "GMM|0": 0.05426356589147287,
+      "QGAN|1": 0.003,
+      "GMM|1": 0.06201550387596899
+     }
+    }
+   },
+   "rf|42": {
+    "clean": {
+     "accuracy": 0.9999741026570674,
+     "macro_F1": 0.9999726747519407,
+     "benign_FPR": 4.4444444444444447e-05,
+     "recall": {
+      "Benign": 0.9999555555555556,
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 5.333333333333333e-05,
+      "2018-03-02": 3.555555555555555e-05
+     },
+     "heldout_benign_FPR": 7.407407407407407e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.07367558914411228,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.010266666666666667,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.012835555555555555,
+      "2018-03-02": 0.007697777777777777
+     },
+     "heldout_benign_FPR": 0.01908148148148148,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.4265,
+      "GMM|0": 0.6065891472868217,
+      "QGAN|1": 0.4335,
+      "GMM|1": 0.5465116279069767
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.013502222222222223,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.015662222222222223,
+      "2018-03-02": 0.011342222222222222
+     },
+     "heldout_benign_FPR": 0.020622222222222222,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9829059829059829,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.074,
+      "GMM|0": 0.2131782945736434,
+      "QGAN|1": 0.091,
+      "GMM|1": 0.17635658914728683
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.010266666666666667,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.012835555555555555,
+      "2018-03-02": 0.007697777777777777
+     },
+     "heldout_benign_FPR": 0.01908148148148148,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.4265,
+      "GMM|0": 0.6065891472868217,
+      "QGAN|1": 0.4335,
+      "GMM|1": 0.5465116279069767
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.045635555555555554,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.049724444444444446,
+      "2018-03-02": 0.04154666666666667
+     },
+     "heldout_benign_FPR": 0.06434074074074074,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.001,
+      "GMM|0": 0.05232558139534884,
+      "QGAN|1": 0.0015,
+      "GMM|1": 0.05813953488372093
+     }
+    }
+   },
+   "rf_R|42": {
+    "clean": {
+     "accuracy": 0.9999637437198944,
+     "macro_F1": 0.9999617892934118,
+     "benign_FPR": 6.222222222222222e-05,
+     "recall": {
+      "Benign": 0.9999377777777778,
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 5.333333333333333e-05,
+      "2018-03-02": 7.11111111111111e-05
+     },
+     "heldout_benign_FPR": 0.00011851851851851852,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.427050370425524,
+     "heldout_alert_DoS_Slowloris": 0.0004140215291195142
+    },
+    "alone|1%": {
+     "test_FPR": 0.009715555555555555,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.011253333333333334,
+      "2018-03-02": 0.008177777777777779
+     },
+     "heldout_benign_FPR": 0.01522962962962963,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.025193798449612403,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.02131782945736434
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.013164444444444444,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.015093333333333334,
+      "2018-03-02": 0.011235555555555556
+     },
+     "heldout_benign_FPR": 0.017792592592592592,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.040697674418604654,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.03682170542635659
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.04450666666666667,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.048142222222222225,
+      "2018-03-02": 0.04087111111111111
+     },
+     "heldout_benign_FPR": 0.06466666666666666,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.007751937984496124,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.007751937984496124
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.05010666666666667,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.05397333333333333,
+      "2018-03-02": 0.04624
+     },
+     "heldout_benign_FPR": 0.07078518518518519,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.015503875968992248,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.013565891472868217
+     }
+    }
+   },
+   "rf|101": {
+    "clean": {
+     "accuracy": 0.9999792821256539,
+     "macro_F1": 0.9999780078245497,
+     "benign_FPR": 3.555555555555555e-05,
+     "recall": {
+      "Benign": 0.9999644444444444,
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 5.333333333333333e-05,
+      "2018-03-02": 1.7777777777777777e-05
+     },
+     "heldout_benign_FPR": 7.407407407407407e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.09794869885707903,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.01032888888888889,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.012533333333333334,
+      "2018-03-02": 0.008124444444444445
+     },
+     "heldout_benign_FPR": 0.018681481481481483,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.7777777777777778,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.4145,
+      "GMM|0": 0.5562015503875969,
+      "QGAN|1": 0.4295,
+      "GMM|1": 0.5387596899224806
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.013395555555555556,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.015395555555555555,
+      "2018-03-02": 0.011395555555555556
+     },
+     "heldout_benign_FPR": 0.02128888888888889,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0735,
+      "GMM|0": 0.21705426356589147,
+      "QGAN|1": 0.0885,
+      "GMM|1": 0.1821705426356589
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.01032888888888889,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.012533333333333334,
+      "2018-03-02": 0.008124444444444445
+     },
+     "heldout_benign_FPR": 0.018681481481481483,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.7777777777777778,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.4145,
+      "GMM|0": 0.5562015503875969,
+      "QGAN|1": 0.4295,
+      "GMM|1": 0.5387596899224806
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.04528,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.04904888888888889,
+      "2018-03-02": 0.04151111111111111
+     },
+     "heldout_benign_FPR": 0.06374814814814815,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.001,
+      "GMM|0": 0.050387596899224806,
+      "QGAN|1": 0.002,
+      "GMM|1": 0.05813953488372093
+     }
+    }
+   },
+   "rf_R|101": {
+    "clean": {
+     "accuracy": 0.9999482053141348,
+     "macro_F1": 0.9999453520540381,
+     "benign_FPR": 8.888888888888889e-05,
+     "recall": {
+      "Benign": 0.9999111111111111,
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 5.333333333333333e-05,
+      "2018-03-02": 0.00012444444444444444
+     },
+     "heldout_benign_FPR": 8.888888888888889e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.5374706824019955,
+     "heldout_alert_DoS_Slowloris": 0.001380071763731714
+    },
+    "alone|1%": {
+     "test_FPR": 0.010613333333333334,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.01232,
+      "2018-03-02": 0.008906666666666667
+     },
+     "heldout_benign_FPR": 0.015525925925925926,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.027131782945736434,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.015503875968992248
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.013235555555555556,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.014986666666666667,
+      "2018-03-02": 0.011484444444444445
+     },
+     "heldout_benign_FPR": 0.01725925925925926,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0005,
+      "GMM|0": 0.03682170542635659,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.04263565891472868
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.04486222222222222,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.04768,
+      "2018-03-02": 0.04204444444444445
+     },
+     "heldout_benign_FPR": 0.06026666666666667,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.007751937984496124,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.003875968992248062
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.050284444444444444,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.053955555555555555,
+      "2018-03-02": 0.04661333333333333
+     },
+     "heldout_benign_FPR": 0.06365925925925926,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.01744186046511628,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.011627906976744186
+     }
+    }
+   },
+   "rf|202": {
+    "clean": {
+     "accuracy": 0.9999792821256539,
+     "macro_F1": 0.9999780078245497,
+     "benign_FPR": 3.555555555555555e-05,
+     "recall": {
+      "Benign": 0.9999644444444444,
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 5.333333333333333e-05,
+      "2018-03-02": 1.7777777777777777e-05
+     },
+     "heldout_benign_FPR": 7.407407407407407e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.059416998622538256,
+     "heldout_alert_DoS_Slowloris": 0.0
+    },
+    "alone|1%": {
+     "test_FPR": 0.01096,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.013795555555555556,
+      "2018-03-02": 0.008124444444444445
+     },
+     "heldout_benign_FPR": 0.019733333333333332,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.441,
+      "GMM|0": 0.6162790697674418,
+      "QGAN|1": 0.4575,
+      "GMM|1": 0.5717054263565892
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.013342222222222222,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.01543111111111111,
+      "2018-03-02": 0.011253333333333334
+     },
+     "heldout_benign_FPR": 0.016903703703703702,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9829059829059829,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.074,
+      "GMM|0": 0.2131782945736434,
+      "QGAN|1": 0.089,
+      "GMM|1": 0.17635658914728683
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.01096,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.013795555555555556,
+      "2018-03-02": 0.008124444444444445
+     },
+     "heldout_benign_FPR": 0.019733333333333332,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.441,
+      "GMM|0": 0.6162790697674418,
+      "QGAN|1": 0.4575,
+      "GMM|1": 0.5717054263565892
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.04575111111111111,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.050097777777777776,
+      "2018-03-02": 0.041404444444444445
+     },
+     "heldout_benign_FPR": 0.06407407407407407,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.001,
+      "GMM|0": 0.050387596899224806,
+      "QGAN|1": 0.0015,
+      "GMM|1": 0.05813953488372093
+     }
+    }
+   },
+   "rf_R|202": {
+    "clean": {
+     "accuracy": 0.9999533847827213,
+     "macro_F1": 0.9999509042182719,
+     "benign_FPR": 8e-05,
+     "recall": {
+      "Benign": 0.99992,
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 7.11111111111111e-05,
+      "2018-03-02": 8.888888888888889e-05
+     },
+     "heldout_benign_FPR": 8.888888888888889e-05,
+     "heldout_alert_Brute_Force_Web": 0.0,
+     "heldout_alert_Brute_Force_XSS": 0.0,
+     "heldout_alert_DoS_Golden_Eye": 0.5529950485834482,
+     "heldout_alert_DoS_Slowloris": 0.0001380071763731714
+    },
+    "alone|1%": {
+     "test_FPR": 0.010311111111111111,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.011662222222222221,
+      "2018-03-02": 0.00896
+     },
+     "heldout_benign_FPR": 0.015703703703703702,
+     "heldout_Brute_Force_Web": 0.4626865671641791,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.025193798449612403,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.01744186046511628
+     }
+    },
+    "layered|1%": {
+     "test_FPR": 0.013208888888888888,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.014986666666666667,
+      "2018-03-02": 0.01143111111111111
+     },
+     "heldout_benign_FPR": 0.01797037037037037,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0005,
+      "GMM|0": 0.04263565891472868,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.046511627906976744
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.04546666666666667,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.048426666666666666,
+      "2018-03-02": 0.042506666666666665
+     },
+     "heldout_benign_FPR": 0.06622222222222222,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.009689922480620155,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.009689922480620155
+     }
+    },
+    "layered|5%": {
+     "test_FPR": 0.047884444444444445,
+     "TPR": 1.0,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 1.0,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.05141333333333333,
+      "2018-03-02": 0.04435555555555556
+     },
+     "heldout_benign_FPR": 0.0675111111111111,
+     "heldout_Brute_Force_Web": 0.5074626865671642,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0,
+      "GMM|0": 0.015503875968992248,
+      "QGAN|1": 0.0,
+      "GMM|1": 0.015503875968992248
+     }
+    }
+   },
+   "knn": {
+    "alone|1%": {
+     "test_FPR": 0.011973333333333334,
+     "TPR": 0.813975,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 0.3328236034901502,
+      "DoS": 0.9978598180845372
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.012728888888888889,
+      "2018-03-02": 0.011217777777777778
+     },
+     "heldout_benign_FPR": 0.01700740740740741,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 0.999664941737091,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0625,
+      "GMM|0": 0.1996124031007752,
+      "QGAN|1": 0.0815,
+      "GMM|1": 0.1744186046511628
+     }
+    },
+    "alone|5%": {
+     "test_FPR": 0.05252444444444444,
+     "TPR": 0.86215,
+     "TPR_per_class": {
+      "Botnet": 1.0,
+      "BruteForce": 1.0,
+      "DDoS": 0.5040028784744086,
+      "DoS": 1.0
+     },
+     "FPR_per_test_day": {
+      "2018-02-23": 0.056195555555555554,
+      "2018-03-02": 0.04885333333333333
+     },
+     "heldout_benign_FPR": 0.06367407407407408,
+     "heldout_Brute_Force_Web": 0.5074626865671642,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN|0": 0.0005,
+      "GMM|0": 0.029069767441860465,
+      "QGAN|1": 0.001,
+      "GMM|1": 0.03682170542635659
+     }
+    }
+   }
+  }
+ },
+ "bootstrap": {
+  "ens|alone|1%|test_FPR": {
+   "mean": 0.01189037037037037,
+   "ci95": [
+    0.009547030189969746,
+    0.013753029960469954
+   ],
+   "per_split": [
+    0.012391111111111111,
+    0.013822222222222222,
+    0.009457777777777778
+   ]
+  },
+  "ens|alone|1%|TPR": {
+   "mean": 0.9818583333333333,
+   "ci95": [
+    0.9461433179442748,
+    1.0
+   ],
+   "per_split": [
+    0.945725,
+    0.99985,
+    1.0
+   ]
+  },
+  "ens|alone|1%|evasion_QGAN": {
+   "mean": 0.9792500000000001,
+   "ci95": [
+    0.9587563503673753,
+    0.9945369379367258
+   ],
+   "per_split": [
+    0.98475,
+    0.99475,
+    0.95825
+   ]
+  },
+  "ens|alone|1%|evasion_GMM": {
+   "mean": 0.9888811650376361,
+   "ci95": [
+    0.9798149904613956,
+    1.0
+   ],
+   "per_split": [
+    0.9850543478260869,
+    1.0,
+    0.9815891472868217
+   ]
+  },
+  "ens|alone|5%|test_FPR": {
+   "mean": 0.05375111111111111,
+   "ci95": [
+    0.048147461951547385,
+    0.05846080387876833
+   ],
+   "per_split": [
+    0.05855111111111111,
+    0.05485333333333333,
+    0.04784888888888889
+   ]
+  },
+  "ens|alone|5%|TPR": {
+   "mean": 0.9998666666666667,
+   "ci95": [
+    0.9996115243823042,
+    1.0
+   ],
+   "per_split": [
+    0.9996,
+    1.0,
+    1.0
+   ]
+  },
+  "ens|alone|5%|evasion_QGAN": {
+   "mean": 0.9069166666666666,
+   "ci95": [
+    0.8627569752742754,
+    0.9834258120899697
+   ],
+   "per_split": [
+    0.87275,
+    0.98425,
+    0.86375
+   ]
+  },
+  "ens|alone|5%|evasion_GMM": {
+   "mean": 0.9446536926739831,
+   "ci95": [
+    0.8772652464054569,
+    0.9968606813742243
+   ],
+   "per_split": [
+    0.8756793478260869,
+    0.9970414201183432,
+    0.9612403100775194
+   ]
+  },
+  "ens|layered|1%|test_FPR": {
+   "mean": 0.011514074074074074,
+   "ci95": [
+    0.010337270575206526,
+    0.01260899074234657
+   ],
+   "per_split": [
+    0.010231111111111111,
+    0.01168,
+    0.01263111111111111
+   ]
+  },
+  "ens|layered|1%|TPR": {
+   "mean": 0.9990749999999999,
+   "ci95": [
+    0.9975430600920906,
+    1.0
+   ],
+   "per_split": [
+    0.9974,
+    0.999825,
+    1.0
+   ]
+  },
+  "ens|layered|1%|evasion_QGAN": {
+   "mean": 0.11883333333333335,
+   "ci95": [
+    0.08844046017854941,
+    0.15135561966935152
+   ],
+   "per_split": [
+    0.11575,
+    0.15325,
+    0.0875
+   ]
+  },
+  "ens|layered|1%|evasion_GMM": {
+   "mean": 0.24534729368550443,
+   "ci95": [
+    0.19701587861449774,
+    0.3200909348942353
+   ],
+   "per_split": [
+    0.20448369565217392,
+    0.32322485207100593,
+    0.20833333333333334
+   ]
+  },
+  "ens|layered|5%|test_FPR": {
+   "mean": 0.05581037037037037,
+   "ci95": [
+    0.05162650797985637,
+    0.06014358901221269
+   ],
+   "per_split": [
+    0.05605333333333333,
+    0.060177777777777774,
+    0.0512
+   ]
+  },
+  "ens|layered|5%|TPR": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "per_split": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "ens|layered|5%|evasion_QGAN": {
+   "mean": 0.006166666666666667,
+   "ci95": [
+    0.002333313401851645,
+    0.009231404097271223
+   ],
+   "per_split": [
+    0.00725,
+    0.009,
+    0.00225
+   ]
+  },
+  "ens|layered|5%|evasion_GMM": {
+   "mean": 0.05063252483432152,
+   "ci95": [
+    0.035812453783908516,
+    0.06314736237377032
+   ],
+   "per_split": [
+    0.035326086956521736,
+    0.058431952662721894,
+    0.05813953488372093
+   ]
+  },
+  "rf|alone|1%|test_FPR": {
+   "mean": 0.007660246913580246,
+   "ci95": [
+    0.005037718176908824,
+    0.010431146231016028
+   ],
+   "per_split": [
+    0.007434074074074073,
+    0.005028148148148147,
+    0.010518518518518517
+   ]
+  },
+  "rf|alone|1%|TPR": {
+   "mean": 0.9999722222222222,
+   "ci95": [
+    0.9999168325647781,
+    1.0
+   ],
+   "per_split": [
+    0.9999166666666668,
+    1.0,
+    1.0
+   ]
+  },
+  "rf|alone|1%|evasion_QGAN": {
+   "mean": 0.5167499999999999,
+   "ci95": [
+    0.43543213398562464,
+    0.5735371913130327
+   ],
+   "per_split": [
+    0.5423333333333332,
+    0.5741666666666666,
+    0.43375
+   ]
+  },
+  "rf|alone|1%|evasion_GMM": {
+   "mean": 0.5935834947073961,
+   "ci95": [
+    0.5644473152029876,
+    0.6275211091715024
+   ],
+   "per_split": [
+    0.5778985507246377,
+    0.6301775147928994,
+    0.5726744186046512
+   ]
+  },
+  "rf|alone|5%|test_FPR": {
+   "mean": 0.011627654320987654,
+   "ci95": [
+    0.01052370755934565,
+    0.013003926548616892
+   ],
+   "per_split": [
+    0.01308148148148148,
+    0.011282962962962962,
+    0.010518518518518517
+   ]
+  },
+  "rf|alone|5%|TPR": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "per_split": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "rf|alone|5%|evasion_QGAN": {
+   "mean": 0.42988888888888893,
+   "ci95": [
+    0.41846219979379745,
+    0.44070772875885317
+   ],
+   "per_split": [
+    0.4203333333333334,
+    0.4355833333333333,
+    0.43375
+   ]
+  },
+  "rf|alone|5%|evasion_GMM": {
+   "mean": 0.5322831845567514,
+   "ci95": [
+    0.48647382669205247,
+    0.5713904316291532
+   ],
+   "per_split": [
+    0.4859601449275362,
+    0.5382149901380671,
+    0.5726744186046512
+   ]
+  },
+  "rf|layered|1%|test_FPR": {
+   "mean": 0.011321481481481483,
+   "ci95": [
+    0.00958754726740645,
+    0.013315736414057523
+   ],
+   "per_split": [
+    0.009496296296296298,
+    0.011054814814814816,
+    0.013413333333333333
+   ]
+  },
+  "rf|layered|1%|TPR": {
+   "mean": 0.9993805555555556,
+   "ci95": [
+    0.9981804373221964,
+    1.0
+   ],
+   "per_split": [
+    0.9981416666666666,
+    1.0,
+    1.0
+   ]
+  },
+  "rf|layered|1%|evasion_QGAN": {
+   "mean": 0.10991666666666666,
+   "ci95": [
+    0.08337574978382087,
+    0.1341183918012524
+   ],
+   "per_split": [
+    0.11075,
+    0.1373333333333333,
+    0.08166666666666665
+   ]
+  },
+  "rf|layered|1%|evasion_GMM": {
+   "mean": 0.235364316350112,
+   "ci95": [
+    0.19022356668532478,
+    0.3055949156213966
+   ],
+   "per_split": [
+    0.20448369565217392,
+    0.3052268244575937,
+    0.19638242894056845
+   ]
+  },
+  "rf|layered|5%|test_FPR": {
+   "mean": 0.04924246913580247,
+   "ci95": [
+    0.04567954917033482,
+    0.052108822665965615
+   ],
+   "per_split": [
+    0.04997925925925925,
+    0.05219259259259259,
+    0.04555555555555556
+   ]
+  },
+  "rf|layered|5%|TPR": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "per_split": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "rf|layered|5%|evasion_QGAN": {
+   "mean": 0.005083333333333333,
+   "ci95": [
+    0.0014155463545649206,
+    0.008533803436387427
+   ],
+   "per_split": [
+    0.0055,
+    0.008416666666666666,
+    0.0013333333333333335
+   ]
+  },
+  "rf|layered|5%|evasion_GMM": {
+   "mean": 0.04735164693504509,
+   "ci95": [
+    0.03450169569002372,
+    0.059219218934625235
+   ],
+   "per_split": [
+    0.033967391304347824,
+    0.05350098619329388,
+    0.054586563307493535
+   ]
+  },
+  "rf_R|alone|1%|test_FPR": {
+   "mean": 0.01169679012345679,
+   "ci95": [
+    0.010152223376561544,
+    0.014238592289430488
+   ],
+   "per_split": [
+    0.010663703703703703,
+    0.014213333333333331,
+    0.010213333333333333
+   ]
+  },
+  "rf_R|alone|1%|TPR": {
+   "mean": 0.9999916666666667,
+   "ci95": [
+    0.9999651019600749,
+    1.0
+   ],
+   "per_split": [
+    0.999975,
+    1.0,
+    1.0
+   ]
+  },
+  "rf_R|alone|1%|evasion_QGAN": {
+   "mean": 5.555555555555555e-05,
+   "ci95": [
+    0.0,
+    0.000227118308113083
+   ],
+   "per_split": [
+    0.0,
+    0.00016666666666666666,
+    0.0
+   ]
+  },
+  "rf_R|alone|1%|evasion_GMM": {
+   "mean": 0.01700588943311779,
+   "ci95": [
+    0.011140833083662002,
+    0.02346051767563038
+   ],
+   "per_split": [
+    0.01154891304347826,
+    0.017504930966469427,
+    0.021963824289405683
+   ]
+  },
+  "rf_R|alone|5%|test_FPR": {
+   "mean": 0.04783308641975309,
+   "ci95": [
+    0.04215002042016731,
+    0.056920095766804596
+   ],
+   "per_split": [
+    0.041653333333333334,
+    0.05690074074074073,
+    0.044945185185185185
+   ]
+  },
+  "rf_R|alone|5%|TPR": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "per_split": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "rf_R|alone|5%|evasion_QGAN": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "per_split": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rf_R|alone|5%|evasion_GMM": {
+   "mean": 0.00485338518243745,
+   "ci95": [
+    0.002266846523276795,
+    0.008396617962497273
+   ],
+   "per_split": [
+    0.0038496376811594205,
+    0.0029585798816568047,
+    0.007751937984496124
+   ]
+  },
+  "rf_R|layered|1%|test_FPR": {
+   "mean": 0.01235456790123457,
+   "ci95": [
+    0.010804309009685445,
+    0.013435130094512178
+   ],
+   "per_split": [
+    0.010755555555555556,
+    0.013105185185185187,
+    0.013202962962962961
+   ]
+  },
+  "rf_R|layered|1%|TPR": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "per_split": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "rf_R|layered|1%|evasion_QGAN": {
+   "mean": 0.0005833333333333333,
+   "ci95": [
+    0.00014273149371646978,
+    0.0011425775936437788
+   ],
+   "per_split": [
+    0.0005833333333333333,
+    0.0009999999999999998,
+    0.00016666666666666666
+   ]
+  },
+  "rf_R|layered|1%|evasion_GMM": {
+   "mean": 0.04758109808374256,
+   "ci95": [
+    0.03084786212070079,
+    0.06818260722486127
+   ],
+   "per_split": [
+    0.03170289855072463,
+    0.07001972386587771,
+    0.04102067183462532
+   ]
+  },
+  "rf_R|layered|5%|test_FPR": {
+   "mean": 0.05389333333333333,
+   "ci95": [
+    0.04941587935468035,
+    0.060406383145364416
+   ],
+   "per_split": [
+    0.0516,
+    0.06065481481481481,
+    0.04942518518518519
+   ]
+  },
+  "rf_R|layered|5%|TPR": {
+   "mean": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "per_split": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "rf_R|layered|5%|evasion_QGAN": {
+   "mean": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "per_split": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rf_R|layered|5%|evasion_GMM": {
+   "mean": 0.007606148041562601,
+   "ci95": [
+    0.002585966924282142,
+    0.014305851848487578
+   ],
+   "per_split": [
+    0.004755434782608696,
+    0.003205128205128205,
+    0.014857881136950904
+   ]
+  },
+  "knn|alone|1%|test_FPR": {
+   "mean": 0.011037037037037038,
+   "ci95": [
+    0.009924099417478958,
+    0.012034102492748087
+   ],
+   "per_split": [
+    0.009884444444444444,
+    0.011253333333333334,
+    0.011973333333333334
+   ]
+  },
+  "knn|alone|1%|TPR": {
+   "mean": 0.6309166666666667,
+   "ci95": [
+    0.517638823163252,
+    0.8137566921139842
+   ],
+   "per_split": [
+    0.5616,
+    0.517175,
+    0.813975
+   ]
+  },
+  "knn|alone|1%|evasion_QGAN": {
+   "mean": 0.104,
+   "ci95": [
+    0.0723599673260246,
+    0.13391158924042587
+   ],
+   "per_split": [
+    0.1035,
+    0.1365,
+    0.072
+   ]
+  },
+  "knn|alone|1%|evasion_GMM": {
+   "mean": 0.22691486695531185,
+   "ci95": [
+    0.18127191015481728,
+    0.2926922623517854
+   ],
+   "per_split": [
+    0.1956521739130435,
+    0.2980769230769231,
+    0.187015503875969
+   ]
+  },
+  "knn|alone|5%|test_FPR": {
+   "mean": 0.055398518518518514,
+   "ci95": [
+    0.05258248442476882,
+    0.05842929774360029
+   ],
+   "per_split": [
+    0.05491555555555556,
+    0.058755555555555554,
+    0.05252444444444444
+   ]
+  },
+  "knn|alone|5%|TPR": {
+   "mean": 0.7035916666666667,
+   "ci95": [
+    0.5975469866684369,
+    0.8615831918601028
+   ],
+   "per_split": [
+    0.651475,
+    0.59715,
+    0.86215
+   ]
+  },
+  "knn|alone|5%|evasion_QGAN": {
+   "mean": 0.0025,
+   "ci95": [
+    0.0008027926703586068,
+    0.004142481804856351
+   ],
+   "per_split": [
+    0.0035,
+    0.00325,
+    0.00075
+   ]
+  },
+  "knn|alone|5%|evasion_GMM": {
+   "mean": 0.02831667117051538,
+   "ci95": [
+    0.021145715202661383,
+    0.035858551330112995
+   ],
+   "per_split": [
+    0.022418478260869564,
+    0.029585798816568046,
+    0.03294573643410853
+   ]
+  }
+ }
+}
