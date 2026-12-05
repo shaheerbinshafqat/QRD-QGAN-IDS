@@ -40,6 +40,7 @@ notebooks/audit/    R0, R0b, R0c: audit of the original data that found the time
 notebooks/v2/       P1–P2: rebuilt, session-balanced data; R2–R12: all experiments of the paper; R6: figures and tables
 notebooks/v3/       third review round: A1–A3, B1–B5, C1–C2 (see "Third review round" below); Z: hash manifest and split IDs
 results/v3/         result files of the v3 notebooks (JSON / CSV)
+results/v3/release/ hash manifest (SHA3-256 of all 675 artifacts), split flow IDs, per-split feature lists
 results/figures/    paper figures (v1.8)
 results/tables/     LaTeX tables and CSVs used in the paper (v1.8)
 tools/              package_release_assets.ipynb: builds the archive of trained artifacts
@@ -100,8 +101,8 @@ Running order: A1–A3 and B1 need the `v2` runs; B1b before B3; B3 before B2 an
 ## Code and artifact availability
 
 The repository is private during review; code and artifacts are available on reasonable request.
-- **Data:** the raw data are public (BCCC-CSE-CIC-IDS2018). The flow IDs of every split (`split_ids_random.csv.gz`, `split_ids_grouped.csv.gz`) rebuild the exact data used.
-- **Withheld artifacts:** trained generators, adversarial attack sets and trained models are not redistributed (dual use). Their SHA3-256 hashes are listed in `hash_manifest.csv`, so files shared on request can be checked against the ones used in the paper. Re-running the notebooks recreates them; retrained models reproduce the reported results within run-to-run variation, not bit for bit (GPU non-determinism).
+- **Data:** the raw data are public (BCCC-CSE-CIC-IDS2018). The flow IDs of every split ([`results/v3/release/split_ids_random.csv.gz`](results/v3/release/), `split_ids_grouped.csv.gz`) rebuild the exact data used; the features chosen inside each grouped split are in `grouped_split_<k>_features.json`.
+- **Artifacts:** trained generators, adversarial attack sets and trained models are not redistributed (dual use). Every artifact used for the paper (675 files) is listed with its SHA3-256 hash in [`results/v3/release/hash_manifest.csv`](results/v3/release/hash_manifest.csv). The same files are frozen in one archive (`pass3_v1.9_artifacts.tar`); requests are served from that archive, so later work cannot change what is shared, and every file can be checked against the manifest (cell 3 of `v3/Z_Hash_Manifest_Split_IDs`). Re-running the notebooks recreates them; retrained models reproduce the reported results within run-to-run variation, not bit for bit (GPU non-determinism).
 - **Never included:** private signing keys.
 
 ## Reproducing
