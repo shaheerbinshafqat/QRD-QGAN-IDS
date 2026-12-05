@@ -1,0 +1,6 @@
+measure,qgan,classical,p
+evasion S0 (paired over pipelines),99.34 $\pm$ 0.03,98.66 $\pm$ 0.17,0.0006397485989538657
+evasion S1 (paired over pipelines),18.04 $\pm$ 2.03,14.23 $\pm$ 1.51,0.0017500335238521737
+evasion S4 (paired over pipelines),13.61 $\pm$ 1.72,10.02 $\pm$ 1.35,0.00020699325546987617
+mean_KS (Welch over generators),0.138 $\pm$ 0.010,0.248 $\pm$ 0.005,3.1210050858366297e-07
+fidelity_pass_rate (Welch over generators),57.1 $\pm$ 2.1,52.0 $\pm$ 2.0,0.00414038095556235

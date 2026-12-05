@@ -1,0 +1,20 @@
+{
+  "S1": {
+    "mean": 18.04,
+    "crossed_boot_ci": [
+      16.28,
+      20.08
+    ],
+    "sd_between_pipelines": 2.03032478928865,
+    "sd_between_generators": 1.3031931936593282
+  },
+  "S4": {
+    "mean": 13.605,
+    "crossed_boot_ci": [
+      12.12,
+      15.5
+    ],
+    "sd_between_pipelines": 1.7151576093758847,
+    "sd_between_generators": 1.1044158523853236
+  }
+}

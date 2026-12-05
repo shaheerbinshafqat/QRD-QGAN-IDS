@@ -38,6 +38,9 @@ setup/              helper modules: copy these to the Drive project root
 notebooks/pipeline/ 01–03: raw data → original pools → feature selection (defines the 25 + 8 features)
 notebooks/audit/    R0, R0b, R0c: audit of the original data that found the timestamp artifact (paper Sect. 4.2)
 notebooks/v2/       P1–P2: rebuilt, session-balanced data; R2–R12: all experiments of the paper; R6: figures and tables
+notebooks/v3/       third review round: A1–A3, B1–B5, C1–C2 (see "Third review round" below); Z: hash manifest and split IDs
+results/v3/         result files of the v3 notebooks (JSON / CSV)
+results/v3/release/ hash manifest (SHA3-256 of all 675 artifacts), split flow IDs, per-split feature lists
 results/figures/    paper figures (v1.8)
 results/tables/     LaTeX tables and CSVs used in the paper (v1.8)
 tools/              package_release_assets.ipynb: builds the archive of trained artifacts
@@ -72,6 +75,35 @@ All notebooks run on Google Colab with Google Drive mounted. The project root is
 | 14 | `v2/R12_Labelling` | Retraining with an Adversarial class and with binary labels; matched-FPR comparison | T4 GPU, 1.5–2 h, resumable |
 | 15 | `v2/R7_PQC_Provenance` | Signed hash chain, verify-then-load, tampering tests, signed decision log, encrypted bundle, costs | CPU; first run builds liboqs (15–20 min, cached) |
 | 16 | `v2/R6_Figures_Tables` | All paper figures and LaTeX tables into `revision2/r6/` | CPU, about 3 min |
+
+## Third review round (v3 notebooks)
+
+These notebooks answer the third review. They reuse the `v2` data and runs and write to `QRD_QGAN_IDS/revision2/v3/<name>/`; each result file is copied to [`results/v3/`](results/v3/). All are restart-safe.
+
+| Notebook | Review comments | What it does | Hardware, time | Output |
+|---|---|---|---|---|
+| `v3/A1_Canonical_Results` | 12, 13 | One aggregation rule (pipeline run as unit; generator run for generator metrics), recomputes every table cell, consistency check against the paper | CPU, ~2 min | `a1/` |
+| `v3/A2_Duplicate_Check` | 4 | Exact and near-duplicate flows across splits; results on the near-duplicate-free test set; split IDs | CPU, ~15 min | `a2_results.json` |
+| `v3/A3_OperatingPoints_Constraints` | 1, 11 | Continuous score, matched false-positive rates, feature constraints derived from real flows, repair (projection) | T4, ~30 min | `a3_results.json` |
+| `v3/B1_OOD_Baselines_Constraints` | 2 | Benign-only detectors (k-NN, isolation forest, …) at equal false-positive rate | T4, ~45 min | `b1_results.json` |
+| `v3/B1b_Layered_Defense` | 2, 10 | Classifier + k-NN layered defense, mimicry, PGD against the layered defense, cost | T4, ~60 min | `b1b_results.json` |
+| `v3/B3_Constructions_BlackBox` | 10 | Other attack constructions (no filter, matched donor, other feature sets) and score-based black-box search | T4, 60–90 min | `b3_results.json` |
+| `v3/B2_Generator_Baselines` | 8, 9 | Tuned classical GAN (18 settings), Gaussian mixture, copula, TVAE, CTGAN; quality, cost, evasion | T4, 70–100 min | `b2_results.json` |
+| `v3/B4_Tabular_Baselines` | 15 | Gradient-boosted trees, random forest, tuned MLP (tuned on validation), plain and retrained, alone and layered | T4, 1.5–2.5 h | `b4_results.json` |
+| `v3/B4b_RF_Checks` | 15, 1 | Fixed k-NN share, benign–benign splices, black-box search against the random forest | T4, 45–75 min | `b4b_results.json` |
+| `v3/B5_Leave_One_Tool_Out` | 5, 3 | Leave-one-tool-out folds (8 tools) for HGB and the ensemble, with and without the k-NN layer | T4, 1.5–2 h | `b5_results.json` |
+| `v3/C1_Grouped_Splits_Features_QGAN` | 3, 7, 14 | 3 grouped splits (benign by capture day, attacks by time block with buffers), feature selection inside each split, one QGAN per split | CPU, ~5 h (2 sessions) | `revision2/v3/c/` |
+| `v3/C2_Grouped_Pipeline` | 3, 7, 14 | Full pipeline on the grouped splits, QGAN and Gaussian-mixture attacks, hierarchical bootstrap | T4, ~1 h | `c2_results.json` |
+| `v3/Z_Hash_Manifest_Split_IDs` | 19 | SHA3-256 manifest of all artifacts, split identifiers, verification cell | CPU, 10–20 min | `revision2/v3/release/` |
+
+Running order: A1–A3 and B1 need the `v2` runs; B1b before B3; B3 before B2 and B4 (they reuse its k-NN cache); B4 before B4b and B5; C1 before C2.
+
+## Code and artifact availability
+
+The repository is private during review; code and artifacts are available on reasonable request.
+- **Data:** the raw data are public (BCCC-CSE-CIC-IDS2018). The flow IDs of every split ([`results/v3/release/split_ids_random.csv.gz`](results/v3/release/), `split_ids_grouped.csv.gz`) rebuild the exact data used; the features chosen inside each grouped split are in `grouped_split_<k>_features.json`.
+- **Artifacts:** trained generators, adversarial attack sets and trained models are not redistributed (dual use). Every artifact used for the paper (675 files) is listed with its SHA3-256 hash in [`results/v3/release/hash_manifest.csv`](results/v3/release/hash_manifest.csv). The same files are frozen in one archive (`pass3_v1.9_artifacts.tar`); requests are served from that archive, so later work cannot change what is shared, and every file can be checked against the manifest (cell 3 of `v3/Z_Hash_Manifest_Split_IDs`). Re-running the notebooks recreates them; retrained models reproduce the reported results within run-to-run variation, not bit for bit (GPU non-determinism).
+- **Never included:** private signing keys.
 
 ## Reproducing
 

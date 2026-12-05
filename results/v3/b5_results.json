@@ -1,0 +1,669 @@
+{
+ "tools": {
+  "Botnet": {
+   "Bot": 142926
+  },
+  "BruteForce": {
+   "Brute_Force_SSH": 94207,
+   "Brute_Force_Web": 268,
+   "Brute_Force_XSS": 117
+  },
+  "DDoS": {
+   "DDoS_HOIC": 75000,
+   "DDoS_LOIC_HTTP": 75000
+  },
+  "DoS": {
+   "DoS_Golden_Eye": 26861,
+   "DoS_HULK": 150000,
+   "DoS_Slowloris": 7246
+  }
+ },
+ "folds": [
+  "BruteForce|Brute_Force_SSH",
+  "BruteForce|Brute_Force_Web",
+  "BruteForce|Brute_Force_XSS",
+  "DDoS|DDoS_HOIC",
+  "DDoS|DDoS_LOIC_HTTP",
+  "DoS|DoS_Golden_Eye",
+  "DoS|DoS_HULK",
+  "DoS|DoS_Slowloris"
+ ],
+ "hgb_cfg": {
+  "max_leaf_nodes": 31,
+  "class_weight": "balanced"
+ },
+ "fold": {
+  "BruteForce|Brute_Force_SSH": {
+   "hgb": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.0,
+    "correct_class": 0.0,
+    "predicted_as": {
+     "Benign": 1.0,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.7999242182773522,
+     "benign_FPR": 0.00044444444444444447,
+     "recall_other_tools_same_class": {}
+    },
+    "score|1%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.010296296296296296
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 1.0,
+     "test_FPR": 0.009807407407407407,
+     "knn_only_alert_rate": 1.0
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.04906666666666667
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 1.0,
+     "test_FPR": 0.04853333333333333,
+     "knn_only_alert_rate": 1.0
+    }
+   },
+   "ensemble": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.0,
+    "correct_class": 0.0,
+    "predicted_as": {
+     "Benign": 1.0,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.7990789102266594,
+     "benign_FPR": 0.0022222222222222222,
+     "recall_other_tools_same_class": {}
+    },
+    "score|1%": {
+     "alert_rate": 0.99445,
+     "test_FPR": 0.010607407407407407
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 1.0,
+     "test_FPR": 0.010311111111111111,
+     "knn_only_alert_rate": 1.0
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.04831111111111111
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 1.0,
+     "test_FPR": 0.04900740740740741,
+     "knn_only_alert_rate": 1.0
+    }
+   }
+  },
+  "BruteForce|Brute_Force_Web": {
+   "hgb": {
+    "n_tool_flows": 268,
+    "alert_rate": 0.44402985074626866,
+    "correct_class": 0.44402985074626866,
+    "predicted_as": {
+     "Benign": 0.5559701492537313,
+     "Botnet": 0.0,
+     "BruteForce": 0.44402985074626866,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9999822230122841,
+     "benign_FPR": 4.4444444444444447e-05,
+     "recall_other_tools_same_class": {
+      "Brute_Force_SSH": 1.0
+     }
+    },
+    "score|1%": {
+     "alert_rate": 0.75,
+     "test_FPR": 0.009762962962962963
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.48880597014925375,
+     "test_FPR": 0.010237037037037038,
+     "knn_only_alert_rate": 0.48880597014925375
+    },
+    "score|5%": {
+     "alert_rate": 0.9738805970149254,
+     "test_FPR": 0.0498962962962963
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 0.9813432835820896,
+     "test_FPR": 0.04847407407407407,
+     "knn_only_alert_rate": 0.5074626865671642
+    }
+   },
+   "ensemble": {
+    "n_tool_flows": 268,
+    "alert_rate": 0.0,
+    "correct_class": 0.0,
+    "predicted_as": {
+     "Benign": 1.0,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9990245049685338,
+     "benign_FPR": 0.0022814814814814816,
+     "recall_other_tools_same_class": {
+      "Brute_Force_SSH": 0.9998584671997736
+     }
+    },
+    "score|1%": {
+     "alert_rate": 0.4925373134328358,
+     "test_FPR": 0.010518518518518519
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.48880597014925375,
+     "test_FPR": 0.010355555555555555,
+     "knn_only_alert_rate": 0.48880597014925375
+    },
+    "score|5%": {
+     "alert_rate": 0.5,
+     "test_FPR": 0.04968888888888889
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 0.5074626865671642,
+     "test_FPR": 0.049777777777777775,
+     "knn_only_alert_rate": 0.5074626865671642
+    }
+   }
+  },
+  "BruteForce|Brute_Force_XSS": {
+   "hgb": {
+    "n_tool_flows": 117,
+    "alert_rate": 0.0,
+    "correct_class": 0.0,
+    "predicted_as": {
+     "Benign": 1.0,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.999538075710278,
+     "benign_FPR": 0.0011555555555555555,
+     "recall_other_tools_same_class": {
+      "Brute_Force_SSH": 1.0
+     }
+    },
+    "score|1%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.010074074074074074
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.9572649572649573,
+     "test_FPR": 0.010192592592592593,
+     "knn_only_alert_rate": 0.9572649572649573
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.04900740740740741
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 1.0,
+     "test_FPR": 0.04847407407407407,
+     "knn_only_alert_rate": 0.9658119658119658
+    }
+   },
+   "ensemble": {
+    "n_tool_flows": 117,
+    "alert_rate": 0.0,
+    "correct_class": 0.0,
+    "predicted_as": {
+     "Benign": 1.0,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9990763956787028,
+     "benign_FPR": 0.0021925925925925928,
+     "recall_other_tools_same_class": {
+      "Brute_Force_SSH": 1.0
+     }
+    },
+    "score|1%": {
+     "alert_rate": 0.9829059829059829,
+     "test_FPR": 0.0104
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.9572649572649573,
+     "test_FPR": 0.010207407407407408,
+     "knn_only_alert_rate": 0.9572649572649573
+    },
+    "score|5%": {
+     "alert_rate": 0.9914529914529915,
+     "test_FPR": 0.04937777777777778
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 0.9914529914529915,
+     "test_FPR": 0.04914074074074074,
+     "knn_only_alert_rate": 0.9658119658119658
+    }
+   }
+  },
+  "DDoS|DDoS_HOIC": {
+   "hgb": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.0,
+    "correct_class": 0.0,
+    "predicted_as": {
+     "Benign": 1.0,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9995383108228981,
+     "benign_FPR": 0.0011555555555555555,
+     "recall_other_tools_same_class": {
+      "DDoS_LOIC_HTTP": 1.0
+     }
+    },
+    "score|1%": {
+     "alert_rate": 0.99455,
+     "test_FPR": 0.009525925925925926
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.99995,
+     "test_FPR": 0.010207407407407408,
+     "knn_only_alert_rate": 0.99995
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.04961481481481481
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 1.0,
+     "test_FPR": 0.04845925925925926,
+     "knn_only_alert_rate": 1.0
+    }
+   },
+   "ensemble": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.0,
+    "correct_class": 0.0,
+    "predicted_as": {
+     "Benign": 1.0,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9990709122398622,
+     "benign_FPR": 0.0021777777777777776,
+     "recall_other_tools_same_class": {
+      "DDoS_LOIC_HTTP": 0.9998222222222222
+     }
+    },
+    "score|1%": {
+     "alert_rate": 0.0,
+     "test_FPR": 0.009496296296296296
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.99995,
+     "test_FPR": 0.010251851851851852,
+     "knn_only_alert_rate": 0.99995
+    },
+    "score|5%": {
+     "alert_rate": 0.0021,
+     "test_FPR": 0.051555555555555556
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 1.0,
+     "test_FPR": 0.04834074074074074,
+     "knn_only_alert_rate": 1.0
+    }
+   }
+  },
+  "DDoS|DDoS_LOIC_HTTP": {
+   "hgb": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.0,
+    "correct_class": 0.0,
+    "predicted_as": {
+     "Benign": 1.0,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9998633019634209,
+     "benign_FPR": 0.00034074074074074074,
+     "recall_other_tools_same_class": {
+      "DDoS_HOIC": 1.0
+     }
+    },
+    "score|1%": {
+     "alert_rate": 0.03585,
+     "test_FPR": 0.009807407407407407
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.14685,
+     "test_FPR": 0.009614814814814816,
+     "knn_only_alert_rate": 0.15445
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.049437037037037036
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 0.99935,
+     "test_FPR": 0.048607407407407405,
+     "knn_only_alert_rate": 1.0
+    }
+   },
+   "ensemble": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.0,
+    "correct_class": 0.0,
+    "predicted_as": {
+     "Benign": 1.0,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.0
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9990507979375929,
+     "benign_FPR": 0.0021925925925925928,
+     "recall_other_tools_same_class": {
+      "DDoS_HOIC": 0.9996444444444444
+     }
+    },
+    "score|1%": {
+     "alert_rate": 0.50615,
+     "test_FPR": 0.010903703703703704
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.14685,
+     "test_FPR": 0.01034074074074074,
+     "knn_only_alert_rate": 0.15445
+    },
+    "score|5%": {
+     "alert_rate": 0.7547,
+     "test_FPR": 0.05115555555555556
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 0.99935,
+     "test_FPR": 0.04968888888888889,
+     "knn_only_alert_rate": 1.0
+    }
+   }
+  },
+  "DoS|DoS_Golden_Eye": {
+   "hgb": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.9666,
+    "correct_class": 0.9666,
+    "predicted_as": {
+     "Benign": 0.0334,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.9666
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9999822230122841,
+     "benign_FPR": 4.4444444444444447e-05,
+     "recall_other_tools_same_class": {
+      "DoS_HULK": 1.0
+     }
+    },
+    "score|1%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.01
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 1.0,
+     "test_FPR": 0.010222222222222223,
+     "knn_only_alert_rate": 1.0
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.05045925925925926
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 1.0,
+     "test_FPR": 0.04865185185185185,
+     "knn_only_alert_rate": 1.0
+    }
+   },
+   "ensemble": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.99095,
+    "correct_class": 0.99095,
+    "predicted_as": {
+     "Benign": 0.00905,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.99095
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9990385167406707,
+     "benign_FPR": 0.002311111111111111,
+     "recall_other_tools_same_class": {
+      "DoS_HULK": 1.0
+     }
+    },
+    "score|1%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.010770370370370371
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 1.0,
+     "test_FPR": 0.010296296296296296,
+     "knn_only_alert_rate": 1.0
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.051111111111111114
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 1.0,
+     "test_FPR": 0.04965925925925926,
+     "knn_only_alert_rate": 1.0
+    }
+   }
+  },
+  "DoS|DoS_HULK": {
+   "hgb": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.99705,
+    "correct_class": 0.99575,
+    "predicted_as": {
+     "Benign": 0.00295,
+     "Botnet": 0.0,
+     "BruteForce": 0.0013,
+     "DDoS": 0.0,
+     "DoS": 0.99575
+    },
+    "test_without_tool": {
+     "macro_F1": 0.799882894434521,
+     "benign_FPR": 0.0011703703703703704,
+     "recall_other_tools_same_class": {}
+    },
+    "score|1%": {
+     "alert_rate": 0.9994,
+     "test_FPR": 0.009674074074074075
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 1.0,
+     "test_FPR": 0.010207407407407408,
+     "knn_only_alert_rate": 0.9989
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.04908148148148148
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 1.0,
+     "test_FPR": 0.04865185185185185,
+     "knn_only_alert_rate": 1.0
+    }
+   },
+   "ensemble": {
+    "n_tool_flows": 20000,
+    "alert_rate": 0.7751,
+    "correct_class": 0.7751,
+    "predicted_as": {
+     "Benign": 0.2249,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.7751
+    },
+    "test_without_tool": {
+     "macro_F1": 0.7996727746919452,
+     "benign_FPR": 0.002311111111111111,
+     "recall_other_tools_same_class": {}
+    },
+    "score|1%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.010651851851851852
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 1.0,
+     "test_FPR": 0.010385185185185185,
+     "knn_only_alert_rate": 0.9989
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.0504
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 1.0,
+     "test_FPR": 0.049214814814814815,
+     "knn_only_alert_rate": 1.0
+    }
+   }
+  },
+  "DoS|DoS_Slowloris": {
+   "hgb": {
+    "n_tool_flows": 7246,
+    "alert_rate": 0.6536019873033397,
+    "correct_class": 0.6536019873033397,
+    "predicted_as": {
+     "Benign": 0.3463980126966602,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.6536019873033397
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9999938542196647,
+     "benign_FPR": 1.4814814814814815e-05,
+     "recall_other_tools_same_class": {
+      "DoS_HULK": 1.0
+     }
+    },
+    "score|1%": {
+     "alert_rate": 0.6921059895114546,
+     "test_FPR": 0.010074074074074074
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.6921059895114546,
+     "test_FPR": 0.009451851851851852,
+     "knn_only_alert_rate": 0.6921059895114546
+    },
+    "score|5%": {
+     "alert_rate": 1.0,
+     "test_FPR": 0.04925925925925926
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 0.6921059895114546,
+     "test_FPR": 0.04820740740740741,
+     "knn_only_alert_rate": 0.6921059895114546
+    }
+   },
+   "ensemble": {
+    "n_tool_flows": 7246,
+    "alert_rate": 0.6734750207010765,
+    "correct_class": 0.6734750207010765,
+    "predicted_as": {
+     "Benign": 0.32652497929892355,
+     "Botnet": 0.0,
+     "BruteForce": 0.0,
+     "DDoS": 0.0,
+     "DoS": 0.6734750207010765
+    },
+    "test_without_tool": {
+     "macro_F1": 0.9997926187104256,
+     "benign_FPR": 0.0004,
+     "recall_other_tools_same_class": {
+      "DoS_HULK": 0.9999555555555556
+     }
+    },
+    "score|1%": {
+     "alert_rate": 0.6921059895114546,
+     "test_FPR": 0.010622222222222222
+    },
+    "layered|1%": {
+     "share_knn": 0.9,
+     "alert_rate": 0.6921059895114546,
+     "test_FPR": 0.010074074074074074,
+     "knn_only_alert_rate": 0.6921059895114546
+    },
+    "score|5%": {
+     "alert_rate": 0.6921059895114546,
+     "test_FPR": 0.04767407407407408
+    },
+    "layered|5%": {
+     "share_knn": 0.75,
+     "alert_rate": 0.6921059895114546,
+     "test_FPR": 0.049837037037037034,
+     "knn_only_alert_rate": 0.6921059895114546
+    }
+   }
+  }
+ }
+}
