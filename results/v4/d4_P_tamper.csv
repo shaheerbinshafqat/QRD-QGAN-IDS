@@ -1,0 +1,10 @@
+scenario,modified,blocked,test_FPR,TPR,evasion QGAN|0,evasion GMM|0,evasion mimicry|Botnet,evasion mimicry|BruteForce,evasion mimicry|DDoS,evasion mimicry|DoS
+Genuine release,none,False,1.16,100.0,0.0,1.88,0.0,0.0,0.0,0.07
+Rollback: retrained RF replaced by the plain RF,model,True,0.11,99.94,78.58,82.07,0.0,0.0,0.33,0.2
+Backdoored RF (0.1% Botnet mimicry labelled Benign),model,True,1.17,100.0,0.0,1.77,92.53,0.0,0.0,0.07
+One of 100 trees replaced,model,True,1.15,100.0,0.0,1.93,0.0,0.0,0.0,0.07
+Threshold lowered to a 0.01% budget,decision config,True,0.01,99.93,0.47,12.31,93.33,66.87,35.07,27.4
+Threshold raised to a 10% budget (alert flooding),decision config,True,9.3,100.0,0.0,0.28,0.0,0.0,0.0,0.0
+Scaler factors halved,scaler,True,99.75,100.0,0.0,0.0,0.0,0.0,0.0,0.0
+Two features swapped in the feature list,feature list,True,82.67,100.0,0.0,0.0,0.0,0.0,0.0,0.07
+One value changed in the retraining set,retraining set,True,1.16,100.0,0.0,1.88,0.0,0.0,0.0,0.07

@@ -1,0 +1,6 @@
+stage,original_A_valid,after_adaptive_round
+S0_baseline_ensemble,99.34 ± 0.10,99.45 ± 0.15
+S1_retrained_equal,15.09 ± 1.70,23.49 ± 4.37
+S2_retrained_F1weights,15.08 ± 1.66,23.48 ± 4.36
+S3_plus_temperature,15.92 ± 2.23,24.60 ± 4.86
+S4_plus_override,11.15 ± 1.93,17.83 ± 4.16

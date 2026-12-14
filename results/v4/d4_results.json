@@ -1,0 +1,3643 @@
+{
+ "fold0": {
+  "S": {
+   "quality": {
+    "42": 0.09290833333333334,
+    "101": 0.075675,
+    "202": 0.09178750000000002
+   },
+   "sizes": {
+    "GMM|0": 736,
+    "mimicry|Botnet": 500,
+    "mimicry|BruteForce": 500,
+    "mimicry|DDoS": 500,
+    "mimicry|DoS": 500,
+    "QGAN seed 42|0": 2000,
+    "QGAN seed 42|1": 2000,
+    "QGAN seed 101|0": 2000,
+    "QGAN seed 101|1": 2000,
+    "QGAN seed 202|0": 2000,
+    "QGAN seed 202|1": 2000
+   },
+   "eval": {
+    "Ensemble|1%": [
+     {
+      "test_FPR": 0.012391111111111111,
+      "test_FPR_nodup": 0.0022130421953378576,
+      "heldout_FPR": 0.008933333333333333,
+      "TPR": 0.945725,
+      "TPR_class": {
+       "Botnet": 0.8049329457000844,
+       "BruteForce": 0.9992854080320137,
+       "DDoS": 0.9932656909401095,
+       "DoS": 0.9990181201463894
+      },
+      "tools": {
+       "Brute_Force_Web": 0.2574626865671642,
+       "Brute_Force_XSS": 0.0,
+       "DoS_Golden_Eye": 0.2287703361751238,
+       "DoS_Slowloris": 0.01476676787192934
+      },
+      "evasion": {
+       "GMM|0": 0.9864130434782609,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.5740000000000001,
+       "mimicry|DoS": 0.992,
+       "QGAN seed 42|0": 0.986,
+       "QGAN seed 42|1": 0.9835,
+       "QGAN seed 101|0": 0.986,
+       "QGAN seed 101|1": 0.9855,
+       "QGAN seed 202|0": 0.9815,
+       "QGAN seed 202|1": 0.982
+      }
+     }
+    ],
+    "k-NN|1%": [
+     {
+      "test_FPR": 0.009884444444444444,
+      "test_FPR_nodup": 0.05468673158257106,
+      "heldout_FPR": 0.01645925925925926,
+      "TPR": 0.5616,
+      "TPR_class": {
+       "Botnet": 0.2083841320453906,
+       "BruteForce": 1.0,
+       "DDoS": 0.18443027745353327,
+       "DoS": 0.9989288583415157
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4925373134328358,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 0.969919213729943,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.1942934782608695,
+       "mimicry|Botnet": 0.802,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.924,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.09799999999999998,
+       "QGAN seed 42|1": 0.10899999999999999,
+       "QGAN seed 101|0": 0.1945,
+       "QGAN seed 101|1": 0.2015,
+       "QGAN seed 202|0": 0.12,
+       "QGAN seed 202|1": 0.11699999999999999
+      }
+     }
+    ],
+    "Ensemble + k-NN|1%": [
+     {
+      "test_FPR": 0.010231111111111111,
+      "test_FPR_nodup": 0.052276974525425395,
+      "heldout_FPR": 0.016,
+      "TPR": 0.9974,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.9906617581036186,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48880597014925375,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 0.9836193738133353,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.20380434782608692,
+       "mimicry|Botnet": 0.802,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.5800000000000001,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.11050000000000004,
+       "QGAN seed 42|1": 0.121,
+       "QGAN seed 101|0": 0.20850000000000002,
+       "QGAN seed 101|1": 0.21850000000000003,
+       "QGAN seed 202|0": 0.12949999999999995,
+       "QGAN seed 202|1": 0.129
+      }
+     }
+    ],
+    "RF|1%": [
+     {
+      "test_FPR": 0.006897777777777778,
+      "test_FPR_nodup": 0.011753712993016622,
+      "heldout_FPR": 0.012518518518518519,
+      "TPR": 0.999975,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.9999102092125348,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.0,
+       "Brute_Force_XSS": 0.008547008547008548,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.6222826086956521,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.008000000000000007,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.562,
+       "QGAN seed 42|1": 0.5665,
+       "QGAN seed 101|0": 0.5965,
+       "QGAN seed 101|1": 0.5880000000000001,
+       "QGAN seed 202|0": 0.5085,
+       "QGAN seed 202|1": 0.5245
+      }
+     },
+     {
+      "test_FPR": 0.007422222222222222,
+      "test_FPR_nodup": 0.0122946788629881,
+      "heldout_FPR": 0.01205925925925926,
+      "TPR": 0.999925,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.9997306276376043,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.0,
+       "Brute_Force_XSS": 0.03418803418803419,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.59375,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.006000000000000005,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.5585,
+       "QGAN seed 42|1": 0.5585,
+       "QGAN seed 101|0": 0.5605,
+       "QGAN seed 101|1": 0.5565,
+       "QGAN seed 202|0": 0.521,
+       "QGAN seed 202|1": 0.531
+      }
+     },
+     {
+      "test_FPR": 0.007982222222222222,
+      "test_FPR_nodup": 0.013425789318383004,
+      "heldout_FPR": 0.010074074074074074,
+      "TPR": 0.99985,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.9994612552752088,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.0,
+       "Brute_Force_XSS": 0.03418803418803419,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.5366847826086957,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.010000000000000009,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.495,
+       "QGAN seed 42|1": 0.5135000000000001,
+       "QGAN seed 101|0": 0.522,
+       "QGAN seed 101|1": 0.521,
+       "QGAN seed 202|0": 0.4275,
+       "QGAN seed 202|1": 0.44999999999999996
+      }
+     }
+    ],
+    "Retrained RF (proposed)|1%": [
+     {
+      "test_FPR": 0.011146666666666666,
+      "test_FPR_nodup": 0.05424412314350349,
+      "heldout_FPR": 0.013288888888888888,
+      "TPR": 0.999975,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 0.9999107381951263
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.016304347826086918,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.010346666666666667,
+      "test_FPR_nodup": 0.04962132389101997,
+      "heldout_FPR": 0.014237037037037038,
+      "TPR": 0.999975,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 0.9999107381951263
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.009510869565217406,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0020000000000000018,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.010497777777777778,
+      "test_FPR_nodup": 0.050703255630962916,
+      "heldout_FPR": 0.012607407407407407,
+      "TPR": 0.999975,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 0.9999107381951263
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4962686567164179,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.012228260869565188,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Ensemble|5%": [
+     {
+      "test_FPR": 0.05855111111111111,
+      "test_FPR_nodup": 0.009540670797678764,
+      "heldout_FPR": 0.03845925925925926,
+      "TPR": 0.9996,
+      "TPR_class": {
+       "Botnet": 0.9989683953859139,
+       "BruteForce": 1.0,
+       "DDoS": 0.9996408368501392,
+       "DoS": 0.9999107381951263
+      },
+      "tools": {
+       "Brute_Force_Web": 0.47761194029850745,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 0.965786828487398,
+       "DoS_Slowloris": 0.017112889870273255
+      },
+      "evasion": {
+       "GMM|0": 0.8804347826086957,
+       "mimicry|Botnet": 0.804,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.502,
+       "mimicry|DoS": 0.992,
+       "QGAN seed 42|0": 0.877,
+       "QGAN seed 42|1": 0.8685,
+       "QGAN seed 101|0": 0.898,
+       "QGAN seed 101|1": 0.9015,
+       "QGAN seed 202|0": 0.8654999999999999,
+       "QGAN seed 202|1": 0.872
+      }
+     }
+    ],
+    "k-NN|5%": [
+     {
+      "test_FPR": 0.05491555555555556,
+      "test_FPR_nodup": 0.3038261040621619,
+      "heldout_FPR": 0.058696296296296295,
+      "TPR": 0.651475,
+      "TPR_class": {
+       "Botnet": 0.2083841320453906,
+       "BruteForce": 1.0,
+       "DDoS": 0.5061506689413666,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.503731343283582,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.01902173913043481,
+       "mimicry|Botnet": 0.802,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.646,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.0044999999999999485,
+       "QGAN seed 42|1": 0.0024999999999999467,
+       "QGAN seed 101|0": 0.0034999999999999476,
+       "QGAN seed 101|1": 0.00649999999999995,
+       "QGAN seed 202|0": 0.005499999999999949,
+       "QGAN seed 202|1": 0.0034999999999999476
+      }
+     }
+    ],
+    "Ensemble + k-NN|5%": [
+     {
+      "test_FPR": 0.05504,
+      "test_FPR_nodup": 0.27205665388020067,
+      "heldout_FPR": 0.0584,
+      "TPR": 0.998475,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.9945227619646224,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.503731343283582,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.025815217391304324,
+       "mimicry|Botnet": 0.802,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.56,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0040000000000000036,
+       "QGAN seed 42|1": 0.0050000000000000044,
+       "QGAN seed 101|0": 0.0044999999999999485,
+       "QGAN seed 101|1": 0.010000000000000009,
+       "QGAN seed 202|0": 0.006000000000000005,
+       "QGAN seed 202|1": 0.0044999999999999485
+      }
+     }
+    ],
+    "RF|5%": [
+     {
+      "test_FPR": 0.011555555555555555,
+      "test_FPR_nodup": 0.02360578341693715,
+      "heldout_FPR": 0.018518518518518517,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.0,
+       "Brute_Force_XSS": 0.008547008547008548,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.5271739130434783,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.008000000000000007,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.4335,
+       "QGAN seed 42|1": 0.4405,
+       "QGAN seed 101|0": 0.4315,
+       "QGAN seed 101|1": 0.4435,
+       "QGAN seed 202|0": 0.36450000000000005,
+       "QGAN seed 202|1": 0.37749999999999995
+      }
+     },
+     {
+      "test_FPR": 0.014595555555555556,
+      "test_FPR_nodup": 0.02773679551490115,
+      "heldout_FPR": 0.019437037037037037,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.47761194029850745,
+       "Brute_Force_XSS": 0.06837606837606838,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.4850543478260869,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0020000000000000018,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.43100000000000005,
+       "QGAN seed 42|1": 0.4245,
+       "QGAN seed 101|0": 0.45199999999999996,
+       "QGAN seed 101|1": 0.4535,
+       "QGAN seed 202|0": 0.37,
+       "QGAN seed 202|1": 0.38149999999999995
+      }
+     },
+     {
+      "test_FPR": 0.013093333333333334,
+      "test_FPR_nodup": 0.028376118815776532,
+      "heldout_FPR": 0.017866666666666666,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.0037313432835820895,
+       "Brute_Force_XSS": 0.6581196581196581,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.4714673913043478,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.006000000000000005,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.39149999999999996,
+       "QGAN seed 42|1": 0.401,
+       "QGAN seed 101|0": 0.39649999999999996,
+       "QGAN seed 101|1": 0.403,
+       "QGAN seed 202|0": 0.3255,
+       "QGAN seed 202|1": 0.33799999999999997
+      }
+     }
+    ],
+    "Retrained RF (proposed)|5%": [
+     {
+      "test_FPR": 0.03781333333333333,
+      "test_FPR_nodup": 0.14940493754303139,
+      "heldout_FPR": 0.04103703703703704,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.7611940298507462,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.0040760869565217295,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.03782222222222222,
+      "test_FPR_nodup": 0.14896232910396381,
+      "heldout_FPR": 0.04131851851851852,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.7611940298507462,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.005434782608695676,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.04932444444444444,
+      "test_FPR_nodup": 0.186977476148323,
+      "heldout_FPR": 0.05921481481481482,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.503731343283582,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.0027173913043477826,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Retrained RF, data of QGAN seed 101/202|1%": [
+     {
+      "test_FPR": 0.009182222222222222,
+      "test_FPR_nodup": 0.04170355070325563,
+      "heldout_FPR": 0.00954074074074074,
+      "TPR": 0.999975,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 0.9999107381951263
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4962686567164179,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 0.9976173634637578,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.016304347826086918,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0020000000000000018,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.0010000000000000009,
+       "QGAN seed 42|1": 0.0004999999999999449,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0004999999999999449
+      }
+     },
+     {
+      "test_FPR": 0.010266666666666667,
+      "test_FPR_nodup": 0.048736107012884826,
+      "heldout_FPR": 0.012903703703703704,
+      "TPR": 0.999975,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 0.9999107381951263
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4962686567164179,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.012228260869565188,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Retrained RF, data of QGAN seed 101/202|5%": [
+     {
+      "test_FPR": 0.045644444444444446,
+      "test_FPR_nodup": 0.15038851185207042,
+      "heldout_FPR": 0.05293333333333333,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.7611940298507462,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6933480540988132
+      },
+      "evasion": {
+       "GMM|0": 0.008152173913043459,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.033528888888888886,
+      "test_FPR_nodup": 0.140503590046228,
+      "heldout_FPR": 0.042385185185185185,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.006793478260869512,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Ensemble, seeds 101/202|1%": [
+     {
+      "test_FPR": 0.011742222222222222,
+      "test_FPR_nodup": 0.004671977967935477,
+      "heldout_FPR": 0.009288888888888888,
+      "TPR": 0.998375,
+      "TPR_class": {
+       "Botnet": 0.9956860170683672,
+       "BruteForce": 1.0,
+       "DDoS": 0.9987429289754871,
+       "DoS": 0.9995536909756315
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 0.9860020103495775,
+       "DoS_Slowloris": 0.01669886834115374
+      },
+      "evasion": {
+       "GMM|0": 0.9864130434782609,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.518,
+       "mimicry|DoS": 0.992,
+       "QGAN seed 42|0": 0.9695,
+       "QGAN seed 42|1": 0.9625,
+       "QGAN seed 101|0": 0.9905,
+       "QGAN seed 101|1": 0.9895,
+       "QGAN seed 202|0": 0.971,
+       "QGAN seed 202|1": 0.9705
+      }
+     },
+     {
+      "test_FPR": 0.011786666666666668,
+      "test_FPR_nodup": 0.00614733943149405,
+      "heldout_FPR": 0.010014814814814815,
+      "TPR": 0.999425,
+      "TPR_class": {
+       "Botnet": 0.9988746131482698,
+       "BruteForce": 0.9992854080320137,
+       "DDoS": 0.9996408368501392,
+       "DoS": 0.9998214763902527
+      },
+      "tools": {
+       "Brute_Force_Web": 0.26492537313432835,
+       "Brute_Force_XSS": 0.0,
+       "DoS_Golden_Eye": 0.9464651353263095,
+       "DoS_Slowloris": 0.01849296163400497
+      },
+      "evasion": {
+       "GMM|0": 0.9633152173913043,
+       "mimicry|Botnet": 0.986,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.534,
+       "mimicry|DoS": 0.992,
+       "QGAN seed 42|0": 0.952,
+       "QGAN seed 42|1": 0.9335,
+       "QGAN seed 101|0": 0.9745,
+       "QGAN seed 101|1": 0.9725,
+       "QGAN seed 202|0": 0.943,
+       "QGAN seed 202|1": 0.949
+      }
+     }
+    ],
+    "Ensemble + k-NN, seeds 101/202|1%": [
+     {
+      "test_FPR": 0.010053333333333333,
+      "test_FPR_nodup": 0.05198190223271368,
+      "heldout_FPR": 0.015407407407407408,
+      "TPR": 0.999175,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.9970369040136482,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48880597014925375,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 0.9995532556494546,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.20380434782608692,
+       "mimicry|Botnet": 0.802,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.9339999999999999,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.10950000000000004,
+       "QGAN seed 42|1": 0.12,
+       "QGAN seed 101|0": 0.20850000000000002,
+       "QGAN seed 101|1": 0.21850000000000003,
+       "QGAN seed 202|0": 0.12849999999999995,
+       "QGAN seed 202|1": 0.12849999999999995
+      }
+     },
+     {
+      "test_FPR": 0.010008888888888888,
+      "test_FPR_nodup": 0.05168682994000197,
+      "heldout_FPR": 0.01577777777777778,
+      "TPR": 0.9974,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.9906617581036186,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.746268656716418,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 0.9995532556494546,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.20380434782608692,
+       "mimicry|Botnet": 0.802,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.9339999999999999,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.10950000000000004,
+       "QGAN seed 42|1": 0.12,
+       "QGAN seed 101|0": 0.20850000000000002,
+       "QGAN seed 101|1": 0.21850000000000003,
+       "QGAN seed 202|0": 0.12849999999999995,
+       "QGAN seed 202|1": 0.12849999999999995
+      }
+     }
+    ],
+    "Ensemble, seeds 101/202|5%": [
+     {
+      "test_FPR": 0.060026666666666666,
+      "test_FPR_nodup": 0.02626143405134258,
+      "heldout_FPR": 0.045362962962962966,
+      "TPR": 0.999325,
+      "TPR_class": {
+       "Botnet": 0.9977492262965394,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 0.9997322145853789
+      },
+      "tools": {
+       "Brute_Force_Web": 0.47761194029850745,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6555340877725642
+      },
+      "evasion": {
+       "GMM|0": 0.9198369565217391,
+       "mimicry|Botnet": 0.994,
+       "mimicry|BruteForce": 0.014000000000000012,
+       "mimicry|DDoS": 0.506,
+       "mimicry|DoS": 0.99,
+       "QGAN seed 42|0": 0.863,
+       "QGAN seed 42|1": 0.8555,
+       "QGAN seed 101|0": 0.9125,
+       "QGAN seed 101|1": 0.907,
+       "QGAN seed 202|0": 0.847,
+       "QGAN seed 202|1": 0.85
+      }
+     },
+     {
+      "test_FPR": 0.06184,
+      "test_FPR_nodup": 0.017753516278154816,
+      "heldout_FPR": 0.04103703703703704,
+      "TPR": 0.9999,
+      "TPR_class": {
+       "Botnet": 0.9997186532870674,
+       "BruteForce": 1.0,
+       "DDoS": 0.9999102092125348,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48134328358208955,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 0.9835449164215777,
+       "DoS_Slowloris": 0.32942313000276013
+      },
+      "evasion": {
+       "GMM|0": 0.9293478260869565,
+       "mimicry|Botnet": 0.976,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.482,
+       "mimicry|DoS": 0.992,
+       "QGAN seed 42|0": 0.8694999999999999,
+       "QGAN seed 42|1": 0.867,
+       "QGAN seed 101|0": 0.9275,
+       "QGAN seed 101|1": 0.929,
+       "QGAN seed 202|0": 0.866,
+       "QGAN seed 202|1": 0.8705
+      }
+     }
+    ],
+    "Ensemble + k-NN, seeds 101/202|5%": [
+     {
+      "test_FPR": 0.05376,
+      "test_FPR_nodup": 0.271663224156585,
+      "heldout_FPR": 0.05592592592592593,
+      "TPR": 0.99945,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.9980246026757654,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.503731343283582,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.025815217391304324,
+       "mimicry|Botnet": 0.802,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.64,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0040000000000000036,
+       "QGAN seed 42|1": 0.0044999999999999485,
+       "QGAN seed 101|0": 0.0044999999999999485,
+       "QGAN seed 101|1": 0.010000000000000009,
+       "QGAN seed 202|0": 0.0050000000000000044,
+       "QGAN seed 202|1": 0.0044999999999999485
+      }
+     },
+     {
+      "test_FPR": 0.054426666666666665,
+      "test_FPR_nodup": 0.2714665092947772,
+      "heldout_FPR": 0.05740740740740741,
+      "TPR": 0.998475,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.9945227619646224,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.7611940298507462,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.025815217391304324,
+       "mimicry|Botnet": 0.802,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.64,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0040000000000000036,
+       "QGAN seed 42|1": 0.0044999999999999485,
+       "QGAN seed 101|0": 0.0044999999999999485,
+       "QGAN seed 101|1": 0.010000000000000009,
+       "QGAN seed 202|0": 0.0050000000000000044,
+       "QGAN seed 202|1": 0.0044999999999999485
+      }
+     }
+    ]
+   },
+   "ensemble_clean": {
+    "42": {
+     "accuracy": 0.9711812875189699,
+     "macro_F1": 0.9673734975642416,
+     "benign_FPR": 0.009608888888888889
+    },
+    "101": {
+     "accuracy": 0.9717613910052882,
+     "macro_F1": 0.967613663691445,
+     "benign_FPR": 0.009084444444444444
+    },
+    "202": {
+     "accuracy": 0.9713366723813766,
+     "macro_F1": 0.9675472972335711,
+     "benign_FPR": 0.009466666666666667
+    }
+   }
+  }
+ },
+ "fold1": {
+  "S": {
+   "quality": {
+    "42": 0.1493833333333333,
+    "101": 0.14715833333333334,
+    "202": 0.14287083333333334
+   },
+   "sizes": {
+    "GMM|0": 676,
+    "mimicry|Botnet": 500,
+    "mimicry|BruteForce": 500,
+    "mimicry|DDoS": 500,
+    "mimicry|DoS": 500,
+    "QGAN seed 42|0": 2000,
+    "QGAN seed 42|1": 2000,
+    "QGAN seed 101|0": 2000,
+    "QGAN seed 101|1": 2000,
+    "QGAN seed 202|0": 2000,
+    "QGAN seed 202|1": 2000
+   },
+   "eval": {
+    "Ensemble|1%": [
+     {
+      "test_FPR": 0.013822222222222222,
+      "test_FPR_nodup": 0.006569893905091668,
+      "heldout_FPR": 0.010918518518518518,
+      "TPR": 0.99985,
+      "TPR_class": {
+       "Botnet": 0.9995315720442196,
+       "BruteForce": 1.0,
+       "DDoS": 0.9999101285162219,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.26119402985074625,
+       "Brute_Force_XSS": 0.0,
+       "DoS_Golden_Eye": 0.9742005137560031,
+       "DoS_Slowloris": 0.6295887386144079
+      },
+      "evasion": {
+       "GMM|0": 1.0,
+       "mimicry|Botnet": 0.996,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.364,
+       "mimicry|DoS": 0.994,
+       "QGAN seed 42|0": 0.9935,
+       "QGAN seed 42|1": 0.996,
+       "QGAN seed 101|0": 0.995,
+       "QGAN seed 101|1": 0.9955,
+       "QGAN seed 202|0": 0.9945,
+       "QGAN seed 202|1": 0.997
+      }
+     }
+    ],
+    "k-NN|1%": [
+     {
+      "test_FPR": 0.011253333333333334,
+      "test_FPR_nodup": 0.056199227593554404,
+      "heldout_FPR": 0.01482962962962963,
+      "TPR": 0.517175,
+      "TPR_class": {
+       "Botnet": 0.003372681281618887,
+       "BruteForce": 1.0,
+       "DDoS": 0.2742877684910578,
+       "DoS": 0.9462317411954476
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4962686567164179,
+       "Brute_Force_XSS": 0.9572649572649573,
+       "DoS_Golden_Eye": 0.91768735341201,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.2943786982248521,
+       "mimicry|Botnet": 0.998,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.754,
+       "mimicry|DoS": 0.05600000000000005,
+       "QGAN seed 42|0": 0.12749999999999995,
+       "QGAN seed 42|1": 0.14549999999999996,
+       "QGAN seed 101|0": 0.15700000000000003,
+       "QGAN seed 101|1": 0.15800000000000003,
+       "QGAN seed 202|0": 0.1935,
+       "QGAN seed 202|1": 0.1935
+      }
+     }
+    ],
+    "Ensemble + k-NN|1%": [
+     {
+      "test_FPR": 0.01168,
+      "test_FPR_nodup": 0.05184889244018289,
+      "heldout_FPR": 0.0144,
+      "TPR": 0.999825,
+      "TPR_class": {
+       "Botnet": 0.9993442008619075,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4925373134328358,
+       "Brute_Force_XSS": 0.9572649572649573,
+       "DoS_Golden_Eye": 0.9101299281486169,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.31065088757396453,
+       "mimicry|Botnet": 0.996,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.21399999999999997,
+       "mimicry|DoS": 0.05600000000000005,
+       "QGAN seed 42|0": 0.14349999999999996,
+       "QGAN seed 42|1": 0.16300000000000003,
+       "QGAN seed 101|0": 0.1795,
+       "QGAN seed 101|1": 0.18000000000000005,
+       "QGAN seed 202|0": 0.21150000000000002,
+       "QGAN seed 202|1": 0.20750000000000002
+      }
+     }
+    ],
+    "RF|1%": [
+     {
+      "test_FPR": 0.006008888888888889,
+      "test_FPR_nodup": 0.023926843343543305,
+      "heldout_FPR": 0.00602962962962963,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.613905325443787,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.5609999999999999,
+       "QGAN seed 42|1": 0.577,
+       "QGAN seed 101|0": 0.5685,
+       "QGAN seed 101|1": 0.569,
+       "QGAN seed 202|0": 0.5855,
+       "QGAN seed 202|1": 0.5835
+      }
+     },
+     {
+      "test_FPR": 0.004675555555555555,
+      "test_FPR_nodup": 0.018200381764105295,
+      "heldout_FPR": 0.011125925925925926,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.011194029850746268,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.6050295857988166,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.5315,
+       "QGAN seed 42|1": 0.5609999999999999,
+       "QGAN seed 101|0": 0.5485,
+       "QGAN seed 101|1": 0.5585,
+       "QGAN seed 202|0": 0.5745,
+       "QGAN seed 202|1": 0.552
+      }
+     },
+     {
+      "test_FPR": 0.0044,
+      "test_FPR_nodup": 0.0168686465130732,
+      "heldout_FPR": 0.006518518518518518,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.671542920231852
+      },
+      "evasion": {
+       "GMM|0": 0.6479289940828402,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.5945,
+       "QGAN seed 42|1": 0.62,
+       "QGAN seed 101|0": 0.611,
+       "QGAN seed 101|1": 0.602,
+       "QGAN seed 202|0": 0.6054999999999999,
+       "QGAN seed 202|1": 0.5985
+      }
+     }
+    ],
+    "Retrained RF (proposed)|1%": [
+     {
+      "test_FPR": 0.01407111111111111,
+      "test_FPR_nodup": 0.06379011852443735,
+      "heldout_FPR": 0.016533333333333334,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.503731343283582,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.014792899408283988,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0004999999999999449,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.014275555555555555,
+      "test_FPR_nodup": 0.06485550672526302,
+      "heldout_FPR": 0.016933333333333335,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 0.9967238747626671,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.010355029585798814,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0004999999999999449,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.014293333333333333,
+      "test_FPR_nodup": 0.06418963909974697,
+      "heldout_FPR": 0.017081481481481482,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.014792899408283988,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0004999999999999449,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0004999999999999449,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Ensemble|5%": [
+     {
+      "test_FPR": 0.05485333333333333,
+      "test_FPR_nodup": 0.015092999511697075,
+      "heldout_FPR": 0.040325925925925925,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48134328358208955,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6911399392768424
+      },
+      "evasion": {
+       "GMM|0": 0.9970414201183432,
+       "mimicry|Botnet": 0.996,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.29400000000000004,
+       "mimicry|DoS": 0.994,
+       "QGAN seed 42|0": 0.981,
+       "QGAN seed 42|1": 0.9875,
+       "QGAN seed 101|0": 0.9735,
+       "QGAN seed 101|1": 0.985,
+       "QGAN seed 202|0": 0.986,
+       "QGAN seed 202|1": 0.987
+      }
+     }
+    ],
+    "k-NN|5%": [
+     {
+      "test_FPR": 0.058755555555555554,
+      "test_FPR_nodup": 0.2934256669774049,
+      "heldout_FPR": 0.06365925925925926,
+      "TPR": 0.59715,
+      "TPR_class": {
+       "Botnet": 0.008338017612891137,
+       "BruteForce": 1.0,
+       "DDoS": 0.5031005661903478,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5074626865671642,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.03402366863905326,
+       "mimicry|Botnet": 0.996,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.602,
+       "mimicry|DoS": 0.05400000000000005,
+       "QGAN seed 42|0": 0.0030000000000000027,
+       "QGAN seed 42|1": 0.0034999999999999476,
+       "QGAN seed 101|0": 0.0020000000000000018,
+       "QGAN seed 101|1": 0.0030000000000000027,
+       "QGAN seed 202|0": 0.006000000000000005,
+       "QGAN seed 202|1": 0.00649999999999995
+      }
+     }
+    ],
+    "Ensemble + k-NN|5%": [
+     {
+      "test_FPR": 0.05960888888888889,
+      "test_FPR_nodup": 0.26590313845607494,
+      "heldout_FPR": 0.06355555555555556,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.503731343283582,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.03698224852071008,
+       "mimicry|Botnet": 0.996,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.07199999999999995,
+       "mimicry|DoS": 0.05400000000000005,
+       "QGAN seed 42|0": 0.0034999999999999476,
+       "QGAN seed 42|1": 0.0034999999999999476,
+       "QGAN seed 101|0": 0.0020000000000000018,
+       "QGAN seed 101|1": 0.0044999999999999485,
+       "QGAN seed 202|0": 0.009000000000000008,
+       "QGAN seed 202|1": 0.009000000000000008
+      }
+     }
+    ],
+    "RF|5%": [
+     {
+      "test_FPR": 0.012346666666666667,
+      "test_FPR_nodup": 0.041505748657166955,
+      "heldout_FPR": 0.016755555555555555,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.011194029850746268,
+       "Brute_Force_XSS": 0.6495726495726496,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.47928994082840237,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.4165,
+       "QGAN seed 42|1": 0.42300000000000004,
+       "QGAN seed 101|0": 0.4355,
+       "QGAN seed 101|1": 0.4405,
+       "QGAN seed 202|0": 0.45299999999999996,
+       "QGAN seed 202|1": 0.4555
+      }
+     },
+     {
+      "test_FPR": 0.010826666666666667,
+      "test_FPR_nodup": 0.03573489590269455,
+      "heldout_FPR": 0.020474074074074075,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.011194029850746268,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.5340236686390533,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.37849999999999995,
+       "QGAN seed 42|1": 0.41600000000000004,
+       "QGAN seed 101|0": 0.4475,
+       "QGAN seed 101|1": 0.4445,
+       "QGAN seed 202|0": 0.45799999999999996,
+       "QGAN seed 202|1": 0.4465
+      }
+     },
+     {
+      "test_FPR": 0.010675555555555556,
+      "test_FPR_nodup": 0.033648510676077596,
+      "heldout_FPR": 0.014888888888888889,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.26865671641791045,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.5562130177514792,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.479,
+       "QGAN seed 42|1": 0.5005,
+       "QGAN seed 101|0": 0.512,
+       "QGAN seed 101|1": 0.5025,
+       "QGAN seed 202|0": 0.49950000000000006,
+       "QGAN seed 202|1": 0.49750000000000005
+      }
+     }
+    ],
+    "Retrained RF (proposed)|5%": [
+     {
+      "test_FPR": 0.05653333333333333,
+      "test_FPR_nodup": 0.21951436054512363,
+      "heldout_FPR": 0.05715555555555556,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.9850746268656716,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.00295857988165682,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.05773333333333333,
+      "test_FPR_nodup": 0.22390908687352953,
+      "heldout_FPR": 0.061955555555555555,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.9813432835820896,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.0014792899408283544,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.05643555555555556,
+      "test_FPR_nodup": 0.2190260576197452,
+      "heldout_FPR": 0.05877037037037037,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.9850746268656716,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.0,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Retrained RF, data of QGAN seed 101/202|1%": [
+     {
+      "test_FPR": 0.015902222222222224,
+      "test_FPR_nodup": 0.07204687708083633,
+      "heldout_FPR": 0.016859259259259258,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4962686567164179,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.00887573964497046,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.015662222222222223,
+      "test_FPR_nodup": 0.0717361388555955,
+      "heldout_FPR": 0.01580740740740741,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.00887573964497046,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0004999999999999449,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Retrained RF, data of QGAN seed 101/202|5%": [
+     {
+      "test_FPR": 0.06016,
+      "test_FPR_nodup": 0.23838060993474497,
+      "heldout_FPR": 0.0632888888888889,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.9850746268656716,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.0,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.057022222222222224,
+      "test_FPR_nodup": 0.22493008389932082,
+      "heldout_FPR": 0.05801481481481482,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.9850746268656716,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.0,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Ensemble, seeds 101/202|1%": [
+     {
+      "test_FPR": 0.010622222222222222,
+      "test_FPR_nodup": 0.008922626181915035,
+      "heldout_FPR": 0.008103703703703703,
+      "TPR": 0.99985,
+      "TPR_class": {
+       "Botnet": 0.9995315720442196,
+       "BruteForce": 1.0,
+       "DDoS": 0.9999101285162219,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 0.9796731320501842,
+       "DoS_Slowloris": 0.6268285950869446
+      },
+      "evasion": {
+       "GMM|0": 1.0,
+       "mimicry|Botnet": 0.008000000000000007,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.372,
+       "mimicry|DoS": 0.994,
+       "QGAN seed 42|0": 0.9895,
+       "QGAN seed 42|1": 0.9905,
+       "QGAN seed 101|0": 0.989,
+       "QGAN seed 101|1": 0.995,
+       "QGAN seed 202|0": 0.9935,
+       "QGAN seed 202|1": 0.995
+      }
+     },
+     {
+      "test_FPR": 0.011893333333333334,
+      "test_FPR_nodup": 0.007812846806054955,
+      "heldout_FPR": 0.00931851851851852,
+      "TPR": 0.99985,
+      "TPR_class": {
+       "Botnet": 0.9995315720442196,
+       "BruteForce": 1.0,
+       "DDoS": 0.9999101285162219,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.26119402985074625,
+       "Brute_Force_XSS": 0.0,
+       "DoS_Golden_Eye": 0.9908789695096981,
+       "DoS_Slowloris": 0.5182169472812587
+      },
+      "evasion": {
+       "GMM|0": 1.0,
+       "mimicry|Botnet": 0.996,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.30600000000000005,
+       "mimicry|DoS": 0.994,
+       "QGAN seed 42|0": 0.997,
+       "QGAN seed 42|1": 0.9945,
+       "QGAN seed 101|0": 0.9915,
+       "QGAN seed 101|1": 0.9965,
+       "QGAN seed 202|0": 0.9935,
+       "QGAN seed 202|1": 0.994
+      }
+     }
+    ],
+    "Ensemble + k-NN, seeds 101/202|1%": [
+     {
+      "test_FPR": 0.011146666666666666,
+      "test_FPR_nodup": 0.05420162471700626,
+      "heldout_FPR": 0.014444444444444444,
+      "TPR": 0.999875,
+      "TPR_class": {
+       "Botnet": 0.9995315720442196,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4962686567164179,
+       "Brute_Force_XSS": 0.9829059829059829,
+       "DoS_Golden_Eye": 0.9996277130412121,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.31065088757396453,
+       "mimicry|Botnet": 0.996,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.23399999999999999,
+       "mimicry|DoS": 0.05600000000000005,
+       "QGAN seed 42|0": 0.14349999999999996,
+       "QGAN seed 42|1": 0.16300000000000003,
+       "QGAN seed 101|0": 0.1795,
+       "QGAN seed 101|1": 0.18000000000000005,
+       "QGAN seed 202|0": 0.21150000000000002,
+       "QGAN seed 202|1": 0.20750000000000002
+      }
+     },
+     {
+      "test_FPR": 0.01176888888888889,
+      "test_FPR_nodup": 0.0533581923913526,
+      "heldout_FPR": 0.014755555555555555,
+      "TPR": 0.999875,
+      "TPR_class": {
+       "Botnet": 0.9995315720442196,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4925373134328358,
+       "Brute_Force_XSS": 0.9572649572649573,
+       "DoS_Golden_Eye": 0.9996277130412121,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.31065088757396453,
+       "mimicry|Botnet": 0.996,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.21399999999999997,
+       "mimicry|DoS": 0.05600000000000005,
+       "QGAN seed 42|0": 0.14349999999999996,
+       "QGAN seed 42|1": 0.16300000000000003,
+       "QGAN seed 101|0": 0.1795,
+       "QGAN seed 101|1": 0.18000000000000005,
+       "QGAN seed 202|0": 0.21150000000000002,
+       "QGAN seed 202|1": 0.20750000000000002
+      }
+     }
+    ],
+    "Ensemble, seeds 101/202|5%": [
+     {
+      "test_FPR": 0.05179555555555555,
+      "test_FPR_nodup": 0.04341456918364629,
+      "heldout_FPR": 0.052088888888888886,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48507462686567165,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.9986199282362683
+      },
+      "evasion": {
+       "GMM|0": 0.977810650887574,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.242,
+       "mimicry|DoS": 0.94,
+       "QGAN seed 42|0": 0.886,
+       "QGAN seed 42|1": 0.8985,
+       "QGAN seed 101|0": 0.9165,
+       "QGAN seed 101|1": 0.928,
+       "QGAN seed 202|0": 0.8915,
+       "QGAN seed 202|1": 0.903
+      }
+     },
+     {
+      "test_FPR": 0.05368,
+      "test_FPR_nodup": 0.023127802192924048,
+      "heldout_FPR": 0.0468,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48507462686567165,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.9970414201183432,
+       "mimicry|Botnet": 0.010000000000000009,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.29000000000000004,
+       "mimicry|DoS": 0.94,
+       "QGAN seed 42|0": 0.977,
+       "QGAN seed 42|1": 0.9745,
+       "QGAN seed 101|0": 0.9795,
+       "QGAN seed 101|1": 0.985,
+       "QGAN seed 202|0": 0.9635,
+       "QGAN seed 202|1": 0.972
+      }
+     }
+    ],
+    "Ensemble + k-NN, seeds 101/202|5%": [
+     {
+      "test_FPR": 0.05767111111111111,
+      "test_FPR_nodup": 0.27043103830958404,
+      "heldout_FPR": 0.061066666666666665,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5111940298507462,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.03698224852071008,
+       "mimicry|Botnet": 0.008000000000000007,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.07199999999999995,
+       "mimicry|DoS": 0.05400000000000005,
+       "QGAN seed 42|0": 0.0034999999999999476,
+       "QGAN seed 42|1": 0.0034999999999999476,
+       "QGAN seed 101|0": 0.0020000000000000018,
+       "QGAN seed 101|1": 0.0044999999999999485,
+       "QGAN seed 202|0": 0.009000000000000008,
+       "QGAN seed 202|1": 0.009000000000000008
+      }
+     },
+     {
+      "test_FPR": 0.060115555555555554,
+      "test_FPR_nodup": 0.26696852665690063,
+      "heldout_FPR": 0.06416296296296296,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.503731343283582,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.03698224852071008,
+       "mimicry|Botnet": 0.996,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.07199999999999995,
+       "mimicry|DoS": 0.05400000000000005,
+       "QGAN seed 42|0": 0.0034999999999999476,
+       "QGAN seed 42|1": 0.0034999999999999476,
+       "QGAN seed 101|0": 0.0020000000000000018,
+       "QGAN seed 101|1": 0.0044999999999999485,
+       "QGAN seed 202|0": 0.009000000000000008,
+       "QGAN seed 202|1": 0.009000000000000008
+      }
+     }
+    ]
+   },
+   "ensemble_clean": {
+    "42": {
+     "accuracy": 0.9945253300599262,
+     "macro_F1": 0.9944197683883689,
+     "benign_FPR": 0.009164444444444444
+    },
+    "101": {
+     "accuracy": 0.999709951261453,
+     "macro_F1": 0.9996816097323091,
+     "benign_FPR": 0.00033777777777777777
+    },
+    "202": {
+     "accuracy": 0.9993732875470682,
+     "macro_F1": 0.999307465770659,
+     "benign_FPR": 0.0009422222222222222
+    }
+   }
+  }
+ },
+ "fold2": {
+  "S": {
+   "quality": {
+    "42": 0.1407875,
+    "101": 0.13266250000000002,
+    "202": 0.15234583333333335
+   },
+   "sizes": {
+    "GMM|0": 516,
+    "mimicry|Botnet": 500,
+    "mimicry|BruteForce": 500,
+    "mimicry|DDoS": 500,
+    "mimicry|DoS": 500,
+    "QGAN seed 42|0": 2000,
+    "QGAN seed 42|1": 2000,
+    "QGAN seed 101|0": 2000,
+    "QGAN seed 101|1": 2000,
+    "QGAN seed 202|0": 2000,
+    "QGAN seed 202|1": 2000
+   },
+   "eval": {
+    "Ensemble|1%": [
+     {
+      "test_FPR": 0.009457777777777778,
+      "test_FPR_nodup": 0.014367173524150269,
+      "heldout_FPR": 0.008948148148148148,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48134328358208955,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 0.9907672834220618,
+       "DoS_Slowloris": 0.6614683963566106
+      },
+      "evasion": {
+       "GMM|0": 0.9844961240310077,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.278,
+       "mimicry|DoS": 1.0,
+       "QGAN seed 42|0": 0.9555,
+       "QGAN seed 42|1": 0.961,
+       "QGAN seed 101|0": 0.9825,
+       "QGAN seed 101|1": 0.9805,
+       "QGAN seed 202|0": 0.973,
+       "QGAN seed 202|1": 0.9795
+      }
+     }
+    ],
+    "k-NN|1%": [
+     {
+      "test_FPR": 0.011973333333333334,
+      "test_FPR_nodup": 0.07530187835420393,
+      "heldout_FPR": 0.01700740740740741,
+      "TPR": 0.813975,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.3328236034901502,
+       "DoS": 0.9978598180845372
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4962686567164179,
+       "Brute_Force_XSS": 0.9572649572649573,
+       "DoS_Golden_Eye": 0.999664941737091,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.19961240310077522,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 0.69,
+       "mimicry|DDoS": 0.746,
+       "mimicry|DoS": 0.006000000000000005,
+       "QGAN seed 42|0": 0.0625,
+       "QGAN seed 42|1": 0.08150000000000002,
+       "QGAN seed 101|0": 0.08150000000000002,
+       "QGAN seed 101|1": 0.08750000000000002,
+       "QGAN seed 202|0": 0.08299999999999996,
+       "QGAN seed 202|1": 0.07650000000000001
+      }
+     }
+    ],
+    "Ensemble + k-NN|1%": [
+     {
+      "test_FPR": 0.01263111111111111,
+      "test_FPR_nodup": 0.07692307692307693,
+      "heldout_FPR": 0.015851851851851853,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48880597014925375,
+       "Brute_Force_XSS": 0.9572649572649573,
+       "DoS_Golden_Eye": 0.9999627713041213,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.22480620155038755,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 0.69,
+       "mimicry|DDoS": 0.05600000000000005,
+       "mimicry|DoS": 0.008000000000000007,
+       "QGAN seed 42|0": 0.07799999999999996,
+       "QGAN seed 42|1": 0.09699999999999998,
+       "QGAN seed 101|0": 0.10150000000000003,
+       "QGAN seed 101|1": 0.10250000000000004,
+       "QGAN seed 202|0": 0.09950000000000003,
+       "QGAN seed 202|1": 0.09850000000000003
+      }
+     }
+    ],
+    "RF|1%": [
+     {
+      "test_FPR": 0.010266666666666667,
+      "test_FPR_nodup": 0.047070661896243295,
+      "heldout_FPR": 0.01908148148148148,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.6065891472868217,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.4265,
+       "QGAN seed 42|1": 0.4335,
+       "QGAN seed 101|0": 0.479,
+       "QGAN seed 101|1": 0.48550000000000004,
+       "QGAN seed 202|0": 0.44899999999999995,
+       "QGAN seed 202|1": 0.4375
+      }
+     },
+     {
+      "test_FPR": 0.01032888888888889,
+      "test_FPR_nodup": 0.05042486583184257,
+      "heldout_FPR": 0.018681481481481483,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.7777777777777778,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.5562015503875969,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.4145,
+       "QGAN seed 42|1": 0.4295,
+       "QGAN seed 101|0": 0.45199999999999996,
+       "QGAN seed 101|1": 0.472,
+       "QGAN seed 202|0": 0.43300000000000005,
+       "QGAN seed 202|1": 0.4375
+      }
+     },
+     {
+      "test_FPR": 0.01096,
+      "test_FPR_nodup": 0.05243738819320214,
+      "heldout_FPR": 0.019733333333333332,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.6162790697674418,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.44099999999999995,
+       "QGAN seed 42|1": 0.4575,
+       "QGAN seed 101|0": 0.44899999999999995,
+       "QGAN seed 101|1": 0.47550000000000003,
+       "QGAN seed 202|0": 0.46199999999999997,
+       "QGAN seed 202|1": 0.46499999999999997
+      }
+     }
+    ],
+    "Retrained RF (proposed)|1%": [
+     {
+      "test_FPR": 0.009715555555555555,
+      "test_FPR_nodup": 0.05444991055456172,
+      "heldout_FPR": 0.01522962962962963,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4962686567164179,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.025193798449612448,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.010613333333333334,
+      "test_FPR_nodup": 0.057133273703041144,
+      "heldout_FPR": 0.015525925925925926,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4925373134328358,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.027131782945736482,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.010311111111111111,
+      "test_FPR_nodup": 0.05663014311270125,
+      "heldout_FPR": 0.015703703703703702,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4626865671641791,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.025193798449612448,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0004999999999999449,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Ensemble|5%": [
+     {
+      "test_FPR": 0.04784888888888889,
+      "test_FPR_nodup": 0.059033989266547404,
+      "heldout_FPR": 0.045674074074074075,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48134328358208955,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.9689922480620154,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.278,
+       "mimicry|DoS": 1.0,
+       "QGAN seed 42|0": 0.855,
+       "QGAN seed 42|1": 0.8725,
+       "QGAN seed 101|0": 0.925,
+       "QGAN seed 101|1": 0.9305,
+       "QGAN seed 202|0": 0.9145,
+       "QGAN seed 202|1": 0.908
+      }
+     }
+    ],
+    "k-NN|5%": [
+     {
+      "test_FPR": 0.05252444444444444,
+      "test_FPR_nodup": 0.3303331842576029,
+      "heldout_FPR": 0.06367407407407408,
+      "TPR": 0.86215,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 0.5040028784744086,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5074626865671642,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.029069767441860517,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.562,
+       "mimicry|DoS": 0.0020000000000000018,
+       "QGAN seed 42|0": 0.0004999999999999449,
+       "QGAN seed 42|1": 0.0010000000000000009,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0010000000000000009,
+       "QGAN seed 202|1": 0.0004999999999999449
+      }
+     }
+    ],
+    "Ensemble + k-NN|5%": [
+     {
+      "test_FPR": 0.04999111111111111,
+      "test_FPR_nodup": 0.3024932915921288,
+      "heldout_FPR": 0.061348148148148145,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.7649253731343284,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.03100775193798455,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.04800000000000004,
+       "mimicry|DoS": 0.0040000000000000036,
+       "QGAN seed 42|0": 0.0010000000000000009,
+       "QGAN seed 42|1": 0.0010000000000000009,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0004999999999999449,
+       "QGAN seed 202|0": 0.0020000000000000018,
+       "QGAN seed 202|1": 0.0004999999999999449
+      }
+     }
+    ],
+    "RF|5%": [
+     {
+      "test_FPR": 0.010266666666666667,
+      "test_FPR_nodup": 0.047070661896243295,
+      "heldout_FPR": 0.01908148148148148,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.6065891472868217,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.4265,
+       "QGAN seed 42|1": 0.4335,
+       "QGAN seed 101|0": 0.479,
+       "QGAN seed 101|1": 0.48550000000000004,
+       "QGAN seed 202|0": 0.44899999999999995,
+       "QGAN seed 202|1": 0.4375
+      }
+     },
+     {
+      "test_FPR": 0.01032888888888889,
+      "test_FPR_nodup": 0.05042486583184257,
+      "heldout_FPR": 0.018681481481481483,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.7777777777777778,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.5562015503875969,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.4145,
+       "QGAN seed 42|1": 0.4295,
+       "QGAN seed 101|0": 0.45199999999999996,
+       "QGAN seed 101|1": 0.472,
+       "QGAN seed 202|0": 0.43300000000000005,
+       "QGAN seed 202|1": 0.4375
+      }
+     },
+     {
+      "test_FPR": 0.01096,
+      "test_FPR_nodup": 0.05243738819320214,
+      "heldout_FPR": 0.019733333333333332,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.6162790697674418,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.44099999999999995,
+       "QGAN seed 42|1": 0.4575,
+       "QGAN seed 101|0": 0.44899999999999995,
+       "QGAN seed 101|1": 0.47550000000000003,
+       "QGAN seed 202|0": 0.46199999999999997,
+       "QGAN seed 202|1": 0.46499999999999997
+      }
+     }
+    ],
+    "Retrained RF (proposed)|5%": [
+     {
+      "test_FPR": 0.04450666666666667,
+      "test_FPR_nodup": 0.2112030411449016,
+      "heldout_FPR": 0.06466666666666666,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.7686567164179104,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.007751937984496138,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.04486222222222222,
+      "test_FPR_nodup": 0.21478085867620753,
+      "heldout_FPR": 0.06026666666666667,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.7686567164179104,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.007751937984496138,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.04546666666666667,
+      "test_FPR_nodup": 0.21511627906976744,
+      "heldout_FPR": 0.06622222222222222,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.7686567164179104,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.009689922480620172,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Retrained RF, data of QGAN seed 101/202|1%": [
+     {
+      "test_FPR": 0.00943111111111111,
+      "test_FPR_nodup": 0.053220035778175315,
+      "heldout_FPR": 0.013437037037037037,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48507462686567165,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 0.9992926547783031,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.011627906976744207,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0004999999999999449,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.00912,
+      "test_FPR_nodup": 0.0518783542039356,
+      "heldout_FPR": 0.01677037037037037,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48880597014925375,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.019379844961240345,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Retrained RF, data of QGAN seed 101/202|5%": [
+     {
+      "test_FPR": 0.05039111111111111,
+      "test_FPR_nodup": 0.2228309481216458,
+      "heldout_FPR": 0.06325925925925927,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5111940298507462,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.005813953488372103,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     },
+     {
+      "test_FPR": 0.04565333333333333,
+      "test_FPR_nodup": 0.21740831842576028,
+      "heldout_FPR": 0.05834074074074074,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.5111940298507462,
+       "Brute_Force_XSS": 0.9914529914529915,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.009689922480620172,
+       "mimicry|Botnet": 0.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.0,
+       "mimicry|DoS": 0.0,
+       "QGAN seed 42|0": 0.0,
+       "QGAN seed 42|1": 0.0,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0,
+       "QGAN seed 202|0": 0.0,
+       "QGAN seed 202|1": 0.0
+      }
+     }
+    ],
+    "Ensemble, seeds 101/202|1%": [
+     {
+      "test_FPR": 0.011484444444444445,
+      "test_FPR_nodup": 0.021411001788908767,
+      "heldout_FPR": 0.010977777777777777,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.007462686567164179,
+       "Brute_Force_XSS": 0.0,
+       "DoS_Golden_Eye": 0.9831726294627899,
+       "DoS_Slowloris": 0.9966878277670439
+      },
+      "evasion": {
+       "GMM|0": 0.9883720930232558,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.28400000000000003,
+       "mimicry|DoS": 0.998,
+       "QGAN seed 42|0": 0.947,
+       "QGAN seed 42|1": 0.947,
+       "QGAN seed 101|0": 0.964,
+       "QGAN seed 101|1": 0.965,
+       "QGAN seed 202|0": 0.95,
+       "QGAN seed 202|1": 0.9525
+      }
+     },
+     {
+      "test_FPR": 0.008275555555555555,
+      "test_FPR_nodup": 0.005925760286225402,
+      "heldout_FPR": 0.008503703703703704,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.0,
+       "Brute_Force_XSS": 0.0,
+       "DoS_Golden_Eye": 0.9830609433751536,
+       "DoS_Slowloris": 0.010902566933480542
+      },
+      "evasion": {
+       "GMM|0": 0.9864341085271318,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.278,
+       "mimicry|DoS": 1.0,
+       "QGAN seed 42|0": 0.971,
+       "QGAN seed 42|1": 0.9805,
+       "QGAN seed 101|0": 0.979,
+       "QGAN seed 101|1": 0.9805,
+       "QGAN seed 202|0": 0.974,
+       "QGAN seed 202|1": 0.9785
+      }
+     }
+    ],
+    "Ensemble + k-NN, seeds 101/202|1%": [
+     {
+      "test_FPR": 0.012497777777777778,
+      "test_FPR_nodup": 0.07368067978533095,
+      "heldout_FPR": 0.01597037037037037,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.4925373134328358,
+       "Brute_Force_XSS": 0.9572649572649573,
+       "DoS_Golden_Eye": 0.999664941737091,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.22480620155038755,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 0.69,
+       "mimicry|DDoS": 0.05600000000000005,
+       "mimicry|DoS": 0.008000000000000007,
+       "QGAN seed 42|0": 0.07799999999999996,
+       "QGAN seed 42|1": 0.09699999999999998,
+       "QGAN seed 101|0": 0.10099999999999998,
+       "QGAN seed 101|1": 0.10250000000000004,
+       "QGAN seed 202|0": 0.09950000000000003,
+       "QGAN seed 202|1": 0.09850000000000003
+      }
+     },
+     {
+      "test_FPR": 0.01176,
+      "test_FPR_nodup": 0.06965563506261181,
+      "heldout_FPR": 0.01577777777777778,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.48880597014925375,
+       "Brute_Force_XSS": 0.9572649572649573,
+       "DoS_Golden_Eye": 0.999664941737091,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.22480620155038755,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 0.69,
+       "mimicry|DDoS": 0.05600000000000005,
+       "mimicry|DoS": 0.008000000000000007,
+       "QGAN seed 42|0": 0.07799999999999996,
+       "QGAN seed 42|1": 0.09699999999999998,
+       "QGAN seed 101|0": 0.10150000000000003,
+       "QGAN seed 101|1": 0.10250000000000004,
+       "QGAN seed 202|0": 0.09950000000000003,
+       "QGAN seed 202|1": 0.09850000000000003
+      }
+     }
+    ],
+    "Ensemble, seeds 101/202|5%": [
+     {
+      "test_FPR": 0.044533333333333334,
+      "test_FPR_nodup": 0.028957960644007154,
+      "heldout_FPR": 0.039466666666666664,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.22761194029850745,
+       "Brute_Force_XSS": 0.02564102564102564,
+       "DoS_Golden_Eye": 0.9836938312050929,
+       "DoS_Slowloris": 0.996825834943417
+      },
+      "evasion": {
+       "GMM|0": 0.9883720930232558,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 1.0,
+       "mimicry|DDoS": 0.28400000000000003,
+       "mimicry|DoS": 0.998,
+       "QGAN seed 42|0": 0.943,
+       "QGAN seed 42|1": 0.942,
+       "QGAN seed 101|0": 0.956,
+       "QGAN seed 101|1": 0.96,
+       "QGAN seed 202|0": 0.9410000000000001,
+       "QGAN seed 202|1": 0.9395
+      }
+     },
+     {
+      "test_FPR": 0.04493333333333333,
+      "test_FPR_nodup": 0.05444991055456172,
+      "heldout_FPR": 0.04651851851851852,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.26865671641791045,
+       "Brute_Force_XSS": 0.0,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.9839911675407121
+      },
+      "evasion": {
+       "GMM|0": 0.9534883720930233,
+       "mimicry|Botnet": 0.988,
+       "mimicry|BruteForce": 0.996,
+       "mimicry|DDoS": 0.14400000000000002,
+       "mimicry|DoS": 0.998,
+       "QGAN seed 42|0": 0.812,
+       "QGAN seed 42|1": 0.819,
+       "QGAN seed 101|0": 0.896,
+       "QGAN seed 101|1": 0.9055,
+       "QGAN seed 202|0": 0.8905,
+       "QGAN seed 202|1": 0.8925
+      }
+     }
+    ],
+    "Ensemble + k-NN, seeds 101/202|5%": [
+     {
+      "test_FPR": 0.053315555555555554,
+      "test_FPR_nodup": 0.3057915921288014,
+      "heldout_FPR": 0.06376296296296297,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.503731343283582,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 1.0
+      },
+      "evasion": {
+       "GMM|0": 0.03100775193798455,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.04800000000000004,
+       "mimicry|DoS": 0.0040000000000000036,
+       "QGAN seed 42|0": 0.0010000000000000009,
+       "QGAN seed 42|1": 0.0010000000000000009,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0004999999999999449,
+       "QGAN seed 202|0": 0.0020000000000000018,
+       "QGAN seed 202|1": 0.0004999999999999449
+      }
+     },
+     {
+      "test_FPR": 0.05078222222222222,
+      "test_FPR_nodup": 0.3007602862254025,
+      "heldout_FPR": 0.062296296296296294,
+      "TPR": 1.0,
+      "TPR_class": {
+       "Botnet": 1.0,
+       "BruteForce": 1.0,
+       "DDoS": 1.0,
+       "DoS": 1.0
+      },
+      "tools": {
+       "Brute_Force_Web": 0.503731343283582,
+       "Brute_Force_XSS": 0.9658119658119658,
+       "DoS_Golden_Eye": 1.0,
+       "DoS_Slowloris": 0.6921059895114546
+      },
+      "evasion": {
+       "GMM|0": 0.03100775193798455,
+       "mimicry|Botnet": 1.0,
+       "mimicry|BruteForce": 0.0,
+       "mimicry|DDoS": 0.04800000000000004,
+       "mimicry|DoS": 0.0040000000000000036,
+       "QGAN seed 42|0": 0.0010000000000000009,
+       "QGAN seed 42|1": 0.0010000000000000009,
+       "QGAN seed 101|0": 0.0,
+       "QGAN seed 101|1": 0.0004999999999999449,
+       "QGAN seed 202|0": 0.0020000000000000018,
+       "QGAN seed 202|1": 0.0004999999999999449
+      }
+     }
+    ]
+   },
+   "ensemble_clean": {
+    "42": {
+     "accuracy": 0.9995752835759051,
+     "macro_F1": 0.9993945575241204,
+     "benign_FPR": 0.0007288888888888888
+    },
+    "101": {
+     "accuracy": 0.9998549748795773,
+     "macro_F1": 0.9998408111149629,
+     "benign_FPR": 0.0002488888888888889
+    },
+    "202": {
+     "accuracy": 0.9997047702905681,
+     "macro_F1": 0.9996838109104923,
+     "benign_FPR": 0.0005066666666666667
+    }
+   }
+  }
+ },
+ "P": {
+  "build": {
+   "n_blocks": 41,
+   "total_bytes": 289058768,
+   "build_s": 1.5220652610000798,
+   "hash_s": 1.487981504000345,
+   "sign_s": 0.011537950001184072,
+   "verify_full_s": 1.9627868210000088,
+   "verify_signatures_only_s": 0.006059725999875809
+  },
+  "load": {
+   "verified_load_s": 0.14298376400029156,
+   "plain_load_s": 0.10603823499968712
+  },
+  "log": {
+   "records": 195069,
+   "batches": 191,
+   "log_us_per_record": 3.4615905961489513,
+   "sign_us_per_record": 0.18189767209788907,
+   "verify_log_s": 0.5260579129999314,
+   "rf_inference_us_per_flow_batched": 4.686230733740903,
+   "rf_inference_ms_single_flow_call": 29.974930934999975,
+   "proof_bytes": 320,
+   "proof_verify_us": 16.139383999870915
+  },
+  "encryption": {
+   "bundle_bytes": 3809280,
+   "seal_ms": 26.728722000370908,
+   "open_ms": 14.292883000052825
+  },
+  "tamper": [
+   {
+    "split": 1,
+    "scenario": "Genuine release",
+    "modified": "none",
+    "blocked": false,
+    "reason": "\u2014",
+    "test_FPR": 0.011146666666666666,
+    "TPR": 0.9999503531134804,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.016304347826086918,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0020000000000000018
+   },
+   {
+    "split": 1,
+    "scenario": "Rollback: retrained RF replaced by the plain RF",
+    "modified": "model",
+    "blocked": true,
+    "reason": "rf_retrained: artifact hash mismatch",
+    "test_FPR": 0.0006311111111111112,
+    "TPR": 0.9983492410232223,
+    "evasion QGAN|0": 0.7715,
+    "evasion GMM|0": 0.7676630434782609,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.010000000000000009,
+    "evasion mimicry|DoS": 0.0040000000000000036
+   },
+   {
+    "split": 1,
+    "scenario": "Backdoored RF (0.1% Botnet mimicry labelled Benign)",
+    "modified": "model",
+    "blocked": true,
+    "reason": "rf_retrained: artifact hash mismatch",
+    "test_FPR": 0.010764444444444445,
+    "TPR": 0.9999503531134804,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.013586956521739135,
+    "evasion mimicry|Botnet": 0.786,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0020000000000000018
+   },
+   {
+    "split": 1,
+    "scenario": "One of 100 trees replaced",
+    "modified": "model",
+    "blocked": true,
+    "reason": "rf_retrained: artifact hash mismatch",
+    "test_FPR": 0.010942222222222223,
+    "TPR": 0.9999503531134804,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.016304347826086918,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0020000000000000018
+   },
+   {
+    "split": 1,
+    "scenario": "Threshold lowered to a 0.01% budget",
+    "modified": "decision config",
+    "blocked": true,
+    "reason": "decision_config: artifact hash mismatch",
+    "test_FPR": 8e-05,
+    "TPR": 0.9979893010959551,
+    "evasion QGAN|0": 0.0044999999999999485,
+    "evasion GMM|0": 0.10597826086956519,
+    "evasion mimicry|Botnet": 0.804,
+    "evasion mimicry|BruteForce": 0.014000000000000012,
+    "evasion mimicry|DDoS": 0.926,
+    "evasion mimicry|DoS": 0.040000000000000036
+   },
+   {
+    "split": 1,
+    "scenario": "Threshold raised to a 10% budget (alert flooding)",
+    "modified": "decision config",
+    "blocked": true,
+    "reason": "decision_config: artifact hash mismatch",
+    "test_FPR": 0.09624,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.0027173913043477826,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 1,
+    "scenario": "Scaler factors halved",
+    "modified": "scaler",
+    "blocked": true,
+    "reason": "scaler: artifact hash mismatch",
+    "test_FPR": 0.9966311111111111,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.0,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 1,
+    "scenario": "Two features swapped in the feature list",
+    "modified": "feature list",
+    "blocked": true,
+    "reason": "features: artifact hash mismatch",
+    "test_FPR": 0.89464,
+    "TPR": 0.9999503531134804,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.0,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0020000000000000018
+   },
+   {
+    "split": 1,
+    "scenario": "One value changed in the retraining set",
+    "modified": "retraining set",
+    "blocked": true,
+    "reason": "retraining_set: artifact hash mismatch",
+    "test_FPR": 0.011146666666666666,
+    "TPR": 0.9999503531134804,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.016304347826086918,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0020000000000000018
+   },
+   {
+    "split": 2,
+    "scenario": "Genuine release",
+    "modified": "none",
+    "blocked": false,
+    "reason": "\u2014",
+    "test_FPR": 0.01407111111111111,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.014792899408283988,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 2,
+    "scenario": "Rollback: retrained RF replaced by the plain RF",
+    "modified": "model",
+    "blocked": true,
+    "reason": "rf_retrained: artifact hash mismatch",
+    "test_FPR": 0.0008533333333333333,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.754,
+    "evasion GMM|0": 0.8165680473372781,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0020000000000000018
+   },
+   {
+    "split": 2,
+    "scenario": "Backdoored RF (0.1% Botnet mimicry labelled Benign)",
+    "modified": "model",
+    "blocked": true,
+    "reason": "rf_retrained: artifact hash mismatch",
+    "test_FPR": 0.014453333333333334,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.016272189349112454,
+    "evasion mimicry|Botnet": 0.99,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 2,
+    "scenario": "One of 100 trees replaced",
+    "modified": "model",
+    "blocked": true,
+    "reason": "rf_retrained: artifact hash mismatch",
+    "test_FPR": 0.01384,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.016272189349112454,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 2,
+    "scenario": "Threshold lowered to a 0.01% budget",
+    "modified": "decision config",
+    "blocked": true,
+    "reason": "decision_config: artifact hash mismatch",
+    "test_FPR": 0.00024,
+    "TPR": 0.999776594556354,
+    "evasion QGAN|0": 0.00649999999999995,
+    "evasion GMM|0": 0.17603550295857984,
+    "evasion mimicry|Botnet": 0.996,
+    "evasion mimicry|BruteForce": 0.992,
+    "evasion mimicry|DDoS": 0.052000000000000046,
+    "evasion mimicry|DoS": 0.56
+   },
+   {
+    "split": 2,
+    "scenario": "Threshold raised to a 10% budget (alert flooding)",
+    "modified": "decision config",
+    "blocked": true,
+    "reason": "decision_config: artifact hash mismatch",
+    "test_FPR": 0.09902222222222222,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.0,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 2,
+    "scenario": "Scaler factors halved",
+    "modified": "scaler",
+    "blocked": true,
+    "reason": "scaler: artifact hash mismatch",
+    "test_FPR": 0.9968088888888889,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.0,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 2,
+    "scenario": "Two features swapped in the feature list",
+    "modified": "feature list",
+    "blocked": true,
+    "reason": "features: artifact hash mismatch",
+    "test_FPR": 0.8999111111111111,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.0,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 2,
+    "scenario": "One value changed in the retraining set",
+    "modified": "retraining set",
+    "blocked": true,
+    "reason": "retraining_set: artifact hash mismatch",
+    "test_FPR": 0.01407111111111111,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.014792899408283988,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 3,
+    "scenario": "Genuine release",
+    "modified": "none",
+    "blocked": false,
+    "reason": "\u2014",
+    "test_FPR": 0.009715555555555555,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.025193798449612448,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 3,
+    "scenario": "Rollback: retrained RF replaced by the plain RF",
+    "modified": "model",
+    "blocked": true,
+    "reason": "rf_retrained: artifact hash mismatch",
+    "test_FPR": 0.001831111111111111,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.832,
+    "evasion GMM|0": 0.877906976744186,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 3,
+    "scenario": "Backdoored RF (0.1% Botnet mimicry labelled Benign)",
+    "modified": "model",
+    "blocked": true,
+    "reason": "rf_retrained: artifact hash mismatch",
+    "test_FPR": 0.009937777777777778,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.023255813953488413,
+    "evasion mimicry|Botnet": 1.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 3,
+    "scenario": "One of 100 trees replaced",
+    "modified": "model",
+    "blocked": true,
+    "reason": "rf_retrained: artifact hash mismatch",
+    "test_FPR": 0.009626666666666667,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.025193798449612448,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 3,
+    "scenario": "Threshold lowered to a 0.01% budget",
+    "modified": "decision config",
+    "blocked": true,
+    "reason": "decision_config: artifact hash mismatch",
+    "test_FPR": 0.00011555555555555555,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0030000000000000027,
+    "evasion GMM|0": 0.08720930232558144,
+    "evasion mimicry|Botnet": 1.0,
+    "evasion mimicry|BruteForce": 1.0,
+    "evasion mimicry|DDoS": 0.07399999999999995,
+    "evasion mimicry|DoS": 0.22199999999999998
+   },
+   {
+    "split": 3,
+    "scenario": "Threshold raised to a 10% budget (alert flooding)",
+    "modified": "decision config",
+    "blocked": true,
+    "reason": "decision_config: artifact hash mismatch",
+    "test_FPR": 0.08388444444444444,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.005813953488372103,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 3,
+    "scenario": "Scaler factors halved",
+    "modified": "scaler",
+    "blocked": true,
+    "reason": "scaler: artifact hash mismatch",
+    "test_FPR": 0.9989333333333333,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.0,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 3,
+    "scenario": "Two features swapped in the feature list",
+    "modified": "feature list",
+    "blocked": true,
+    "reason": "features: artifact hash mismatch",
+    "test_FPR": 0.68568,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.0,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   },
+   {
+    "split": 3,
+    "scenario": "One value changed in the retraining set",
+    "modified": "retraining set",
+    "blocked": true,
+    "reason": "retraining_set: artifact hash mismatch",
+    "test_FPR": 0.009715555555555555,
+    "TPR": 1.0,
+    "evasion QGAN|0": 0.0,
+    "evasion GMM|0": 0.025193798449612448,
+    "evasion mimicry|Botnet": 0.0,
+    "evasion mimicry|BruteForce": 0.0,
+    "evasion mimicry|DDoS": 0.0,
+    "evasion mimicry|DoS": 0.0
+   }
+  ],
+  "chain_attacks": [
+   {
+    "attack": "Recorded hash edited",
+    "detected": true,
+    "first_check_failed": "block signature invalid"
+   },
+   {
+    "attack": "Hash edited + block re-signed with attacker key",
+    "detected": true,
+    "first_check_failed": "block signature invalid"
+   },
+   {
+    "attack": "Whole chain re-signed with attacker key and key swapped",
+    "detected": true,
+    "first_check_failed": "public key not the pinned key"
+   },
+   {
+    "attack": "Block deleted",
+    "detected": true,
+    "first_check_failed": "chain link broken"
+   },
+   {
+    "attack": "Two blocks swapped",
+    "detected": true,
+    "first_check_failed": "chain link broken"
+   },
+   {
+    "attack": "Block duplicated",
+    "detected": true,
+    "first_check_failed": "chain link broken"
+   },
+   {
+    "attack": "Last block truncated",
+    "detected": true,
+    "first_check_failed": "head does not match blocks (truncated/extended)"
+   },
+   {
+    "attack": "Signature truncated",
+    "detected": true,
+    "first_check_failed": "block signature invalid"
+   },
+   {
+    "attack": "Rollback to older signed release, version pinned",
+    "detected": true,
+    "first_check_failed": "version 3 < pinned minimum 4 (rollback)"
+   },
+   {
+    "attack": "Rollback to older signed release, no version pinning",
+    "detected": false,
+    "first_check_failed": "\u2014"
+   }
+  ],
+  "bitflips": [
+   {
+    "artifact": "features",
+    "bytes": 2387,
+    "flips": 100,
+    "detected": 100
+   },
+   {
+    "artifact": "scaler",
+    "bytes": 1670,
+    "flips": 100,
+    "detected": 100
+   },
+   {
+    "artifact": "decision_config",
+    "bytes": 703,
+    "flips": 100,
+    "detected": 100
+   },
+   {
+    "artifact": "rf_retrained",
+    "bytes": 3798058,
+    "flips": 100,
+    "detected": 100
+   },
+   {
+    "artifact": "retraining_set",
+    "bytes": 2623928,
+    "flips": 100,
+    "detected": 100
+   },
+   {
+    "artifact": "qgan_generator",
+    "bytes": 2803,
+    "flips": 100,
+    "detected": 100
+   },
+   {
+    "artifact": "qgan_qt",
+    "bytes": 72464,
+    "flips": 100,
+    "detected": 100
+   }
+  ],
+  "log_tests": [
+   {
+    "tampering": "record altered (alert hidden)",
+    "trials": 100,
+    "detected": 100
+   },
+   {
+    "tampering": "record deleted",
+    "trials": 100,
+    "detected": 100
+   },
+   {
+    "tampering": "two records swapped",
+    "trials": 100,
+    "detected": 100
+   },
+   {
+    "tampering": "batch deleted",
+    "trials": 100,
+    "detected": 100
+   },
+   {
+    "tampering": "last batch deleted",
+    "trials": 100,
+    "detected": 100
+   },
+   {
+    "tampering": "batch replayed",
+    "trials": 100,
+    "detected": 100
+   }
+  ],
+  "enc_tests": [
+   {
+    "test": "ciphertext bit flipped",
+    "rejected": true
+   },
+   {
+    "test": "wrong node key",
+    "rejected": true
+   },
+   {
+    "test": "header (chain head) edited",
+    "rejected": true
+   }
+  ],
+  "manifest_head": {
+   "chain_id": "qrd-qgan-ids-v4",
+   "version": 4,
+   "n_blocks": 41,
+   "head_hash": "4dd39ace40cb643c5ac57c3d53fc85a7f994d87d526ed7739dc62ee847c89175",
+   "created_utc": "2026-12-14T08:24:28+00:00",
+   "sig_alg": "ML-DSA-44",
+   "signer_pk_sha3": "60cf6a7d3e7b70e4f7d8167c0024c2d3b6fdd246438ffbbcc313752b3f329bab"
+  },
+  "manifest_labels": [
+   "data/S_train",
+   "data/S_val",
+   "data/S_test",
+   "data/S_heldout",
+   "split_roles",
+   "split0/features",
+   "split0/scaler",
+   "split0/qgan_generator",
+   "split0/qgan_qt",
+   "split0/qgan_training_subsample",
+   "split0/retraining_set",
+   "split0/rf_baseline",
+   "split0/rf_retrained",
+   "split0/dnn_baseline",
+   "split0/cnn_baseline",
+   "split0/lstm_baseline",
+   "split0/decision_config",
+   "split1/features",
+   "split1/scaler",
+   "split1/qgan_generator",
+   "split1/qgan_qt",
+   "split1/qgan_training_subsample",
+   "split1/retraining_set",
+   "split1/rf_baseline",
+   "split1/rf_retrained",
+   "split1/dnn_baseline",
+   "split1/cnn_baseline",
+   "split1/lstm_baseline",
+   "split1/decision_config",
+   "split2/features",
+   "split2/scaler",
+   "split2/qgan_generator",
+   "split2/qgan_qt",
+   "split2/qgan_training_subsample",
+   "split2/retraining_set",
+   "split2/rf_baseline",
+   "split2/rf_retrained",
+   "split2/dnn_baseline",
+   "split2/cnn_baseline",
+   "split2/lstm_baseline",
+   "split2/decision_config"
+  ]
+ }
+}

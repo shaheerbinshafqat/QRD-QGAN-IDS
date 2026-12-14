@@ -1,0 +1,23 @@
+controlled features,extra features,detector,attack,Botnet,BruteForce,DDoS,DoS,mean
+8,most important to the retrained RF,Retrained RF (proposed),best-of-K mimicry,0.0,0.0,0.0,0.0,0.0
+8,most important to the retrained RF,Retrained RF (proposed),label-only search,0.0,0.0,0.0,0.0,0.0
+8,most important to the retrained RF,Ensemble + k-NN,best-of-K mimicry,91.7,66.7,55.0,64.0,69.4
+8,most important to the retrained RF,Ensemble + k-NN,label-only search,33.0,0.7,76.0,0.0,27.4
+12,most important to the retrained RF,Retrained RF (proposed),best-of-K mimicry,24.7,33.0,34.7,31.3,30.9
+12,most important to the retrained RF,Retrained RF (proposed),label-only search,0.0,0.0,0.0,0.3,0.1
+12,most important to the retrained RF,Ensemble + k-NN,best-of-K mimicry,91.7,66.7,91.0,67.3,79.2
+12,most important to the retrained RF,Ensemble + k-NN,label-only search,12.3,0.0,62.0,0.0,18.6
+12,random,Retrained RF (proposed),best-of-K mimicry,25.3,0.0,0.3,0.3,6.5
+12,random,Ensemble + k-NN,best-of-K mimicry,91.7,66.7,54.7,64.3,69.4
+16,most important to the retrained RF,Retrained RF (proposed),best-of-K mimicry,59.3,100.0,94.3,94.7,87.1
+16,most important to the retrained RF,Retrained RF (proposed),label-only search,0.3,0.0,7.7,0.0,2.0
+16,most important to the retrained RF,Ensemble + k-NN,best-of-K mimicry,99.7,100.0,94.0,99.7,98.4
+16,most important to the retrained RF,Ensemble + k-NN,label-only search,2.0,0.0,39.7,0.3,10.5
+16,random,Retrained RF (proposed),best-of-K mimicry,25.3,33.3,0.3,2.7,15.4
+16,random,Ensemble + k-NN,best-of-K mimicry,91.7,66.7,86.0,99.0,85.8
+20,most important to the retrained RF,Retrained RF (proposed),best-of-K mimicry,100.0,100.0,100.0,100.0,100.0
+20,most important to the retrained RF,Retrained RF (proposed),label-only search,0.7,0.0,0.3,0.0,0.2
+20,most important to the retrained RF,Ensemble + k-NN,best-of-K mimicry,100.0,100.0,99.3,100.0,99.8
+20,most important to the retrained RF,Ensemble + k-NN,label-only search,0.0,0.0,17.3,0.0,4.3
+20,random,Retrained RF (proposed),best-of-K mimicry,65.3,99.7,8.0,80.0,63.2
+20,random,Ensemble + k-NN,best-of-K mimicry,99.7,100.0,93.7,99.3,98.2

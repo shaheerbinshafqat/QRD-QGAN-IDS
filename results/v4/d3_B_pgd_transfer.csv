@@ -1,0 +1,6 @@
+detector,Botnet,BruteForce,DDoS,DoS
+Ensemble,99.7,33.7,100.0,86.7
+k-NN,0.0,0.0,0.0,0.0
+Ensemble + k-NN,0.0,0.0,0.0,0.0
+RF,0.0,0.0,0.0,0.0
+Retrained RF (proposed),0.0,0.0,0.0,0.0

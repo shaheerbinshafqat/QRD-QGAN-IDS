@@ -5,138 +5,163 @@ Code and results for the paper
 > **Defending Network Intrusion Detection Against Hybrid-QGAN Feature-Space Evasion, with Post-Quantum Model Provenance**
 > Shaheer Bin Shafqat and Qaisar Shafi, FAST-NUCES (under review, *Journal of Information Security and Applications*)
 
-A hybrid quantum GAN (8 qubits, 6 layers, 120 trainable parameters; simulated with PennyLane) learns benign flow features and produces flows that evade a five-class IDS (an ensemble of a DNN, a CNN and an LSTM) on BCCC-CSE-CIC-IDS2018. The repository covers:
+A hybrid quantum GAN (8 qubits, 6 layers, 120 trainable parameters; simulated with PennyLane) learns benign flow features. An attacker writes these generated values into the 8 features it controls of a flow, so that a five-class IDS on BCCC-CSE-CIC-IDS2018 classifies the flow as benign.
 
-- the data audit and the rebuilt, session-balanced data;
-- the attack, with non-learned and classical baselines;
-- the defense (adversarial retraining, ensemble weighting, temperature scaling and a confidence override) and its evaluation over five independent runs;
-- a provenance layer based on ML-DSA-44 and ML-KEM-512.
+**Proposed defense:**
+1. **Adversarially retrained random forest.** A random forest retrained with QGAN samples built on training flows.
+2. **Post-quantum provenance layer.** It uses ML-DSA-44 and ML-KEM-512 (liboqs) and provides:
+   - a signed hash chain over the data, models and decision configuration;
+   - verify-then-load with a pinned key and minimum version;
+   - a signed Merkle decision log;
+   - an encrypted deployment bundle.
 
-## Main results (mean over 5 runs, revision v1.8)
+**Baselines:** the DNN–CNN–LSTM ensemble of the base paper, the ensemble with a k-NN distance-to-benign layer, a plain random forest, anomaly detectors (isolation forest, Mahalanobis, autoencoder) and a consistency-rule check.
 
-| | Evasion |
-|---|---|
-| Undefended ensemble | 99.34% |
-| Non-learned benign marginals, undefended | 99.49% |
-| Full defense, same generator | 11.15% |
-| Full defense, 4 unseen QGANs | 13.60% |
-| Full defense, matched classical GAN (160 parameters) | 10.02% |
-| Full defense, QGAN features on real attack flows | 0.6–7.5% |
-| Full defense, PGD (white-box) | 52.21% |
-| Full defense, adaptive attacker | 17.83% |
+## Main results
 
-- **False positives.** The full defense raises the benign false-positive rate from 0.03% to 5.70%. On two unseen capture days it is 4.91%.
-- **Matched false-positive rate.** At the same rate (5.7%), a threshold on the undefended ensemble leaves 84.6% evasion by unseen QGANs.
-- **Provenance.** The provenance layer blocks all 7 tampering scenarios tested, including a rollback that would restore 99.25% evasion.
+The grouped splits hold out whole benign capture days and attack time blocks (3 splits, features re-selected inside each split). The table shows evasion (%) at a 1% false-positive budget set on benign validation flows. Each value is the mean over 3 splits × 2 attack sets (from [`results/v4/d4_S_1pct.csv`](results/v4/d4_S_1pct.csv)).
 
-All tables and figures are in [`results/`](results/).
+| Detector | Test FPR | Real-attack TPR | QGAN | Gaussian mixture | Mimicry, attacker's own benign traffic |
+|---|---|---|---|---|---|
+| Ensemble (base paper) | 1.19 | 98.2 | 97.9 | 99.0 | 85.0 |
+| Ensemble + k-NN | 1.15 | 99.9 | 11.9 | 24.6 | 45.0 |
+| Random forest | 0.77 | 100.0 | 51.7 | 60.0 | 0.1 |
+| **Retrained random forest (proposed)** | 1.17 | 100.0 | **0.0** | **1.7** | **0.0** |
+
+**Robustness of the proposed defense**
+- **QGAN training seeds.** Evasion is 0.0% for all three QGAN training seeds on every split. It is also 0.0% when the forest is retrained on the data of a different seed (`d4`).
+- **Other ways of building the attack.** 0% for: no fidelity filter, QGAN values written into real attack flows, the tuned classical GAN, the Gaussian copula, 12 controlled features (`d3`, Part A).
+- **Weakest constructions.** The nearest-neighbour donor gives 0.4% and eight other controlled features give 8.1% (`d3`, Part A).
+- **Black-box attacks, 300 queries.** Score-based, label-only and best-of-K mimicry all give 0% (`d2`).
+- **Gradient attack (PGD).** PGD transferred from the ensemble gives 0% (`d3`, Part B).
+- **Unseen attack tools.** Detection rates: GoldenEye 100%, XSS 99.1%, Slowloris 69.2%, web brute force 49.5%.
+- **Unseen benign days.** False-positive rate 1.5%.
+
+**Provenance layer**
+- **The chain:** 41 blocks, 276 MiB, version 4 ([`results/v4/provenance/`](results/v4/provenance/)).
+- **Tampering:** all 8 scenarios are blocked before loading (`d4`, Part P). Unblocked, they would have done serious damage:
+  - a rollback to the plain forest gives 78.6% QGAN evasion;
+  - a backdoored forest gives 92.5% Botnet mimicry evasion, with FPR and TPR unchanged;
+  - a halved scaler gives 99.8% FPR.
+- **Overhead:** verify-then-load takes 143 ms, against 106 ms for a plain load.
+
+**Limitations**
+- **Benign traffic close to training flows.** On benign test flows with no near-duplicate in training, the false-positive rate is 5.7% at the 1% budget.
+- **More controlled features.** An attacker who controls more of the forest's most important features evades more often (best-of-K mimicry):
+
+  | Features controlled | Evasion (%) |
+  |---|---|
+  | 12 | 30.9 |
+  | 16 | 87.1 |
+  | 20 | 100 |
+
+- **Lower budgets.** At a 0.1% budget, mimicry evasion rises to 15.4%; at 0.01%, to 55.6% (`d3`, Part C).
+- **Spliced flows.** The retrained forest also flags 95.7% of spliced benign–benign flows, so part of what it detects is splicing itself (`d2`).
+- **Provenance scope.** The provenance layer detects changes made after signing. It does not detect data poisoned before signing (`d3`, Part D), or a rollback when the verifier pins no minimum version.
+
+The random split (5 runs, stratified) is kept as a reference: [`results/v2/`](results/v2/) and [`results/v3/`](results/v3/).
+
+## Data issues found in BCCC-CSE-CIC-IDS2018
+
+1. **Timestamp artifact.** For flows without an inter-arrival time, the flow analyser stored the packet's Unix timestamp (≈1.52×10⁹ s) in `packet_IAT_max` and `fwd_packets_IAT_max`. Decoded, these values are the capture days, so they reveal the class. Models trained on the uncleaned data plateau at 91% accuracy. See `notebooks/audit/R0c_Timestamp_Artifact_Check` and `v2/R11_FeatureAudit_SinglePacket`.
+2. **Refused connections labelled as attacks.** All flows labelled FTP brute force and DoS SlowHTTPTest are refused connection attempts (at most two packets, no payload) that never carried an attack. 66% of no-content flows share their exact feature vector with a flow of another class. See `notebooks/v2/P2b_Conflict_Diagnosis` and `P2_Session_Splits`.
+
+The rebuilt data removes no-content flows and sets inter-arrival values above 10⁶ s to 0; after cleaning, no feature vector carries two labels.
 
 ## Repository layout
 
 ```
-setup/              helper modules: copy these to the Drive project root
-notebooks/pipeline/ 01–03: raw data → original pools → feature selection (defines the 25 + 8 features)
-notebooks/audit/    R0, R0b, R0c: audit of the original data that found the timestamp artifact (paper Sect. 4.2)
-notebooks/v2/       P1–P2: rebuilt, session-balanced data; R2–R12: all experiments of the paper; R6: figures and tables
-notebooks/v3/       third review round: A1–A3, B1–B5, C1–C2 (see "Third review round" below); Z: hash manifest and split IDs
-results/v3/         result files of the v3 notebooks (JSON / CSV)
-results/v3/release/ hash manifest (SHA3-256 of all 675 artifacts), split flow IDs, per-split feature lists
-results/figures/    paper figures (v1.8)
-results/tables/     LaTeX tables and CSVs used in the paper (v1.8)
-tools/              package_release_assets.ipynb: builds the archive of trained artifacts
+setup/               helper modules (config, checkpoints, plotting): copy to the Drive project root
+notebooks/pipeline/  01–03: raw data → pools → feature selection (defines the 25 classifier + 8 generator features)
+notebooks/audit/     R0, R0b, R0c: audit of the first data version (found the timestamp artifact)
+notebooks/v2/        P1–P2b: rebuilt, session-balanced data; R2–R12: random-split experiments; R7: signing keys and liboqs build
+notebooks/v3/        A1–A3, B1–B5: random-split analyses; C1–C2: grouped splits; Z: split IDs and hash manifest
+notebooks/v4/        D1–D4b: the proposed defense on the grouped splits, attacks against it, provenance layer
+results/v2/          result files of R4, R5, R8–R12
+results/v3/          result files of A1–C2; release/: split flow IDs, per-split feature lists, hash manifest
+results/v4/          result files of D1–D4b; provenance/: signed manifest (v4) and decision configurations
 ```
+
+Notebook outputs are cleared. Every number above comes from the JSON/CSV files in `results/`.
+
+## Where each result comes from
+
+| Topic | Notebook(s) | Result file(s) |
+|---|---|---|
+| Data audit (timestamp artifact, refused connections, duplicates) | `audit/R0c`, `v2/P2b`, `v2/R11`, `v3/A2` | `results/v2/r11_*`, `results/v3/a2_results.json` |
+| Rebuilt data, random split with held-out sessions | `v2/P1`, `v2/P2` | `results/v3/release/split_ids_random.csv.gz` |
+| Grouped splits, per-split features, QGAN per split | `v3/C1` | `results/v3/release/split_ids_grouped.csv.gz`, `grouped_split_<k>_features.json` |
+| QGAN training and quality | `v2/R2`, `v3/C1`, `v4/D4a` | `results/v4/d4_results.json` (KS per split and seed) |
+| Baselines and the ensemble + k-NN defense on the grouped splits | `v3/C2` | `results/v3/c2_results.json` |
+| Consistency rules, rule-check baseline, mimicry with the attacker's own traffic | `v4/D1` | `results/v4/d1_results.json` |
+| Benign–benign splices, black-box attacks, retrained forest | `v4/D2` | `results/v4/d2_results.json` |
+| Proposed defense: all constructions and generators, anomaly detectors, more controlled features, PGD transfer, 0.1% / 0.01% budgets, throughput, poisoning | `v4/D3` | `results/v4/d3_*.csv`, `d3_results.json` |
+| Three QGAN seeds per split, cross-seed retraining, ensemble seeds | `v4/D4a`, `v4/D4b` (Part S) | `results/v4/d4_S_*.csv` |
+| Provenance layer, tampering, chain attacks, decision log, encrypted bundle, overheads | `v4/D4b` (Part P) | `results/v4/d4_P_tamper.csv`, `results/v4/provenance/` |
+| Generators compared (classical GAN, GMM, copula, TVAE, CTGAN) | `v2/R4`, `v2/R10`, `v3/B2` | `results/v2/r4_results.json`, `r10_results.json`, `results/v3/b2_results.json` |
+| Random split: retraining stages S0–S4, labelling, per-model results | `v2/R3`, `R5`, `R8`, `R9`, `R12`, `v3/A1` | `results/v2/`, `results/v3/a1/` |
+| Random split: tabular models, leave-one-tool-out, constructions, k-NN layer | `v3/B1`–`B5`, `A3` | `results/v3/*_results.json` |
 
 ## Running order
 
-All notebooks run on Google Colab with Google Drive mounted. The project root is `/content/drive/MyDrive/QRD_QGAN_IDS/`; change `DRIVE_PATH` in `setup/config.py` to use another location.
+All notebooks run on Google Colab with Google Drive mounted.
+- **Project root:** `/content/drive/MyDrive/QRD_QGAN_IDS/`. To use another location, change `DRIVE_PATH` in `setup/config.py`.
+- **Restart-safe:** every notebook saves to Drive and resumes after a disconnect, so you can always rerun all cells.
+- **Free Colab plan:** run one notebook per session.
 
-- **Outputs.** The `v2` notebooks write everything to `QRD_QGAN_IDS/revision2/`.
-- **Resuming.** Every notebook saves its progress to Drive and resumes after a disconnect, so rerunning all cells is safe.
-- **Free Colab plan.** Run one notebook per session.
-- **Seeds.** 42, 101, 202, 303 and 404.
+1. **Data.**
+   - Download BCCC-CSE-CIC-IDS2018 from the Behaviour-Centric Cybersecurity Center (York University) and put the 34 CSV files in `QRD_QGAN_IDS/data/raw/`.
+   - Copy the files in `setup/` to `QRD_QGAN_IDS/`.
+   - Run `pipeline/01–03` (feature lists), then `v2/P1` and `v2/P2` (rebuilt data and splits). `audit/R0`, `R0b` and `R0c` need the first data version; they are included as the record of the audit.
+2. **Random split.** Run `v2/R2` (QGAN, 5 seeds), then `R3`, then `R4`, `R5`, `R8`–`R12`, then `v3/A1`–`B5`.
+   - Order within `v3`: B1b before B3; B3 before B2 and B4; B4 before B4b and B5.
+3. **Grouped splits.** `v3/C1` → `v3/C2` → `v4/D1`, `v4/D2` → `v4/D3` → `v4/D4a` → `v4/D4b`.
+   - `D4b` needs Cell 1 of `v2/R7`, which builds liboqs once and creates the signing and node key pairs in `revision2/r7/keys/`.
 
-| # | Notebook | Purpose | Hardware, time |
-|---|---|---|---|
-| 1 | `pipeline/01_pool_extraction` | Deduplicated, validated pool per class (original data) | CPU, about 8 h, resumable |
-| 2 | `pipeline/02_data_preparation` | Balanced sample and column classification (original data) | CPU, about 30 min |
-| 3 | `pipeline/03_feature_selection` | 25 classifier features (MI + redundancy filter) and 8 generator features (suitability score); writes `checkpoints/phase2/selected_features.json` | CPU, about 10 min |
-| – | `audit/R0`, `R0b`, `R0c` | Audit of the original data (timestamp artifact, accuracy ceiling). Optional; R0 and R0b need artifacts of the first version | CPU, 10–20 min each |
-| 4 | `v2/P1_Session_Pools` | Uniform random sample of every capture session (class × label × day) from the 34 raw files; ≥2 packets | CPU, 3–6 h, resumes per file |
-| 5 | `v2/P2_Session_Splits` | Removes no-content flows, builds train/val/test (70/15/15) and the held-out sessions, scaler, data gates, DDoS cross-tool test | CPU, 30–45 min |
-| – | `v2/P2b_Conflict_Diagnosis` | Diagnosis that found the refused FTP / SlowHTTPTest connections. Optional | CPU, about 5 min |
-| 6 | `v2/R2_QGAN_5Seeds` | Hybrid QGAN, 5 independent runs | CPU, about 90 min per run |
-| 7 | `v2/R3_Pipeline_5Seeds` | Adversarial sets, baselines, retraining, decision layer (S0–S4), held-out sessions | T4 GPU, 20–30 min per run |
-| 8 | `v2/R4_Unseen_Attacks_Adaptive` | 4-layer QGAN, classical GAN, FGSM/PGD, adaptive attacker | CPU, 2.5–3 h |
-| 9 | `v2/R5_Statistics` | Paired tests (Holm), CIs, QGAN vs. classical, τ sweep, base rates, coverage/density | CPU, about 5 min |
-| 10 | `v2/R8_Confusion_Matrices` | Per-model confusion matrices | CPU, 10–15 min |
-| 11 | `v2/R9_Per_Model_Pipeline` | Evasion per model at each defense step | CPU, 10–15 min |
-| 12 | `v2/R10_Baselines_MatchedFPR_AttackDonors_GenSize` | Non-learned baselines, matched-FPR comparison, QGAN features on attack flows, classical size sweep, joint realism (C2ST, correlation error) | CPU, 1–1.5 h, resumable |
-| 13 | `v2/R11_FeatureAudit_SinglePacket` | Capture-day and tool signals, feature groups, feature re-selection, single-packet and no-content flows | CPU, 45–75 min |
-| 14 | `v2/R12_Labelling` | Retraining with an Adversarial class and with binary labels; matched-FPR comparison | T4 GPU, 1.5–2 h, resumable |
-| 15 | `v2/R7_PQC_Provenance` | Signed hash chain, verify-then-load, tampering tests, signed decision log, encrypted bundle, costs | CPU; first run builds liboqs (15–20 min, cached) |
-| 16 | `v2/R6_Figures_Tables` | All paper figures and LaTeX tables into `revision2/r6/` | CPU, about 3 min |
+| Notebook | Hardware | Time |
+|---|---|---|
+| `v3/C1` | CPU | ~5 h, 2 sessions |
+| `v3/C2` | T4 GPU | ~1 h |
+| `v4/D1` | T4 GPU | 20–40 min |
+| `v4/D2` | T4 GPU | 60–90 min |
+| `v4/D3` | T4 GPU | 2.5–3.5 h |
+| `v4/D4a` | CPU | ~1 h per QGAN, 6 QGANs |
+| `v4/D4b` | T4 GPU | ~1–1.5 h |
 
-## Third review round (v3 notebooks)
+Outputs go to `QRD_QGAN_IDS/revision2/` (`v2` notebooks), `revision2/v3/` (`v3` notebooks) and `revision2/v4/` (`v4` notebooks).
 
-These notebooks answer the third review. They reuse the `v2` data and runs and write to `QRD_QGAN_IDS/revision2/v3/<name>/`; each result file is copied to [`results/v3/`](results/v3/). All are restart-safe.
+Packages: `pennylane` (QGAN notebooks) and `liboqs-python==0.16.0.2` (`R7`, `D4b`), installed by the notebooks; everything else is on Colab (see `requirements.txt`). Seeds: 42, 101, 202 (grouped splits); 42, 101, 202, 303, 404 (random split).
 
-| Notebook | Review comments | What it does | Hardware, time | Output |
-|---|---|---|---|---|
-| `v3/A1_Canonical_Results` | 12, 13 | One aggregation rule (pipeline run as unit; generator run for generator metrics), recomputes every table cell, consistency check against the paper | CPU, ~2 min | `a1/` |
-| `v3/A2_Duplicate_Check` | 4 | Exact and near-duplicate flows across splits; results on the near-duplicate-free test set; split IDs | CPU, ~15 min | `a2_results.json` |
-| `v3/A3_OperatingPoints_Constraints` | 1, 11 | Continuous score, matched false-positive rates, feature constraints derived from real flows, repair (projection) | T4, ~30 min | `a3_results.json` |
-| `v3/B1_OOD_Baselines_Constraints` | 2 | Benign-only detectors (k-NN, isolation forest, …) at equal false-positive rate | T4, ~45 min | `b1_results.json` |
-| `v3/B1b_Layered_Defense` | 2, 10 | Classifier + k-NN layered defense, mimicry, PGD against the layered defense, cost | T4, ~60 min | `b1b_results.json` |
-| `v3/B3_Constructions_BlackBox` | 10 | Other attack constructions (no filter, matched donor, other feature sets) and score-based black-box search | T4, 60–90 min | `b3_results.json` |
-| `v3/B2_Generator_Baselines` | 8, 9 | Tuned classical GAN (18 settings), Gaussian mixture, copula, TVAE, CTGAN; quality, cost, evasion | T4, 70–100 min | `b2_results.json` |
-| `v3/B4_Tabular_Baselines` | 15 | Gradient-boosted trees, random forest, tuned MLP (tuned on validation), plain and retrained, alone and layered | T4, 1.5–2.5 h | `b4_results.json` |
-| `v3/B4b_RF_Checks` | 15, 1 | Fixed k-NN share, benign–benign splices, black-box search against the random forest | T4, 45–75 min | `b4b_results.json` |
-| `v3/B5_Leave_One_Tool_Out` | 5, 3 | Leave-one-tool-out folds (8 tools) for HGB and the ensemble, with and without the k-NN layer | T4, 1.5–2 h | `b5_results.json` |
-| `v3/C1_Grouped_Splits_Features_QGAN` | 3, 7, 14 | 3 grouped splits (benign by capture day, attacks by time block with buffers), feature selection inside each split, one QGAN per split | CPU, ~5 h (2 sessions) | `revision2/v3/c/` |
-| `v3/C2_Grouped_Pipeline` | 3, 7, 14 | Full pipeline on the grouped splits, QGAN and Gaussian-mixture attacks, hierarchical bootstrap | T4, ~1 h | `c2_results.json` |
-| `v3/Z_Hash_Manifest_Split_IDs` | 19 | SHA3-256 manifest of all artifacts, split identifiers, verification cell | CPU, 10–20 min | `revision2/v3/release/` |
+## Availability
 
-Running order: A1–A3 and B1 need the `v2` runs; B1b before B3; B3 before B2 and B4 (they reuse its k-NN cache); B4 before B4b and B5; C1 before C2.
-
-## Code and artifact availability
-
-The repository is private during review; code and artifacts are available on reasonable request.
-- **Data:** the raw data are public (BCCC-CSE-CIC-IDS2018). The flow IDs of every split ([`results/v3/release/split_ids_random.csv.gz`](results/v3/release/), `split_ids_grouped.csv.gz`) rebuild the exact data used; the features chosen inside each grouped split are in `grouped_split_<k>_features.json`.
-- **Artifacts:** trained generators, adversarial attack sets and trained models are not redistributed (dual use). Every artifact used for the paper (675 files) is listed with its SHA3-256 hash in [`results/v3/release/hash_manifest.csv`](results/v3/release/hash_manifest.csv). The same files are frozen in one archive (`pass3_v1.9_artifacts.tar`); requests are served from that archive, so later work cannot change what is shared, and every file can be checked against the manifest (cell 3 of `v3/Z_Hash_Manifest_Split_IDs`). Re-running the notebooks recreates them; retrained models reproduce the reported results within run-to-run variation, not bit for bit (GPU non-determinism).
-- **Never included:** private signing keys.
-
-## Reproducing
-
-1. **Get the data.** Download BCCC-CSE-CIC-IDS2018 from the Behaviour-Centric Cybersecurity Center (BCCC), York University, and place the 34 CSV files in `QRD_QGAN_IDS/data/raw/`. The raw data are not redistributed here.
-2. **Copy the helpers.** Upload the five files in `setup/` to `QRD_QGAN_IDS/`.
-3. **Run the notebooks** in the order above.
-   - Steps 1–3 only define the feature lists. If you received `selected_features.json`, place it in `checkpoints/phase2/` and start at step 4.
-   - `R7` installs `liboqs-python==0.16.0.2`; the QGAN notebooks install `pennylane`.
-
-## Artifacts and code availability
-
-The code, trained generators and classifiers, adversarial test sets, decision configurations, signed provenance manifest and the signer's public key are available from the corresponding author on reasonable request, as stated in the paper.
-
-These artifacts are shared on request rather than publicly because the generator and the adversarial sets are dual-use. The archive is built with `tools/package_release_assets.ipynb`. With it, steps 6–16 can be checked without retraining:
-1. Unpack it into `QRD_QGAN_IDS/`.
-2. Run P1 and P2 to rebuild the data.
-3. Run R5, R6, R8 and R9.
-
-`R7` verifies every artifact against the signed manifest before loading it.
+- **In this repository:**
+  - all code;
+  - the flow IDs of every split, which rebuild the exact data from the public dataset;
+  - the features selected in each grouped split;
+  - all result files;
+  - the SHA3-256 manifest of the random-split and v3 artifacts;
+  - the ML-DSA-44 signed manifest (v4) of the proposed defense's artifacts, with the signer key fingerprint `60cf6a7d…` in its head.
+- **Not in this repository:**
+  - the raw dataset (download it from BCCC);
+  - trained generators, adversarial sets and trained models. The notebooks recreate them, and the manifests list their hashes. Retrained models reproduce the results within run-to-run variation, not bit for bit (GPU non-determinism).
+  - private keys. They are never published.
 
 ## Terminology (paper ↔ code)
 
 | Paper | Code |
 |---|---|
-| feature suitability score (Eq. 2) | `QRSf` |
-| fidelity score φ (Eq. 4) | `QFS` |
-| generator features (8) / classifier features (25) | `k_quantum` / `k_classical` |
-| stages S0–S4 | undefended, + retraining, + F1 weights, + temperature, + override (τ = 0.60) |
-| rebuilt data | `revision2/`, notebooks `v2/` (the first version's results are in `revision/` and are no longer used) |
+| split 1, 2, 3 (grouped) | `fold0`, `fold1`, `fold2` |
+| controlled / generator features (8) | `k_quantum` |
+| classifier features (25) | `k_classical` |
+| feature suitability score | `QRSf` |
+| fidelity score | `QFS` (filter threshold 0.70) |
+| retrained random forest | `rfR` (100 trees, `max_features='sqrt'`, `max_samples=0.2`) |
+| decision configuration | `decision_config_fold<k>.json` (alert when −log P(attack) is below the threshold) |
+| retraining stages S0–S4 (random split, ensemble) | undefended, + retraining, + F1 weights, + temperature, + override |
 
-## Data and ethics
+## Ethics
 
-The study uses a public, labelled research dataset that contains no personal data. The generator produces feature vectors, not packets, and cannot be used to send traffic. Signing keys are never published or shared; only the public key needed to verify the manifest is shared.
+The study uses a public, labelled research dataset without personal data. The generator produces feature vectors, not packets, and cannot send traffic.
 
 ## Citation
 

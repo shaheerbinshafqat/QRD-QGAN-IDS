@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper below."
-version: "2.0"
+version: "3.0"
 title: "QRD-QGAN-IDS: Defending Network Intrusion Detection Against Hybrid-QGAN Feature-Space Evasion"
 type: software
 license: MIT

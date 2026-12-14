@@ -1,4 +1,4 @@
-# Colab provides most of these. Exact versions of the runs: environment_lock.txt in the release archive.
+# Colab provides most of these; the notebooks install pennylane and liboqs-python themselves.
 numpy
 pandas
 pyarrow
@@ -7,5 +7,5 @@ scikit-learn
 matplotlib
 torch
 pennylane
-liboqs-python==0.16.0.2   # R7; builds liboqs 0.16.0 on first run (needs cmake, ninja, gcc)
-cryptography              # R7 (HKDF, AES-256-GCM)
+liboqs-python==0.16.0.2   # R7, D4b; builds liboqs 0.16.0 on first run (needs cmake, ninja, gcc)
+cryptography              # R7, D4b (HKDF, AES-256-GCM)
