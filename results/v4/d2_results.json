@@ -1,0 +1,3902 @@
+{
+ "fold0": {
+  "rules_on_splices": {
+   "unmodified benign": {
+    "strict": 0.0,
+    "order": 0.0
+   },
+   "random donor": {
+    "strict": 0.471,
+    "order": 0.471
+   },
+   "random donor, repaired": {
+    "strict": 0.0,
+    "order": 0.0
+   },
+   "nearest donor": {
+    "strict": 0.0605,
+    "order": 0.0605
+   },
+   "nearest donor, repaired": {
+    "strict": 0.0,
+    "order": 0.0
+   }
+  },
+  "eval": {
+   "Ensemble|1%": [
+    {
+     "test_FPR": 0.012391111111111111,
+     "TPR": 0.945725,
+     "heldout_benign_FPR": 0.008933333333333333,
+     "heldout_Brute_Force_Web": 0.2574626865671642,
+     "heldout_Brute_Force_XSS": 0.0,
+     "heldout_DoS_Golden_Eye": 0.2287703361751238,
+     "heldout_DoS_Slowloris": 0.01476676787192934,
+     "evasion": {
+      "QGAN": 0.986,
+      "GMM": 0.9864130434782609,
+      "mimicry|Botnet": 1.0,
+      "mimicry|BruteForce": 1.0,
+      "mimicry|DDoS": 0.5740000000000001,
+      "mimicry|DoS": 0.992
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0155,
+      "random donor": 0.021,
+      "random donor, repaired": 0.0225,
+      "nearest donor": 0.0035,
+      "nearest donor, repaired": 0.0035
+     }
+    }
+   ],
+   "Ensemble|5%": [
+    {
+     "test_FPR": 0.05855111111111111,
+     "TPR": 0.9996,
+     "heldout_benign_FPR": 0.03845925925925926,
+     "heldout_Brute_Force_Web": 0.47761194029850745,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 0.965786828487398,
+     "heldout_DoS_Slowloris": 0.017112889870273255,
+     "evasion": {
+      "QGAN": 0.877,
+      "GMM": 0.8804347826086957,
+      "mimicry|Botnet": 0.804,
+      "mimicry|BruteForce": 1.0,
+      "mimicry|DDoS": 0.502,
+      "mimicry|DoS": 0.992
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0595,
+      "random donor": 0.1295,
+      "random donor, repaired": 0.1545,
+      "nearest donor": 0.017,
+      "nearest donor, repaired": 0.017
+     }
+    }
+   ],
+   "k-NN|1%": [
+    {
+     "test_FPR": 0.009884444444444444,
+     "TPR": 0.5616,
+     "heldout_benign_FPR": 0.01645925925925926,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 0.969919213729943,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.09799999999999998,
+      "GMM": 0.1942934782608695,
+      "mimicry|Botnet": 0.802,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.924,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.009,
+      "random donor": 0.8535,
+      "random donor, repaired": 0.8145,
+      "nearest donor": 0.01,
+      "nearest donor, repaired": 0.011
+     }
+    }
+   ],
+   "k-NN|5%": [
+    {
+     "test_FPR": 0.05491555555555556,
+     "TPR": 0.651475,
+     "heldout_benign_FPR": 0.058696296296296295,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0044999999999999485,
+      "GMM": 0.01902173913043481,
+      "mimicry|Botnet": 0.802,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.646,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.055,
+      "random donor": 0.9615,
+      "random donor, repaired": 0.9615,
+      "nearest donor": 0.0635,
+      "nearest donor, repaired": 0.065
+     }
+    }
+   ],
+   "Ensemble + k-NN|1%": [
+    {
+     "test_FPR": 0.010231111111111111,
+     "TPR": 0.9974,
+     "heldout_benign_FPR": 0.016,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 0.9836193738133353,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.11050000000000004,
+      "GMM": 0.20380434782608692,
+      "mimicry|Botnet": 0.802,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.5800000000000001,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.009,
+      "random donor": 0.85,
+      "random donor, repaired": 0.808,
+      "nearest donor": 0.0105,
+      "nearest donor, repaired": 0.0115
+     }
+    }
+   ],
+   "Ensemble + k-NN|5%": [
+    {
+     "test_FPR": 0.05504,
+     "TPR": 0.998475,
+     "heldout_benign_FPR": 0.0584,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0040000000000000036,
+      "GMM": 0.025815217391304324,
+      "mimicry|Botnet": 0.802,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.56,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.057,
+      "random donor": 0.956,
+      "random donor, repaired": 0.9535,
+      "nearest donor": 0.06,
+      "nearest donor, repaired": 0.0615
+     }
+    }
+   ],
+   "RF|1%": [
+    {
+     "test_FPR": 0.006897777777777778,
+     "TPR": 0.999975,
+     "heldout_benign_FPR": 0.012518518518518519,
+     "heldout_Brute_Force_Web": 0.0,
+     "heldout_Brute_Force_XSS": 0.008547008547008548,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.562,
+      "GMM": 0.6222826086956521,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.008000000000000007,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0085,
+      "random donor": 0.4445,
+      "random donor, repaired": 0.4375,
+      "nearest donor": 0.0255,
+      "nearest donor, repaired": 0.0245
+     }
+    },
+    {
+     "test_FPR": 0.007422222222222222,
+     "TPR": 0.999925,
+     "heldout_benign_FPR": 0.01205925925925926,
+     "heldout_Brute_Force_Web": 0.0,
+     "heldout_Brute_Force_XSS": 0.03418803418803419,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.5585,
+      "GMM": 0.59375,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.006000000000000005,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0085,
+      "random donor": 0.439,
+      "random donor, repaired": 0.437,
+      "nearest donor": 0.0255,
+      "nearest donor, repaired": 0.0255
+     }
+    },
+    {
+     "test_FPR": 0.007982222222222222,
+     "TPR": 0.99985,
+     "heldout_benign_FPR": 0.010074074074074074,
+     "heldout_Brute_Force_Web": 0.0,
+     "heldout_Brute_Force_XSS": 0.03418803418803419,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.495,
+      "GMM": 0.5366847826086957,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.010000000000000009,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0105,
+      "random donor": 0.5095,
+      "random donor, repaired": 0.5075,
+      "nearest donor": 0.028,
+      "nearest donor, repaired": 0.028
+     }
+    }
+   ],
+   "RF|5%": [
+    {
+     "test_FPR": 0.011555555555555555,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.018518518518518517,
+     "heldout_Brute_Force_Web": 0.0,
+     "heldout_Brute_Force_XSS": 0.008547008547008548,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.4335,
+      "GMM": 0.5271739130434783,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.008000000000000007,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0115,
+      "random donor": 0.56,
+      "random donor, repaired": 0.56,
+      "nearest donor": 0.0795,
+      "nearest donor, repaired": 0.079
+     }
+    },
+    {
+     "test_FPR": 0.014595555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.019437037037037037,
+     "heldout_Brute_Force_Web": 0.47761194029850745,
+     "heldout_Brute_Force_XSS": 0.06837606837606838,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.43100000000000005,
+      "GMM": 0.4850543478260869,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0020000000000000018,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.019,
+      "random donor": 0.568,
+      "random donor, repaired": 0.566,
+      "nearest donor": 0.054,
+      "nearest donor, repaired": 0.054
+     }
+    },
+    {
+     "test_FPR": 0.013093333333333334,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.017866666666666666,
+     "heldout_Brute_Force_Web": 0.0037313432835820895,
+     "heldout_Brute_Force_XSS": 0.6581196581196581,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.39149999999999996,
+      "GMM": 0.4714673913043478,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.006000000000000005,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0145,
+      "random donor": 0.5845,
+      "random donor, repaired": 0.582,
+      "nearest donor": 0.0505,
+      "nearest donor, repaired": 0.042
+     }
+    }
+   ],
+   "Retrained RF|1%": [
+    {
+     "test_FPR": 0.011146666666666666,
+     "TPR": 0.999975,
+     "heldout_benign_FPR": 0.013288888888888888,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.016304347826086918,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.009,
+      "random donor": 0.958,
+      "random donor, repaired": 0.955,
+      "nearest donor": 0.1695,
+      "nearest donor, repaired": 0.1655
+     }
+    },
+    {
+     "test_FPR": 0.010346666666666667,
+     "TPR": 0.999975,
+     "heldout_benign_FPR": 0.014237037037037038,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.009510869565217406,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0020000000000000018,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0085,
+      "random donor": 0.958,
+      "random donor, repaired": 0.954,
+      "nearest donor": 0.1765,
+      "nearest donor, repaired": 0.1735
+     }
+    },
+    {
+     "test_FPR": 0.010497777777777778,
+     "TPR": 0.999975,
+     "heldout_benign_FPR": 0.012607407407407407,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.012228260869565188,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0095,
+      "random donor": 0.953,
+      "random donor, repaired": 0.95,
+      "nearest donor": 0.164,
+      "nearest donor, repaired": 0.1605
+     }
+    }
+   ],
+   "Retrained RF|5%": [
+    {
+     "test_FPR": 0.03781333333333333,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.04103703703703704,
+     "heldout_Brute_Force_Web": 0.7611940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.0040760869565217295,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.033,
+      "random donor": 0.9795,
+      "random donor, repaired": 0.979,
+      "nearest donor": 0.4065,
+      "nearest donor, repaired": 0.401
+     }
+    },
+    {
+     "test_FPR": 0.03782222222222222,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.04131851851851852,
+     "heldout_Brute_Force_Web": 0.7611940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.005434782608695676,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0355,
+      "random donor": 0.976,
+      "random donor, repaired": 0.975,
+      "nearest donor": 0.3695,
+      "nearest donor, repaired": 0.3655
+     }
+    },
+    {
+     "test_FPR": 0.04932444444444444,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.05921481481481482,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.0027173913043477826,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0445,
+      "random donor": 0.972,
+      "random donor, repaired": 0.9715,
+      "nearest donor": 0.3775,
+      "nearest donor, repaired": 0.371
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.5)|1%": [
+    {
+     "test_FPR": 0.010844444444444445,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.014962962962962963,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.024456521739130488,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.008,
+      "random donor": 0.951,
+      "random donor, repaired": 0.95,
+      "nearest donor": 0.115,
+      "nearest donor, repaired": 0.1125
+     }
+    },
+    {
+     "test_FPR": 0.010595555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.014266666666666667,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.017663043478260865,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0085,
+      "random donor": 0.9515,
+      "random donor, repaired": 0.95,
+      "nearest donor": 0.142,
+      "nearest donor, repaired": 0.1395
+     }
+    },
+    {
+     "test_FPR": 0.01096888888888889,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.014296296296296297,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.016304347826086918,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.01,
+      "random donor": 0.952,
+      "random donor, repaired": 0.9505,
+      "nearest donor": 0.113,
+      "nearest donor, repaired": 0.111
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.5)|5%": [
+    {
+     "test_FPR": 0.046897777777777774,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.050977777777777775,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.0040760869565217295,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.045,
+      "random donor": 0.979,
+      "random donor, repaired": 0.9785,
+      "nearest donor": 0.3435,
+      "nearest donor, repaired": 0.338
+     }
+    },
+    {
+     "test_FPR": 0.048613333333333335,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.05299259259259259,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.005434782608695676,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0485,
+      "random donor": 0.977,
+      "random donor, repaired": 0.9765,
+      "nearest donor": 0.349,
+      "nearest donor, repaired": 0.3445
+     }
+    },
+    {
+     "test_FPR": 0.047697777777777776,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.052592592592592594,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.0040760869565217295,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0475,
+      "random donor": 0.9725,
+      "random donor, repaired": 0.972,
+      "nearest donor": 0.3115,
+      "nearest donor, repaired": 0.307
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.9)|1%": [
+    {
+     "test_FPR": 0.010373333333333333,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.015748148148148147,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0004999999999999449,
+      "GMM": 0.03804347826086951,
+      "mimicry|Botnet": 0.792,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0085,
+      "random donor": 0.942,
+      "random donor, repaired": 0.937,
+      "nearest donor": 0.061,
+      "nearest donor, repaired": 0.0605
+     }
+    },
+    {
+     "test_FPR": 0.010808888888888889,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.016074074074074074,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.03804347826086951,
+      "mimicry|Botnet": 0.0020000000000000018,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.01,
+      "random donor": 0.9445,
+      "random donor, repaired": 0.941,
+      "nearest donor": 0.078,
+      "nearest donor, repaired": 0.0785
+     }
+    },
+    {
+     "test_FPR": 0.011084444444444444,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.016266666666666665,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0004999999999999449,
+      "GMM": 0.03396739130434778,
+      "mimicry|Botnet": 0.014000000000000012,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0020000000000000018,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.01,
+      "random donor": 0.949,
+      "random donor, repaired": 0.9465,
+      "nearest donor": 0.0685,
+      "nearest donor, repaired": 0.0675
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.9)|5%": [
+    {
+     "test_FPR": 0.054337777777777777,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.059392592592592594,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.008152173913043459,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0535,
+      "random donor": 0.9745,
+      "random donor, repaired": 0.9745,
+      "nearest donor": 0.217,
+      "nearest donor, repaired": 0.213
+     }
+    },
+    {
+     "test_FPR": 0.05423111111111111,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06124444444444444,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.005434782608695676,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0545,
+      "random donor": 0.9735,
+      "random donor, repaired": 0.9735,
+      "nearest donor": 0.214,
+      "nearest donor, repaired": 0.2115
+     }
+    },
+    {
+     "test_FPR": 0.05387555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.05884444444444444,
+     "heldout_Brute_Force_Web": 0.5074626865671642,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.006793478260869512,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.054,
+      "random donor": 0.972,
+      "random donor, repaired": 0.972,
+      "nearest donor": 0.1985,
+      "nearest donor, repaired": 0.196
+     }
+    }
+   ]
+  },
+  "blackbox": {
+   "Ensemble + k-NN": {
+    "score search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.01,
+      "50": 0.42,
+      "100": 0.83,
+      "300": 0.97
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.01,
+      "1": 0.01,
+      "10": 0.26,
+      "50": 0.91,
+      "100": 0.97,
+      "300": 0.98
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "score search, from mimicry": {
+     "Botnet": {
+      "0": 0.76,
+      "1": 0.76,
+      "10": 0.76,
+      "50": 0.84,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.64,
+      "1": 0.64,
+      "10": 0.66,
+      "50": 0.9,
+      "100": 0.95,
+      "300": 0.95
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.01,
+      "50": 0.16,
+      "100": 0.18,
+      "300": 0.21
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.01,
+      "1": 0.3,
+      "10": 0.77,
+      "50": 0.86,
+      "100": 0.87,
+      "300": 0.88
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from mimicry": {
+     "Botnet": {
+      "0": 0.76,
+      "1": 0.76,
+      "10": 0.76,
+      "50": 0.76,
+      "100": 0.76,
+      "300": 0.76
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.64,
+      "1": 0.67,
+      "10": 0.85,
+      "50": 0.9,
+      "100": 0.91,
+      "300": 0.91
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "best-of-K mimicry (own traffic)": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.76,
+      "10": 0.76,
+      "50": 0.76,
+      "100": 0.76,
+      "300": 0.76
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.01,
+      "1": 0.64,
+      "10": 0.9,
+      "50": 0.9,
+      "100": 0.9,
+      "300": 0.9
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    }
+   },
+   "Retrained RF": {
+    "score search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "score search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "best-of-K mimicry (own traffic)": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    }
+   },
+   "Retrained RF + k-NN (0.5)": {
+    "score search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "score search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "best-of-K mimicry (own traffic)": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    }
+   }
+  },
+  "set_sizes": {
+   "QGAN": 2000,
+   "GMM": 736,
+   "mimicry|Botnet": 500,
+   "mimicry|BruteForce": 500,
+   "mimicry|DDoS": 500,
+   "mimicry|DoS": 500
+  }
+ },
+ "fold1": {
+  "rules_on_splices": {
+   "unmodified benign": {
+    "strict": 0.0,
+    "order": 0.0
+   },
+   "random donor": {
+    "strict": 0.461,
+    "order": 0.461
+   },
+   "random donor, repaired": {
+    "strict": 0.0,
+    "order": 0.0
+   },
+   "nearest donor": {
+    "strict": 0.027,
+    "order": 0.027
+   },
+   "nearest donor, repaired": {
+    "strict": 0.0,
+    "order": 0.0
+   }
+  },
+  "eval": {
+   "Ensemble|1%": [
+    {
+     "test_FPR": 0.013822222222222222,
+     "TPR": 0.99985,
+     "heldout_benign_FPR": 0.010918518518518518,
+     "heldout_Brute_Force_Web": 0.26119402985074625,
+     "heldout_Brute_Force_XSS": 0.0,
+     "heldout_DoS_Golden_Eye": 0.9742005137560031,
+     "heldout_DoS_Slowloris": 0.6295887386144079,
+     "evasion": {
+      "QGAN": 0.9935,
+      "GMM": 1.0,
+      "mimicry|Botnet": 0.996,
+      "mimicry|BruteForce": 1.0,
+      "mimicry|DDoS": 0.364,
+      "mimicry|DoS": 0.994
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0155,
+      "random donor": 0.0145,
+      "random donor, repaired": 0.015,
+      "nearest donor": 0.015,
+      "nearest donor, repaired": 0.015
+     }
+    }
+   ],
+   "Ensemble|5%": [
+    {
+     "test_FPR": 0.05485333333333333,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.040325925925925925,
+     "heldout_Brute_Force_Web": 0.48134328358208955,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6911399392768424,
+     "evasion": {
+      "QGAN": 0.981,
+      "GMM": 0.9970414201183432,
+      "mimicry|Botnet": 0.996,
+      "mimicry|BruteForce": 1.0,
+      "mimicry|DDoS": 0.29400000000000004,
+      "mimicry|DoS": 0.994
+     },
+     "splice_alert": {
+      "unmodified benign": 0.058,
+      "random donor": 0.0685,
+      "random donor, repaired": 0.0625,
+      "nearest donor": 0.0565,
+      "nearest donor, repaired": 0.0565
+     }
+    }
+   ],
+   "k-NN|1%": [
+    {
+     "test_FPR": 0.011253333333333334,
+     "TPR": 0.517175,
+     "heldout_benign_FPR": 0.01482962962962963,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 0.91768735341201,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.12749999999999995,
+      "GMM": 0.2943786982248521,
+      "mimicry|Botnet": 0.998,
+      "mimicry|BruteForce": 1.0,
+      "mimicry|DDoS": 0.754,
+      "mimicry|DoS": 0.05600000000000005
+     },
+     "splice_alert": {
+      "unmodified benign": 0.011,
+      "random donor": 0.831,
+      "random donor, repaired": 0.8025,
+      "nearest donor": 0.0115,
+      "nearest donor, repaired": 0.0115
+     }
+    }
+   ],
+   "k-NN|5%": [
+    {
+     "test_FPR": 0.058755555555555554,
+     "TPR": 0.59715,
+     "heldout_benign_FPR": 0.06365925925925926,
+     "heldout_Brute_Force_Web": 0.5074626865671642,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0030000000000000027,
+      "GMM": 0.03402366863905326,
+      "mimicry|Botnet": 0.996,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.602,
+      "mimicry|DoS": 0.05400000000000005
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0565,
+      "random donor": 0.9655,
+      "random donor, repaired": 0.9615,
+      "nearest donor": 0.0685,
+      "nearest donor, repaired": 0.0685
+     }
+    }
+   ],
+   "Ensemble + k-NN|1%": [
+    {
+     "test_FPR": 0.01168,
+     "TPR": 0.999825,
+     "heldout_benign_FPR": 0.0144,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 0.9101299281486169,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.14349999999999996,
+      "GMM": 0.31065088757396453,
+      "mimicry|Botnet": 0.996,
+      "mimicry|BruteForce": 1.0,
+      "mimicry|DDoS": 0.21399999999999997,
+      "mimicry|DoS": 0.05600000000000005
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0125,
+      "random donor": 0.824,
+      "random donor, repaired": 0.7935,
+      "nearest donor": 0.0115,
+      "nearest donor, repaired": 0.0115
+     }
+    }
+   ],
+   "Ensemble + k-NN|5%": [
+    {
+     "test_FPR": 0.05960888888888889,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06355555555555556,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0034999999999999476,
+      "GMM": 0.03698224852071008,
+      "mimicry|Botnet": 0.996,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.07199999999999995,
+      "mimicry|DoS": 0.05400000000000005
+     },
+     "splice_alert": {
+      "unmodified benign": 0.06,
+      "random donor": 0.9625,
+      "random donor, repaired": 0.9575,
+      "nearest donor": 0.068,
+      "nearest donor, repaired": 0.068
+     }
+    }
+   ],
+   "RF|1%": [
+    {
+     "test_FPR": 0.006008888888888889,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.00602962962962963,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.5609999999999999,
+      "GMM": 0.613905325443787,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.009,
+      "random donor": 0.498,
+      "random donor, repaired": 0.492,
+      "nearest donor": 0.0145,
+      "nearest donor, repaired": 0.014
+     }
+    },
+    {
+     "test_FPR": 0.004675555555555555,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.011125925925925926,
+     "heldout_Brute_Force_Web": 0.011194029850746268,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.5315,
+      "GMM": 0.6050295857988166,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0075,
+      "random donor": 0.5285,
+      "random donor, repaired": 0.5255,
+      "nearest donor": 0.0175,
+      "nearest donor, repaired": 0.0175
+     }
+    },
+    {
+     "test_FPR": 0.0044,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.006518518518518518,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.671542920231852,
+     "evasion": {
+      "QGAN": 0.5945,
+      "GMM": 0.6479289940828402,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0065,
+      "random donor": 0.45,
+      "random donor, repaired": 0.4565,
+      "nearest donor": 0.012,
+      "nearest donor, repaired": 0.012
+     }
+    }
+   ],
+   "RF|5%": [
+    {
+     "test_FPR": 0.012346666666666667,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.016755555555555555,
+     "heldout_Brute_Force_Web": 0.011194029850746268,
+     "heldout_Brute_Force_XSS": 0.6495726495726496,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.4165,
+      "GMM": 0.47928994082840237,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.016,
+      "random donor": 0.6135,
+      "random donor, repaired": 0.6075,
+      "nearest donor": 0.0275,
+      "nearest donor, repaired": 0.026
+     }
+    },
+    {
+     "test_FPR": 0.010826666666666667,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.020474074074074075,
+     "heldout_Brute_Force_Web": 0.011194029850746268,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.37849999999999995,
+      "GMM": 0.5340236686390533,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0115,
+      "random donor": 0.5995,
+      "random donor, repaired": 0.5965,
+      "nearest donor": 0.0285,
+      "nearest donor, repaired": 0.028
+     }
+    },
+    {
+     "test_FPR": 0.010675555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.014888888888888889,
+     "heldout_Brute_Force_Web": 0.26865671641791045,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.479,
+      "GMM": 0.5562130177514792,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0155,
+      "random donor": 0.551,
+      "random donor, repaired": 0.5465,
+      "nearest donor": 0.0305,
+      "nearest donor, repaired": 0.0305
+     }
+    }
+   ],
+   "Retrained RF|1%": [
+    {
+     "test_FPR": 0.01407111111111111,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.016533333333333334,
+     "heldout_Brute_Force_Web": 0.503731343283582,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.014792899408283988,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.012,
+      "random donor": 0.966,
+      "random donor, repaired": 0.966,
+      "nearest donor": 0.1795,
+      "nearest donor, repaired": 0.1785
+     }
+    },
+    {
+     "test_FPR": 0.014275555555555555,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.016933333333333335,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 0.9967238747626671,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.010355029585798814,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.013,
+      "random donor": 0.962,
+      "random donor, repaired": 0.9615,
+      "nearest donor": 0.165,
+      "nearest donor, repaired": 0.1645
+     }
+    },
+    {
+     "test_FPR": 0.014293333333333333,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.017081481481481482,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.014792899408283988,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0125,
+      "random donor": 0.965,
+      "random donor, repaired": 0.964,
+      "nearest donor": 0.1935,
+      "nearest donor, repaired": 0.1935
+     }
+    }
+   ],
+   "Retrained RF|5%": [
+    {
+     "test_FPR": 0.05653333333333333,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.05715555555555556,
+     "heldout_Brute_Force_Web": 0.9850746268656716,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.00295857988165682,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.051,
+      "random donor": 0.9835,
+      "random donor, repaired": 0.9835,
+      "nearest donor": 0.376,
+      "nearest donor, repaired": 0.3755
+     }
+    },
+    {
+     "test_FPR": 0.05773333333333333,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.061955555555555555,
+     "heldout_Brute_Force_Web": 0.9813432835820896,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.0014792899408283544,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.048,
+      "random donor": 0.988,
+      "random donor, repaired": 0.987,
+      "nearest donor": 0.3985,
+      "nearest donor, repaired": 0.3975
+     }
+    },
+    {
+     "test_FPR": 0.05643555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.05877037037037037,
+     "heldout_Brute_Force_Web": 0.9850746268656716,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.0,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.051,
+      "random donor": 0.984,
+      "random donor, repaired": 0.9835,
+      "nearest donor": 0.37,
+      "nearest donor, repaired": 0.369
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.5)|1%": [
+    {
+     "test_FPR": 0.01368888888888889,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.017792592592592592,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.025147928994082802,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0115,
+      "random donor": 0.964,
+      "random donor, repaired": 0.963,
+      "nearest donor": 0.1585,
+      "nearest donor, repaired": 0.1585
+     }
+    },
+    {
+     "test_FPR": 0.014133333333333333,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.016903703703703702,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.017751479289940808,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0135,
+      "random donor": 0.961,
+      "random donor, repaired": 0.959,
+      "nearest donor": 0.13,
+      "nearest donor, repaired": 0.13
+     }
+    },
+    {
+     "test_FPR": 0.013697777777777777,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.018044444444444443,
+     "heldout_Brute_Force_Web": 0.5,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.026627218934911268,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.013,
+      "random donor": 0.9625,
+      "random donor, repaired": 0.9595,
+      "nearest donor": 0.16,
+      "nearest donor, repaired": 0.16
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.5)|5%": [
+    {
+     "test_FPR": 0.05851555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06165925925925926,
+     "heldout_Brute_Force_Web": 0.9850746268656716,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.00295857988165682,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0605,
+      "random donor": 0.9825,
+      "random donor, repaired": 0.9825,
+      "nearest donor": 0.3395,
+      "nearest donor, repaired": 0.3395
+     }
+    },
+    {
+     "test_FPR": 0.05912888888888889,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06697777777777777,
+     "heldout_Brute_Force_Web": 0.9850746268656716,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.0014792899408283544,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.056,
+      "random donor": 0.986,
+      "random donor, repaired": 0.986,
+      "nearest donor": 0.348,
+      "nearest donor, repaired": 0.347
+     }
+    },
+    {
+     "test_FPR": 0.05716444444444444,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.062296296296296294,
+     "heldout_Brute_Force_Web": 0.9850746268656716,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.00295857988165682,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0565,
+      "random donor": 0.9835,
+      "random donor, repaired": 0.9835,
+      "nearest donor": 0.3345,
+      "nearest donor, repaired": 0.3335
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.9)|1%": [
+    {
+     "test_FPR": 0.012604444444444444,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.015318518518518518,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0004999999999999449,
+      "GMM": 0.0650887573964497,
+      "mimicry|Botnet": 0.996,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.008000000000000007
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0125,
+      "random donor": 0.9355,
+      "random donor, repaired": 0.9305,
+      "nearest donor": 0.0625,
+      "nearest donor, repaired": 0.0625
+     }
+    },
+    {
+     "test_FPR": 0.013395555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.014948148148148148,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 0.9999627713041213,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0004999999999999449,
+      "GMM": 0.05769230769230771,
+      "mimicry|Botnet": 0.14,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.014,
+      "random donor": 0.9405,
+      "random donor, repaired": 0.9355,
+      "nearest donor": 0.0605,
+      "nearest donor, repaired": 0.0605
+     }
+    },
+    {
+     "test_FPR": 0.013315555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.015007407407407407,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.06360946745562135,
+      "mimicry|Botnet": 0.03400000000000003,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.013,
+      "random donor": 0.944,
+      "random donor, repaired": 0.9385,
+      "nearest donor": 0.063,
+      "nearest donor, repaired": 0.063
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.9)|5%": [
+    {
+     "test_FPR": 0.059964444444444445,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.0673037037037037,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.004437869822485174,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0605,
+      "random donor": 0.9825,
+      "random donor, repaired": 0.982,
+      "nearest donor": 0.2215,
+      "nearest donor, repaired": 0.221
+     }
+    },
+    {
+     "test_FPR": 0.059653333333333336,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06774814814814815,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.0014792899408283544,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0595,
+      "random donor": 0.981,
+      "random donor, repaired": 0.9805,
+      "nearest donor": 0.225,
+      "nearest donor, repaired": 0.2245
+     }
+    },
+    {
+     "test_FPR": 0.05987555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06734814814814814,
+     "heldout_Brute_Force_Web": 0.5149253731343284,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.00295857988165682,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.059,
+      "random donor": 0.982,
+      "random donor, repaired": 0.9815,
+      "nearest donor": 0.238,
+      "nearest donor, repaired": 0.238
+     }
+    }
+   ]
+  },
+  "blackbox": {
+   "Ensemble + k-NN": {
+    "score search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.02,
+      "50": 0.7,
+      "100": 0.91,
+      "300": 0.92
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.11,
+      "50": 0.79,
+      "100": 0.86,
+      "300": 0.88
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "score search, from mimicry": {
+     "Botnet": {
+      "0": 0.98,
+      "1": 0.98,
+      "10": 0.98,
+      "50": 0.99,
+      "100": 0.99,
+      "300": 0.99
+     },
+     "BruteForce": {
+      "0": 1.0,
+      "1": 1.0,
+      "10": 1.0,
+      "50": 1.0,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "DDoS": {
+      "0": 0.11,
+      "1": 0.11,
+      "10": 0.25,
+      "50": 0.82,
+      "100": 0.85,
+      "300": 0.85
+     },
+     "DoS": {
+      "0": 0.04,
+      "1": 0.04,
+      "10": 0.04,
+      "50": 0.13,
+      "100": 0.35,
+      "300": 0.38
+     }
+    },
+    "label-only search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.02,
+      "10": 0.27,
+      "50": 0.71,
+      "100": 0.76,
+      "300": 0.77
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.01
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.31,
+      "10": 0.74,
+      "50": 0.77,
+      "100": 0.78,
+      "300": 0.78
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from mimicry": {
+     "Botnet": {
+      "0": 0.98,
+      "1": 0.98,
+      "10": 0.99,
+      "50": 0.99,
+      "100": 0.99,
+      "300": 0.99
+     },
+     "BruteForce": {
+      "0": 1.0,
+      "1": 1.0,
+      "10": 1.0,
+      "50": 1.0,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "DDoS": {
+      "0": 0.11,
+      "1": 0.46,
+      "10": 0.77,
+      "50": 0.78,
+      "100": 0.79,
+      "300": 0.79
+     },
+     "DoS": {
+      "0": 0.04,
+      "1": 0.04,
+      "10": 0.04,
+      "50": 0.04,
+      "100": 0.05,
+      "300": 0.05
+     }
+    },
+    "best-of-K mimicry (own traffic)": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.98,
+      "10": 0.99,
+      "50": 0.99,
+      "100": 0.99,
+      "300": 0.99
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 1.0,
+      "10": 1.0,
+      "50": 1.0,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.11,
+      "10": 0.55,
+      "50": 0.55,
+      "100": 0.55,
+      "300": 0.58
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.04,
+      "10": 0.61,
+      "50": 0.8,
+      "100": 0.96,
+      "300": 0.96
+     }
+    }
+   },
+   "Retrained RF": {
+    "score search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "score search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "best-of-K mimicry (own traffic)": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    }
+   },
+   "Retrained RF + k-NN (0.5)": {
+    "score search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "score search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "best-of-K mimicry (own traffic)": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    }
+   }
+  },
+  "set_sizes": {
+   "QGAN": 2000,
+   "GMM": 676,
+   "mimicry|Botnet": 500,
+   "mimicry|BruteForce": 500,
+   "mimicry|DDoS": 500,
+   "mimicry|DoS": 500
+  }
+ },
+ "fold2": {
+  "rules_on_splices": {
+   "unmodified benign": {
+    "strict": 0.0,
+    "order": 0.0
+   },
+   "random donor": {
+    "strict": 0.4085,
+    "order": 0.4085
+   },
+   "random donor, repaired": {
+    "strict": 0.0,
+    "order": 0.0
+   },
+   "nearest donor": {
+    "strict": 0.011,
+    "order": 0.011
+   },
+   "nearest donor, repaired": {
+    "strict": 0.0,
+    "order": 0.0
+   }
+  },
+  "eval": {
+   "Ensemble|1%": [
+    {
+     "test_FPR": 0.009457777777777778,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.008948148148148148,
+     "heldout_Brute_Force_Web": 0.48134328358208955,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 0.9907672834220618,
+     "heldout_DoS_Slowloris": 0.6614683963566106,
+     "evasion": {
+      "QGAN": 0.9555,
+      "GMM": 0.9844961240310077,
+      "mimicry|Botnet": 1.0,
+      "mimicry|BruteForce": 1.0,
+      "mimicry|DDoS": 0.278,
+      "mimicry|DoS": 1.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0095,
+      "random donor": 0.0215,
+      "random donor, repaired": 0.023,
+      "nearest donor": 0.0095,
+      "nearest donor, repaired": 0.0095
+     }
+    }
+   ],
+   "Ensemble|5%": [
+    {
+     "test_FPR": 0.04784888888888889,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.045674074074074075,
+     "heldout_Brute_Force_Web": 0.48134328358208955,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.855,
+      "GMM": 0.9689922480620154,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 1.0,
+      "mimicry|DDoS": 0.278,
+      "mimicry|DoS": 1.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0495,
+      "random donor": 0.104,
+      "random donor, repaired": 0.1135,
+      "nearest donor": 0.0455,
+      "nearest donor, repaired": 0.0455
+     }
+    }
+   ],
+   "k-NN|1%": [
+    {
+     "test_FPR": 0.011973333333333334,
+     "TPR": 0.813975,
+     "heldout_benign_FPR": 0.01700740740740741,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 0.999664941737091,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0625,
+      "GMM": 0.19961240310077522,
+      "mimicry|Botnet": 1.0,
+      "mimicry|BruteForce": 0.69,
+      "mimicry|DDoS": 0.746,
+      "mimicry|DoS": 0.006000000000000005
+     },
+     "splice_alert": {
+      "unmodified benign": 0.012,
+      "random donor": 0.8575,
+      "random donor, repaired": 0.848,
+      "nearest donor": 0.0155,
+      "nearest donor, repaired": 0.0155
+     }
+    }
+   ],
+   "k-NN|5%": [
+    {
+     "test_FPR": 0.05252444444444444,
+     "TPR": 0.86215,
+     "heldout_benign_FPR": 0.06367407407407408,
+     "heldout_Brute_Force_Web": 0.5074626865671642,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0004999999999999449,
+      "GMM": 0.029069767441860517,
+      "mimicry|Botnet": 1.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.562,
+      "mimicry|DoS": 0.0020000000000000018
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0555,
+      "random donor": 0.957,
+      "random donor, repaired": 0.9555,
+      "nearest donor": 0.064,
+      "nearest donor, repaired": 0.064
+     }
+    }
+   ],
+   "Ensemble + k-NN|1%": [
+    {
+     "test_FPR": 0.01263111111111111,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.015851851851851853,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9572649572649573,
+     "heldout_DoS_Golden_Eye": 0.9999627713041213,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.07799999999999996,
+      "GMM": 0.22480620155038755,
+      "mimicry|Botnet": 1.0,
+      "mimicry|BruteForce": 0.69,
+      "mimicry|DDoS": 0.05600000000000005,
+      "mimicry|DoS": 0.008000000000000007
+     },
+     "splice_alert": {
+      "unmodified benign": 0.013,
+      "random donor": 0.8475,
+      "random donor, repaired": 0.8375,
+      "nearest donor": 0.0155,
+      "nearest donor, repaired": 0.0155
+     }
+    }
+   ],
+   "Ensemble + k-NN|5%": [
+    {
+     "test_FPR": 0.04999111111111111,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.061348148148148145,
+     "heldout_Brute_Force_Web": 0.7649253731343284,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0010000000000000009,
+      "GMM": 0.03100775193798455,
+      "mimicry|Botnet": 1.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.04800000000000004,
+      "mimicry|DoS": 0.0040000000000000036
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0505,
+      "random donor": 0.955,
+      "random donor, repaired": 0.953,
+      "nearest donor": 0.064,
+      "nearest donor, repaired": 0.064
+     }
+    }
+   ],
+   "RF|1%": [
+    {
+     "test_FPR": 0.010266666666666667,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.01908148148148148,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.4265,
+      "GMM": 0.6065891472868217,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.009,
+      "random donor": 0.5445,
+      "random donor, repaired": 0.54,
+      "nearest donor": 0.0175,
+      "nearest donor, repaired": 0.0165
+     }
+    },
+    {
+     "test_FPR": 0.01032888888888889,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.018681481481481483,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.7777777777777778,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.4145,
+      "GMM": 0.5562015503875969,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.007,
+      "random donor": 0.526,
+      "random donor, repaired": 0.524,
+      "nearest donor": 0.0165,
+      "nearest donor, repaired": 0.0155
+     }
+    },
+    {
+     "test_FPR": 0.01096,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.019733333333333332,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.44099999999999995,
+      "GMM": 0.6162790697674418,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0095,
+      "random donor": 0.5235,
+      "random donor, repaired": 0.526,
+      "nearest donor": 0.0175,
+      "nearest donor, repaired": 0.017
+     }
+    }
+   ],
+   "RF|5%": [
+    {
+     "test_FPR": 0.010266666666666667,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.01908148148148148,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.4265,
+      "GMM": 0.6065891472868217,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.009,
+      "random donor": 0.5445,
+      "random donor, repaired": 0.54,
+      "nearest donor": 0.0175,
+      "nearest donor, repaired": 0.0165
+     }
+    },
+    {
+     "test_FPR": 0.01032888888888889,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.018681481481481483,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.7777777777777778,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.4145,
+      "GMM": 0.5562015503875969,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.007,
+      "random donor": 0.526,
+      "random donor, repaired": 0.524,
+      "nearest donor": 0.0165,
+      "nearest donor, repaired": 0.0155
+     }
+    },
+    {
+     "test_FPR": 0.01096,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.019733333333333332,
+     "heldout_Brute_Force_Web": 0.007462686567164179,
+     "heldout_Brute_Force_XSS": 0.02564102564102564,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.44099999999999995,
+      "GMM": 0.6162790697674418,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0095,
+      "random donor": 0.5235,
+      "random donor, repaired": 0.526,
+      "nearest donor": 0.0175,
+      "nearest donor, repaired": 0.017
+     }
+    }
+   ],
+   "Retrained RF|1%": [
+    {
+     "test_FPR": 0.009715555555555555,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.01522962962962963,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.025193798449612448,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.008,
+      "random donor": 0.952,
+      "random donor, repaired": 0.9505,
+      "nearest donor": 0.0395,
+      "nearest donor, repaired": 0.0375
+     }
+    },
+    {
+     "test_FPR": 0.010613333333333334,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.015525925925925926,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.027131782945736482,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.009,
+      "random donor": 0.951,
+      "random donor, repaired": 0.9505,
+      "nearest donor": 0.0345,
+      "nearest donor, repaired": 0.0325
+     }
+    },
+    {
+     "test_FPR": 0.010311111111111111,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.015703703703703702,
+     "heldout_Brute_Force_Web": 0.4626865671641791,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.025193798449612448,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.009,
+      "random donor": 0.95,
+      "random donor, repaired": 0.949,
+      "nearest donor": 0.038,
+      "nearest donor, repaired": 0.036
+     }
+    }
+   ],
+   "Retrained RF|5%": [
+    {
+     "test_FPR": 0.04450666666666667,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06466666666666666,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.007751937984496138,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0465,
+      "random donor": 0.9805,
+      "random donor, repaired": 0.9805,
+      "nearest donor": 0.1705,
+      "nearest donor, repaired": 0.168
+     }
+    },
+    {
+     "test_FPR": 0.04486222222222222,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06026666666666667,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.007751937984496138,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0475,
+      "random donor": 0.9795,
+      "random donor, repaired": 0.979,
+      "nearest donor": 0.198,
+      "nearest donor, repaired": 0.1965
+     }
+    },
+    {
+     "test_FPR": 0.04546666666666667,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06622222222222222,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.009689922480620172,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.051,
+      "random donor": 0.973,
+      "random donor, repaired": 0.972,
+      "nearest donor": 0.169,
+      "nearest donor, repaired": 0.167
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.5)|1%": [
+    {
+     "test_FPR": 0.012266666666666667,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.018518518518518517,
+     "heldout_Brute_Force_Web": 0.4925373134328358,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.027131782945736482,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0125,
+      "random donor": 0.949,
+      "random donor, repaired": 0.9475,
+      "nearest donor": 0.035,
+      "nearest donor, repaired": 0.033
+     }
+    },
+    {
+     "test_FPR": 0.013031111111111111,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.01934814814814815,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.5555555555555556,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.032945736434108475,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0125,
+      "random donor": 0.9495,
+      "random donor, repaired": 0.9485,
+      "nearest donor": 0.033,
+      "nearest donor, repaired": 0.031
+     }
+    },
+    {
+     "test_FPR": 0.012364444444444445,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.0184,
+     "heldout_Brute_Force_Web": 0.4962686567164179,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.03100775193798455,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.012,
+      "random donor": 0.9475,
+      "random donor, repaired": 0.9465,
+      "nearest donor": 0.034,
+      "nearest donor, repaired": 0.032
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.5)|5%": [
+    {
+     "test_FPR": 0.047635555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.0692,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.011627906976744207,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0475,
+      "random donor": 0.9755,
+      "random donor, repaired": 0.975,
+      "nearest donor": 0.151,
+      "nearest donor, repaired": 0.1485
+     }
+    },
+    {
+     "test_FPR": 0.04850666666666666,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06445925925925926,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.011627906976744207,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.051,
+      "random donor": 0.9725,
+      "random donor, repaired": 0.972,
+      "nearest donor": 0.15,
+      "nearest donor, repaired": 0.147
+     }
+    },
+    {
+     "test_FPR": 0.04812444444444444,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06982222222222222,
+     "heldout_Brute_Force_Web": 0.7686567164179104,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.009689922480620172,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0475,
+      "random donor": 0.9705,
+      "random donor, repaired": 0.97,
+      "nearest donor": 0.132,
+      "nearest donor, repaired": 0.129
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.9)|1%": [
+    {
+     "test_FPR": 0.013164444444444444,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.017792592592592592,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.04069767441860461,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.012,
+      "random donor": 0.944,
+      "random donor, repaired": 0.9425,
+      "nearest donor": 0.023,
+      "nearest donor, repaired": 0.023
+     }
+    },
+    {
+     "test_FPR": 0.013235555555555556,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.01725925925925926,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0004999999999999449,
+      "GMM": 0.036821705426356544,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0125,
+      "random donor": 0.9425,
+      "random donor, repaired": 0.941,
+      "nearest donor": 0.022,
+      "nearest donor, repaired": 0.0215
+     }
+    },
+    {
+     "test_FPR": 0.013208888888888888,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.01797037037037037,
+     "heldout_Brute_Force_Web": 0.48880597014925375,
+     "heldout_Brute_Force_XSS": 0.9658119658119658,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0004999999999999449,
+      "GMM": 0.04263565891472865,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.012,
+      "random donor": 0.9415,
+      "random donor, repaired": 0.94,
+      "nearest donor": 0.021,
+      "nearest donor, repaired": 0.021
+     }
+    }
+   ],
+   "Retrained RF + k-NN (0.9)|5%": [
+    {
+     "test_FPR": 0.051742222222222224,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06444444444444444,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.01744186046511631,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.051,
+      "random donor": 0.9675,
+      "random donor, repaired": 0.966,
+      "nearest donor": 0.083,
+      "nearest donor, repaired": 0.0805
+     }
+    },
+    {
+     "test_FPR": 0.052,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06417777777777778,
+     "heldout_Brute_Force_Web": 0.5111940298507462,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.01744186046511631,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0505,
+      "random donor": 0.967,
+      "random donor, repaired": 0.9665,
+      "nearest donor": 0.076,
+      "nearest donor, repaired": 0.0735
+     }
+    },
+    {
+     "test_FPR": 0.05157333333333333,
+     "TPR": 1.0,
+     "heldout_benign_FPR": 0.06383703703703704,
+     "heldout_Brute_Force_Web": 0.5074626865671642,
+     "heldout_Brute_Force_XSS": 0.9914529914529915,
+     "heldout_DoS_Golden_Eye": 1.0,
+     "heldout_DoS_Slowloris": 0.6921059895114546,
+     "evasion": {
+      "QGAN": 0.0,
+      "GMM": 0.01744186046511631,
+      "mimicry|Botnet": 0.0,
+      "mimicry|BruteForce": 0.0,
+      "mimicry|DDoS": 0.0,
+      "mimicry|DoS": 0.0
+     },
+     "splice_alert": {
+      "unmodified benign": 0.0505,
+      "random donor": 0.967,
+      "random donor, repaired": 0.966,
+      "nearest donor": 0.078,
+      "nearest donor, repaired": 0.0755
+     }
+    }
+   ]
+  },
+  "blackbox": {
+   "Ensemble + k-NN": {
+    "score search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.03,
+      "100": 0.16,
+      "300": 0.24
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.03,
+      "50": 0.54,
+      "100": 0.76,
+      "300": 0.83
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "score search, from mimicry": {
+     "Botnet": {
+      "0": 1.0,
+      "1": 1.0,
+      "10": 1.0,
+      "50": 1.0,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "BruteForce": {
+      "0": 0.69,
+      "1": 0.7,
+      "10": 0.78,
+      "50": 1.0,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "DDoS": {
+      "0": 0.08,
+      "1": 0.08,
+      "10": 0.12,
+      "50": 0.63,
+      "100": 0.78,
+      "300": 0.79
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.01,
+      "50": 0.22,
+      "100": 0.36,
+      "300": 0.48
+     }
+    },
+    "label-only search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.01
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.01
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.06,
+      "10": 0.43,
+      "50": 0.61,
+      "100": 0.62,
+      "300": 0.62
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from mimicry": {
+     "Botnet": {
+      "0": 1.0,
+      "1": 1.0,
+      "10": 1.0,
+      "50": 1.0,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "BruteForce": {
+      "0": 0.69,
+      "1": 0.71,
+      "10": 0.88,
+      "50": 1.0,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "DDoS": {
+      "0": 0.08,
+      "1": 0.15,
+      "10": 0.53,
+      "50": 0.69,
+      "100": 0.7,
+      "300": 0.7
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.01,
+      "10": 0.07,
+      "50": 0.14,
+      "100": 0.15,
+      "300": 0.15
+     }
+    },
+    "best-of-K mimicry (own traffic)": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 1.0,
+      "10": 1.0,
+      "50": 1.0,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.69,
+      "10": 1.0,
+      "50": 1.0,
+      "100": 1.0,
+      "300": 1.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.08,
+      "10": 0.16,
+      "50": 0.17,
+      "100": 0.17,
+      "300": 0.17
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.95,
+      "50": 0.96,
+      "100": 0.96,
+      "300": 0.96
+     }
+    }
+   },
+   "Retrained RF": {
+    "score search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "score search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.01,
+      "100": 0.01,
+      "300": 0.01
+     }
+    },
+    "label-only search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "best-of-K mimicry (own traffic)": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    }
+   },
+   "Retrained RF + k-NN (0.5)": {
+    "score search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "score search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from real attacks": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "label-only search, from mimicry": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    },
+    "best-of-K mimicry (own traffic)": {
+     "Botnet": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "BruteForce": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DDoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     },
+     "DoS": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.0,
+      "50": 0.0,
+      "100": 0.0,
+      "300": 0.0
+     }
+    }
+   }
+  },
+  "set_sizes": {
+   "QGAN": 2000,
+   "GMM": 516,
+   "mimicry|Botnet": 500,
+   "mimicry|BruteForce": 500,
+   "mimicry|DDoS": 500,
+   "mimicry|DoS": 500
+  }
+ }
+}

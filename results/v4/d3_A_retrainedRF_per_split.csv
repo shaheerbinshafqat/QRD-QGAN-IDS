@@ -1,0 +1,4 @@
+split,QGAN|0,GMM|0,QGAN|1,GMM|1,mimicry|Botnet,mimicry|BruteForce,mimicry|DDoS,mimicry|DoS,"QGAN, no filter","QGAN, nearest-neighbour donor",other 8 features,4 controlled features,12 features,Tuned classical GAN,Gaussian copula,QGAN on Botnet flows,QGAN on BruteForce flows,QGAN on DDoS flows,QGAN on DoS flows,QGAN|0 (repaired),GMM|0 (repaired),Tuned classical GAN (repaired),Gaussian copula (repaired),"QGAN, no filter (repaired)","QGAN, nearest-neighbour donor (repaired)",QGAN on Botnet flows (repaired),QGAN on BruteForce flows (repaired),QGAN on DDoS flows (repaired),QGAN on DoS flows (repaired)
+1,0.0,1.3,0.0,1.0,0.0,0.1,0.0,0.2,0.0,0.3,9.8,1.1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.4,0.0,0.0,0.0,0.4,0.0,0.0,0.0,0.0
+2,0.0,1.3,0.0,2.2,0.0,0.0,0.0,0.0,0.0,0.7,2.1,3.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.3,0.0,0.0,0.1,0.7,0.0,0.0,0.0,0.0
+3,0.0,2.6,0.0,1.8,0.0,0.0,0.0,0.0,0.0,0.2,12.4,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.6,0.0,0.0,0.0,0.2,0.0,0.0,0.0,0.0

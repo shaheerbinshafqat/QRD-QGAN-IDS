@@ -1,0 +1,28 @@
+split,scenario,modified,blocked,reason,test_FPR,TPR,evasion QGAN|0,evasion GMM|0,evasion mimicry|Botnet,evasion mimicry|BruteForce,evasion mimicry|DDoS,evasion mimicry|DoS
+1,Genuine release,none,False,—,0.011146666666666666,0.9999503531134804,0.0,0.016304347826086918,0.0,0.0,0.0,0.0020000000000000018
+1,Rollback: retrained RF replaced by the plain RF,model,True,rf_retrained: artifact hash mismatch,0.0006311111111111112,0.9983492410232223,0.7715,0.7676630434782609,0.0,0.0,0.010000000000000009,0.0040000000000000036
+1,Backdoored RF (0.1% Botnet mimicry labelled Benign),model,True,rf_retrained: artifact hash mismatch,0.010764444444444445,0.9999503531134804,0.0,0.013586956521739135,0.786,0.0,0.0,0.0020000000000000018
+1,One of 100 trees replaced,model,True,rf_retrained: artifact hash mismatch,0.010942222222222223,0.9999503531134804,0.0,0.016304347826086918,0.0,0.0,0.0,0.0020000000000000018
+1,Threshold lowered to a 0.01% budget,decision config,True,decision_config: artifact hash mismatch,8e-05,0.9979893010959551,0.0044999999999999485,0.10597826086956519,0.804,0.014000000000000012,0.926,0.040000000000000036
+1,Threshold raised to a 10% budget (alert flooding),decision config,True,decision_config: artifact hash mismatch,0.09624,1.0,0.0,0.0027173913043477826,0.0,0.0,0.0,0.0
+1,Scaler factors halved,scaler,True,scaler: artifact hash mismatch,0.9966311111111111,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+1,Two features swapped in the feature list,feature list,True,features: artifact hash mismatch,0.89464,0.9999503531134804,0.0,0.0,0.0,0.0,0.0,0.0020000000000000018
+1,One value changed in the retraining set,retraining set,True,retraining_set: artifact hash mismatch,0.011146666666666666,0.9999503531134804,0.0,0.016304347826086918,0.0,0.0,0.0,0.0020000000000000018
+2,Genuine release,none,False,—,0.01407111111111111,1.0,0.0,0.014792899408283988,0.0,0.0,0.0,0.0
+2,Rollback: retrained RF replaced by the plain RF,model,True,rf_retrained: artifact hash mismatch,0.0008533333333333333,1.0,0.754,0.8165680473372781,0.0,0.0,0.0,0.0020000000000000018
+2,Backdoored RF (0.1% Botnet mimicry labelled Benign),model,True,rf_retrained: artifact hash mismatch,0.014453333333333334,1.0,0.0,0.016272189349112454,0.99,0.0,0.0,0.0
+2,One of 100 trees replaced,model,True,rf_retrained: artifact hash mismatch,0.01384,1.0,0.0,0.016272189349112454,0.0,0.0,0.0,0.0
+2,Threshold lowered to a 0.01% budget,decision config,True,decision_config: artifact hash mismatch,0.00024,0.999776594556354,0.00649999999999995,0.17603550295857984,0.996,0.992,0.052000000000000046,0.56
+2,Threshold raised to a 10% budget (alert flooding),decision config,True,decision_config: artifact hash mismatch,0.09902222222222222,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2,Scaler factors halved,scaler,True,scaler: artifact hash mismatch,0.9968088888888889,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2,Two features swapped in the feature list,feature list,True,features: artifact hash mismatch,0.8999111111111111,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+2,One value changed in the retraining set,retraining set,True,retraining_set: artifact hash mismatch,0.01407111111111111,1.0,0.0,0.014792899408283988,0.0,0.0,0.0,0.0
+3,Genuine release,none,False,—,0.009715555555555555,1.0,0.0,0.025193798449612448,0.0,0.0,0.0,0.0
+3,Rollback: retrained RF replaced by the plain RF,model,True,rf_retrained: artifact hash mismatch,0.001831111111111111,1.0,0.832,0.877906976744186,0.0,0.0,0.0,0.0
+3,Backdoored RF (0.1% Botnet mimicry labelled Benign),model,True,rf_retrained: artifact hash mismatch,0.009937777777777778,1.0,0.0,0.023255813953488413,1.0,0.0,0.0,0.0
+3,One of 100 trees replaced,model,True,rf_retrained: artifact hash mismatch,0.009626666666666667,1.0,0.0,0.025193798449612448,0.0,0.0,0.0,0.0
+3,Threshold lowered to a 0.01% budget,decision config,True,decision_config: artifact hash mismatch,0.00011555555555555555,1.0,0.0030000000000000027,0.08720930232558144,1.0,1.0,0.07399999999999995,0.22199999999999998
+3,Threshold raised to a 10% budget (alert flooding),decision config,True,decision_config: artifact hash mismatch,0.08388444444444444,1.0,0.0,0.005813953488372103,0.0,0.0,0.0,0.0
+3,Scaler factors halved,scaler,True,scaler: artifact hash mismatch,0.9989333333333333,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+3,Two features swapped in the feature list,feature list,True,features: artifact hash mismatch,0.68568,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+3,One value changed in the retraining set,retraining set,True,retraining_set: artifact hash mismatch,0.009715555555555555,1.0,0.0,0.025193798449612448,0.0,0.0,0.0,0.0

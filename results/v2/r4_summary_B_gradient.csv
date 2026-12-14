@@ -1,0 +1,4 @@
+attack,S0_baseline_ensemble,S1_retrained_equal,S2_retrained_F1weights,S3_plus_temperature,S4_plus_override
+unperturbed,0.00 ± 0.00,0.00 ± 0.00,0.00 ± 0.00,0.00 ± 0.00,0.00 ± 0.00
+FGSM,79.72 ± 16.40,53.66 ± 9.53,53.69 ± 9.58,47.01 ± 15.61,28.93 ± 14.34
+PGD,95.09 ± 8.00,63.56 ± 18.24,63.53 ± 18.17,58.47 ± 18.70,52.21 ± 9.47

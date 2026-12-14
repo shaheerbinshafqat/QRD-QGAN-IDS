@@ -5,6 +5,10 @@ data/
 *.npz
 *.pt
 *.pkl
+*.joblib
+*.tar
+*.tar.gz
+frozen/
 *.enc
 # Private keys must never be committed
 *_secret.bin

@@ -1,0 +1,6 @@
+stage,TPR_clean_%,TPR_adversarial_%,FPR_%,false_alarms_per_10k_benign,precision_1:1_%,precision_1:10_%,precision_1:100_%,precision_1:1000_%
+S0_baseline_ensemble,99.99,0.66,0.028,2.8,99.97,99.73,97.32,78.4
+S1_retrained_equal,100.0,84.91,3.345,334.5,96.76,74.93,23.01,2.9
+S2_retrained_F1weights,100.0,84.92,3.343,334.3,96.76,74.94,23.02,2.9
+S3_plus_temperature,100.0,84.08,3.489,348.9,96.63,74.13,22.27,2.79
+S4_plus_override,100.0,88.85,5.704,570.4,94.6,63.68,14.92,1.72

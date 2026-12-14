@@ -1,0 +1,22 @@
+{
+  "alert_if_score_below": 2.525691145011363,
+  "benign_class": 0,
+  "bound_sha3": {
+    "features": "8140175d01c7e2c08dad2c7997d9e11602bb4270ee7a206ad65095161df4f21f",
+    "retraining_set": "189f7ab925ad36766f94852a74e18309ab5cc4bbe9f92ce313ac9b68a4a58746",
+    "rf_retrained": "68922d00a07f6f5837cf3a78b3ac196845315049d000fc32ee55014ec038b673",
+    "scaler": "96fa0b8fba2af2a7ca6dd8a1a021d651c4f716538d694b781a8446d7afa588e1"
+  },
+  "budget_val_benign_FPR": 0.01,
+  "classes": [
+    "Benign",
+    "Botnet",
+    "BruteForce",
+    "DDoS",
+    "DoS"
+  ],
+  "classifier": "adversarially retrained random forest (seed 42)",
+  "schema": "qrd-decision-config/v2",
+  "score": "-log P(attack)",
+  "split": 1
+}

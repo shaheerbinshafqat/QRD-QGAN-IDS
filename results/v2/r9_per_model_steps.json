@@ -1,0 +1,642 @@
+[
+ {
+  "seed": 42,
+  "model": "dnn",
+  "step": "Undefended",
+  "evasion_same": 0.9935,
+  "evasion_unseen": 0.9950000000000001,
+  "benign_FPR": 0.00022222222222222223
+ },
+ {
+  "seed": 42,
+  "model": "dnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.233,
+  "evasion_unseen": 0.216375,
+  "benign_FPR": 0.040296296296296295
+ },
+ {
+  "seed": 42,
+  "model": "dnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.233,
+  "evasion_unseen": 0.216375,
+  "benign_FPR": 0.040296296296296295
+ },
+ {
+  "seed": 42,
+  "model": "dnn",
+  "step": "+ Override",
+  "evasion_same": 0.2055,
+  "evasion_unseen": 0.197625,
+  "benign_FPR": 0.05665185185185185
+ },
+ {
+  "seed": 42,
+  "model": "cnn",
+  "step": "Undefended",
+  "evasion_same": 0.9895,
+  "evasion_unseen": 0.990125,
+  "benign_FPR": 0.00035555555555555557
+ },
+ {
+  "seed": 42,
+  "model": "cnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.178,
+  "evasion_unseen": 0.18325,
+  "benign_FPR": 0.07128888888888889
+ },
+ {
+  "seed": 42,
+  "model": "cnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.178,
+  "evasion_unseen": 0.18325,
+  "benign_FPR": 0.07128888888888889
+ },
+ {
+  "seed": 42,
+  "model": "cnn",
+  "step": "+ Override",
+  "evasion_same": 0.147,
+  "evasion_unseen": 0.15675,
+  "benign_FPR": 0.08814814814814814
+ },
+ {
+  "seed": 42,
+  "model": "lstm",
+  "step": "Undefended",
+  "evasion_same": 0.9815,
+  "evasion_unseen": 0.981,
+  "benign_FPR": 0.0010518518518518518
+ },
+ {
+  "seed": 42,
+  "model": "lstm",
+  "step": "+ Retraining",
+  "evasion_same": 0.168,
+  "evasion_unseen": 0.15075,
+  "benign_FPR": 0.07525925925925926
+ },
+ {
+  "seed": 42,
+  "model": "lstm",
+  "step": "+ Temperature",
+  "evasion_same": 0.168,
+  "evasion_unseen": 0.15075,
+  "benign_FPR": 0.07525925925925926
+ },
+ {
+  "seed": 42,
+  "model": "lstm",
+  "step": "+ Override",
+  "evasion_same": 0.135,
+  "evasion_unseen": 0.11525,
+  "benign_FPR": 0.10222222222222223
+ },
+ {
+  "seed": 42,
+  "model": "ensemble",
+  "step": "Undefended",
+  "evasion_same": 0.993,
+  "evasion_unseen": 0.993625,
+  "benign_FPR": 0.00028148148148148146
+ },
+ {
+  "seed": 42,
+  "model": "ensemble",
+  "step": "+ Retraining",
+  "evasion_same": 0.1735,
+  "evasion_unseen": 0.15812500000000002,
+  "benign_FPR": 0.03571851851851852
+ },
+ {
+  "seed": 42,
+  "model": "ensemble",
+  "step": "+ Temperature",
+  "evasion_same": 0.179,
+  "evasion_unseen": 0.16975,
+  "benign_FPR": 0.04407407407407407
+ },
+ {
+  "seed": 42,
+  "model": "ensemble",
+  "step": "+ Override",
+  "evasion_same": 0.1435,
+  "evasion_unseen": 0.12937500000000002,
+  "benign_FPR": 0.05552592592592592
+ },
+ {
+  "seed": 101,
+  "model": "dnn",
+  "step": "Undefended",
+  "evasion_same": 0.9955,
+  "evasion_unseen": 0.996875,
+  "benign_FPR": 0.0002074074074074074
+ },
+ {
+  "seed": 101,
+  "model": "dnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.2265,
+  "evasion_unseen": 0.25775000000000003,
+  "benign_FPR": 0.10663703703703703
+ },
+ {
+  "seed": 101,
+  "model": "dnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.2265,
+  "evasion_unseen": 0.25775000000000003,
+  "benign_FPR": 0.10663703703703703
+ },
+ {
+  "seed": 101,
+  "model": "dnn",
+  "step": "+ Override",
+  "evasion_same": 0.1535,
+  "evasion_unseen": 0.17837499999999998,
+  "benign_FPR": 0.15137777777777778
+ },
+ {
+  "seed": 101,
+  "model": "cnn",
+  "step": "Undefended",
+  "evasion_same": 0.993,
+  "evasion_unseen": 0.9890000000000001,
+  "benign_FPR": 0.0003851851851851852
+ },
+ {
+  "seed": 101,
+  "model": "cnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.125,
+  "evasion_unseen": 0.14400000000000002,
+  "benign_FPR": 0.014237037037037038
+ },
+ {
+  "seed": 101,
+  "model": "cnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.125,
+  "evasion_unseen": 0.14400000000000002,
+  "benign_FPR": 0.014237037037037038
+ },
+ {
+  "seed": 101,
+  "model": "cnn",
+  "step": "+ Override",
+  "evasion_same": 0.081,
+  "evasion_unseen": 0.097,
+  "benign_FPR": 0.032874074074074076
+ },
+ {
+  "seed": 101,
+  "model": "lstm",
+  "step": "Undefended",
+  "evasion_same": 0.982,
+  "evasion_unseen": 0.9756250000000001,
+  "benign_FPR": 0.0009333333333333333
+ },
+ {
+  "seed": 101,
+  "model": "lstm",
+  "step": "+ Retraining",
+  "evasion_same": 0.4255,
+  "evasion_unseen": 0.43999999999999995,
+  "benign_FPR": 0.051007407407407404
+ },
+ {
+  "seed": 101,
+  "model": "lstm",
+  "step": "+ Temperature",
+  "evasion_same": 0.4255,
+  "evasion_unseen": 0.43999999999999995,
+  "benign_FPR": 0.051007407407407404
+ },
+ {
+  "seed": 101,
+  "model": "lstm",
+  "step": "+ Override",
+  "evasion_same": 0.3685,
+  "evasion_unseen": 0.381625,
+  "benign_FPR": 0.0745037037037037
+ },
+ {
+  "seed": 101,
+  "model": "ensemble",
+  "step": "Undefended",
+  "evasion_same": 0.9935,
+  "evasion_unseen": 0.993,
+  "benign_FPR": 0.0002666666666666667
+ },
+ {
+  "seed": 101,
+  "model": "ensemble",
+  "step": "+ Retraining",
+  "evasion_same": 0.157,
+  "evasion_unseen": 0.18837500000000001,
+  "benign_FPR": 0.017244444444444444
+ },
+ {
+  "seed": 101,
+  "model": "ensemble",
+  "step": "+ Temperature",
+  "evasion_same": 0.1855,
+  "evasion_unseen": 0.21575,
+  "benign_FPR": 0.01622222222222222
+ },
+ {
+  "seed": 101,
+  "model": "ensemble",
+  "step": "+ Override",
+  "evasion_same": 0.103,
+  "evasion_unseen": 0.119625,
+  "benign_FPR": 0.04845925925925926
+ },
+ {
+  "seed": 202,
+  "model": "dnn",
+  "step": "Undefended",
+  "evasion_same": 0.996,
+  "evasion_unseen": 0.9957500000000001,
+  "benign_FPR": 0.0001925925925925926
+ },
+ {
+  "seed": 202,
+  "model": "dnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.2295,
+  "evasion_unseen": 0.272625,
+  "benign_FPR": 0.1270814814814815
+ },
+ {
+  "seed": 202,
+  "model": "dnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.2295,
+  "evasion_unseen": 0.272625,
+  "benign_FPR": 0.1270814814814815
+ },
+ {
+  "seed": 202,
+  "model": "dnn",
+  "step": "+ Override",
+  "evasion_same": 0.182,
+  "evasion_unseen": 0.22899999999999998,
+  "benign_FPR": 0.1366962962962963
+ },
+ {
+  "seed": 202,
+  "model": "cnn",
+  "step": "Undefended",
+  "evasion_same": 0.989,
+  "evasion_unseen": 0.990625,
+  "benign_FPR": 0.0003111111111111111
+ },
+ {
+  "seed": 202,
+  "model": "cnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.1465,
+  "evasion_unseen": 0.201,
+  "benign_FPR": 0.06823703703703704
+ },
+ {
+  "seed": 202,
+  "model": "cnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.1465,
+  "evasion_unseen": 0.201,
+  "benign_FPR": 0.06823703703703704
+ },
+ {
+  "seed": 202,
+  "model": "cnn",
+  "step": "+ Override",
+  "evasion_same": 0.121,
+  "evasion_unseen": 0.175125,
+  "benign_FPR": 0.14914074074074074
+ },
+ {
+  "seed": 202,
+  "model": "lstm",
+  "step": "Undefended",
+  "evasion_same": 0.975,
+  "evasion_unseen": 0.982125,
+  "benign_FPR": 0.0005185185185185185
+ },
+ {
+  "seed": 202,
+  "model": "lstm",
+  "step": "+ Retraining",
+  "evasion_same": 0.239,
+  "evasion_unseen": 0.26225,
+  "benign_FPR": 0.14995555555555556
+ },
+ {
+  "seed": 202,
+  "model": "lstm",
+  "step": "+ Temperature",
+  "evasion_same": 0.239,
+  "evasion_unseen": 0.26225,
+  "benign_FPR": 0.14995555555555556
+ },
+ {
+  "seed": 202,
+  "model": "lstm",
+  "step": "+ Override",
+  "evasion_same": 0.172,
+  "evasion_unseen": 0.19437500000000002,
+  "benign_FPR": 0.18472592592592593
+ },
+ {
+  "seed": 202,
+  "model": "ensemble",
+  "step": "Undefended",
+  "evasion_same": 0.994,
+  "evasion_unseen": 0.9936250000000001,
+  "benign_FPR": 0.00022222222222222223
+ },
+ {
+  "seed": 202,
+  "model": "ensemble",
+  "step": "+ Retraining",
+  "evasion_same": 0.156,
+  "evasion_unseen": 0.210625,
+  "benign_FPR": 0.06502222222222222
+ },
+ {
+  "seed": 202,
+  "model": "ensemble",
+  "step": "+ Temperature",
+  "evasion_same": 0.155,
+  "evasion_unseen": 0.20875,
+  "benign_FPR": 0.06565925925925926
+ },
+ {
+  "seed": 202,
+  "model": "ensemble",
+  "step": "+ Override",
+  "evasion_same": 0.115,
+  "evasion_unseen": 0.16375,
+  "benign_FPR": 0.10275555555555556
+ },
+ {
+  "seed": 303,
+  "model": "dnn",
+  "step": "Undefended",
+  "evasion_same": 0.9975,
+  "evasion_unseen": 0.9975,
+  "benign_FPR": 0.0002666666666666667
+ },
+ {
+  "seed": 303,
+  "model": "dnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.1965,
+  "evasion_unseen": 0.245375,
+  "benign_FPR": 0.02765925925925926
+ },
+ {
+  "seed": 303,
+  "model": "dnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.1965,
+  "evasion_unseen": 0.245375,
+  "benign_FPR": 0.02765925925925926
+ },
+ {
+  "seed": 303,
+  "model": "dnn",
+  "step": "+ Override",
+  "evasion_same": 0.1735,
+  "evasion_unseen": 0.214,
+  "benign_FPR": 0.03168888888888889
+ },
+ {
+  "seed": 303,
+  "model": "cnn",
+  "step": "Undefended",
+  "evasion_same": 0.985,
+  "evasion_unseen": 0.9912500000000001,
+  "benign_FPR": 0.00035555555555555557
+ },
+ {
+  "seed": 303,
+  "model": "cnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.13,
+  "evasion_unseen": 0.19387500000000002,
+  "benign_FPR": 0.024414814814814816
+ },
+ {
+  "seed": 303,
+  "model": "cnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.13,
+  "evasion_unseen": 0.19387500000000002,
+  "benign_FPR": 0.024414814814814816
+ },
+ {
+  "seed": 303,
+  "model": "cnn",
+  "step": "+ Override",
+  "evasion_same": 0.1155,
+  "evasion_unseen": 0.175125,
+  "benign_FPR": 0.02779259259259259
+ },
+ {
+  "seed": 303,
+  "model": "lstm",
+  "step": "Undefended",
+  "evasion_same": 0.9735,
+  "evasion_unseen": 0.967,
+  "benign_FPR": 0.001288888888888889
+ },
+ {
+  "seed": 303,
+  "model": "lstm",
+  "step": "+ Retraining",
+  "evasion_same": 0.1575,
+  "evasion_unseen": 0.177625,
+  "benign_FPR": 0.06921481481481481
+ },
+ {
+  "seed": 303,
+  "model": "lstm",
+  "step": "+ Temperature",
+  "evasion_same": 0.1575,
+  "evasion_unseen": 0.177625,
+  "benign_FPR": 0.06921481481481481
+ },
+ {
+  "seed": 303,
+  "model": "lstm",
+  "step": "+ Override",
+  "evasion_same": 0.1405,
+  "evasion_unseen": 0.15500000000000003,
+  "benign_FPR": 0.08325925925925926
+ },
+ {
+  "seed": 303,
+  "model": "ensemble",
+  "step": "Undefended",
+  "evasion_same": 0.992,
+  "evasion_unseen": 0.993625,
+  "benign_FPR": 0.0003259259259259259
+ },
+ {
+  "seed": 303,
+  "model": "ensemble",
+  "step": "+ Retraining",
+  "evasion_same": 0.1315,
+  "evasion_unseen": 0.177375,
+  "benign_FPR": 0.024814814814814814
+ },
+ {
+  "seed": 303,
+  "model": "ensemble",
+  "step": "+ Temperature",
+  "evasion_same": 0.137,
+  "evasion_unseen": 0.183875,
+  "benign_FPR": 0.022355555555555556
+ },
+ {
+  "seed": 303,
+  "model": "ensemble",
+  "step": "+ Override",
+  "evasion_same": 0.1005,
+  "evasion_unseen": 0.14024999999999999,
+  "benign_FPR": 0.03161481481481482
+ },
+ {
+  "seed": 404,
+  "model": "dnn",
+  "step": "Undefended",
+  "evasion_same": 0.993,
+  "evasion_unseen": 0.9912500000000001,
+  "benign_FPR": 0.00035555555555555557
+ },
+ {
+  "seed": 404,
+  "model": "dnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.1595,
+  "evasion_unseen": 0.200625,
+  "benign_FPR": 0.02266666666666667
+ },
+ {
+  "seed": 404,
+  "model": "dnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.1595,
+  "evasion_unseen": 0.200625,
+  "benign_FPR": 0.02266666666666667
+ },
+ {
+  "seed": 404,
+  "model": "dnn",
+  "step": "+ Override",
+  "evasion_same": 0.1315,
+  "evasion_unseen": 0.17875000000000002,
+  "benign_FPR": 0.026740740740740742
+ },
+ {
+  "seed": 404,
+  "model": "cnn",
+  "step": "Undefended",
+  "evasion_same": 0.993,
+  "evasion_unseen": 0.991125,
+  "benign_FPR": 0.0003259259259259259
+ },
+ {
+  "seed": 404,
+  "model": "cnn",
+  "step": "+ Retraining",
+  "evasion_same": 0.105,
+  "evasion_unseen": 0.139,
+  "benign_FPR": 0.057244444444444445
+ },
+ {
+  "seed": 404,
+  "model": "cnn",
+  "step": "+ Temperature",
+  "evasion_same": 0.105,
+  "evasion_unseen": 0.139,
+  "benign_FPR": 0.057244444444444445
+ },
+ {
+  "seed": 404,
+  "model": "cnn",
+  "step": "+ Override",
+  "evasion_same": 0.0855,
+  "evasion_unseen": 0.119,
+  "benign_FPR": 0.06737777777777777
+ },
+ {
+  "seed": 404,
+  "model": "lstm",
+  "step": "Undefended",
+  "evasion_same": 0.9835,
+  "evasion_unseen": 0.9802500000000001,
+  "benign_FPR": 0.0004148148148148148
+ },
+ {
+  "seed": 404,
+  "model": "lstm",
+  "step": "+ Retraining",
+  "evasion_same": 0.371,
+  "evasion_unseen": 0.348375,
+  "benign_FPR": 0.06082962962962963
+ },
+ {
+  "seed": 404,
+  "model": "lstm",
+  "step": "+ Temperature",
+  "evasion_same": 0.371,
+  "evasion_unseen": 0.348375,
+  "benign_FPR": 0.06082962962962963
+ },
+ {
+  "seed": 404,
+  "model": "lstm",
+  "step": "+ Override",
+  "evasion_same": 0.3335,
+  "evasion_unseen": 0.31675,
+  "benign_FPR": 0.084
+ },
+ {
+  "seed": 404,
+  "model": "ensemble",
+  "step": "Undefended",
+  "evasion_same": 0.9945,
+  "evasion_unseen": 0.9930000000000001,
+  "benign_FPR": 0.00028148148148148146
+ },
+ {
+  "seed": 404,
+  "model": "ensemble",
+  "step": "+ Retraining",
+  "evasion_same": 0.1365,
+  "evasion_unseen": 0.16749999999999998,
+  "benign_FPR": 0.02445925925925926
+ },
+ {
+  "seed": 404,
+  "model": "ensemble",
+  "step": "+ Temperature",
+  "evasion_same": 0.1395,
+  "evasion_unseen": 0.16887500000000003,
+  "benign_FPR": 0.026162962962962964
+ },
+ {
+  "seed": 404,
+  "model": "ensemble",
+  "step": "+ Override",
+  "evasion_same": 0.0955,
+  "evasion_unseen": 0.12725,
+  "benign_FPR": 0.04685925925925926
+ }
+]
