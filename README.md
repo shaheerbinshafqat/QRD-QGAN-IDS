@@ -15,7 +15,7 @@ A hybrid quantum GAN (8 qubits, 6 layers, 120 trainable parameters; simulated wi
    - a signed Merkle decision log;
    - an encrypted deployment bundle.
 
-**Baselines:** the DNN–CNN–LSTM ensemble of the base paper, the ensemble with a k-NN distance-to-benign layer, a plain random forest, anomaly detectors (isolation forest, Mahalanobis, autoencoder) and a consistency-rule check.
+**Baselines:** a DNN–CNN–LSTM ensemble (our own neural baseline; the base paper, Pathak et al., evaluates its attack against a random forest), the ensemble with a k-NN distance-to-benign layer, a plain random forest, anomaly detectors (isolation forest, Mahalanobis, autoencoder) and a consistency-rule check.
 
 ## Main results
 
@@ -23,7 +23,7 @@ The grouped splits hold out whole benign capture days and attack time blocks (3 
 
 | Detector | Test FPR | Real-attack TPR | QGAN | Gaussian mixture | Mimicry, attacker's own benign traffic |
 |---|---|---|---|---|---|
-| Ensemble (base paper) | 1.19 | 98.2 | 97.9 | 99.0 | 85.0 |
+| DNN–CNN–LSTM ensemble | 1.19 | 98.2 | 97.9 | 99.0 | 85.0 |
 | Ensemble + k-NN | 1.15 | 99.9 | 11.9 | 24.6 | 45.0 |
 | Random forest | 0.77 | 100.0 | 51.7 | 60.0 | 0.1 |
 | **Retrained random forest (proposed)** | 1.17 | 100.0 | **0.0** | **1.7** | **0.0** |
@@ -32,10 +32,20 @@ The grouped splits hold out whole benign capture days and attack time blocks (3 
 - **QGAN training seeds.** Evasion is 0.0% for all three QGAN training seeds on every split. It is also 0.0% when the forest is retrained on the data of a different seed (`d4`).
 - **Other ways of building the attack.** 0% for: no fidelity filter, QGAN values written into real attack flows, the tuned classical GAN, the Gaussian copula, 12 controlled features (`d3`, Part A).
 - **Weakest constructions.** The nearest-neighbour donor gives 0.4% and eight other controlled features give 8.1% (`d3`, Part A).
-- **Black-box attacks, 300 queries.** Score-based, label-only and best-of-K mimicry all give 0% (`d2`).
+- **Black-box attacks, 300 queries.** Score-based and label-only search, and best-of-K mimicry, all give 0% (`d2`).
+- **Exact white-box attack (MILP of Kantchelian et al., 2016)** on the 8 controlled features, 1,200 real attack flows (100 per class and split), 120 s per flow: 2 flows evade (0.2%), 85.0% are proven robust, 14.8% are undecided at the time limit. With values consistent with the rules: 1 flow (0.1%), 92.2% proven robust (`e1`, Part G).
+- **Attacker-shapeable features only** (the 10–11 forward-direction and duration features an attacker can change on a real network, after Apruzzese et al. 2020): black-box evasion 0%; white-box 5.5% (66% of the DDoS flows of one split, none elsewhere) (`e1`, Parts F and G).
 - **Gradient attack (PGD).** PGD transferred from the ensemble gives 0% (`d3`, Part B).
 - **Unseen attack tools.** Detection rates: GoldenEye 100%, XSS 99.1%, Slowloris 69.2%, web brute force 49.5%.
 - **Unseen benign days.** False-positive rate 1.5%.
+
+**What retraining adds to the plain forest** (`d3`, `e1` Part E)
+- On attacks built from real attack flows, the plain forest already gives 0.0% (attack donors), 0.1% (mimicry) and 0.0% (PGD); the exact white-box attack on 8 features evades it for 1 of 1,200 flows.
+- Retraining adds the detection of QGAN and mixture samples built on benign flows (QGAN 51.7% → 0.0%) and of two unseen web tools (XSS 10.9% → 99.1%, web brute force 0.5% → 49.5%).
+- It costs: false-positive rate on near-duplicate-free benign flows 2.7% → 5.7%; mimicry evasion at lower budgets (0.1%: 0.2% → 15.4%; 0.01%: 16.1% → 55.6%); alert precision at 1000:1 and 0.1% (50.2% → 31.3%).
+- **Which forest to deploy:** the retrained forest at the 1% budget. At 0.1% and below, alert when either forest alerts, with the budget split between them: mimicry evasion 0.1% at 0.1% (XSS detection then falls to 5.5%).
+
+**Throughput, same CPU** (Colab, 2 vCPU; `e1` Part H; flows per second): retrained forest 96,000 (1 thread) / 117,000 (2 threads) in batches of 100,000; ensemble 3,900 / 4,200; exact k-NN 540 / 610 in batches of 10,000. One flow at a time, 1 thread: forest 140, ensemble 535, k-NN 36.
 
 **Provenance layer**
 - **The chain:** 41 blocks, 276 MiB, version 4 ([`results/v4/provenance/`](results/v4/provenance/)).
@@ -47,13 +57,15 @@ The grouped splits hold out whole benign capture days and attack time blocks (3 
 
 **Limitations**
 - **Benign traffic close to training flows.** On benign test flows with no near-duplicate in training, the false-positive rate is 5.7% at the 1% budget.
-- **More controlled features.** An attacker who controls more of the forest's most important features evades more often (best-of-K mimicry):
+- **More controlled features.** An attacker who controls more of the forest's most important features evades more often, and the retrained forest more often than the plain one (mean over classes and splits; `d3` Part B, `e1` Parts F and G):
 
-  | Features controlled | Evasion (%) |
-  |---|---|
-  | 12 | 30.9 |
-  | 16 | 87.1 |
-  | 20 | 100 |
+  | Features controlled | Best-of-K mimicry, retrained forest (%) | White-box, retrained forest (%) | White-box, plain forest (%) |
+  |---|---|---|---|
+  | 12 | 30.9 | 60.7 | 3.2 |
+  | 16 | 87.1 | 88.8 | 44.7 |
+  | 20 | 100 | — | — |
+
+  The attacker needs no access to the model to choose these features: a surrogate forest trained on the attacker's own data selects almost the same ones (white-box 60.1% and 88.8%). Retraining moved the forest's reliance onto the 8 controlled features (permutation-importance ranks 1–10 in every split, against 3–25 for the plain forest).
 
 - **Lower budgets.** At a 0.1% budget, mimicry evasion rises to 15.4%; at 0.01%, to 55.6% (`d3`, Part C).
 - **Spliced flows.** The retrained forest also flags 95.7% of spliced benign–benign flows, so part of what it detects is splicing itself (`d2`).
@@ -76,10 +88,12 @@ notebooks/pipeline/  01–03: raw data → pools → feature selection (defines 
 notebooks/audit/     R0, R0b, R0c: audit of the first data version (found the timestamp artifact)
 notebooks/v2/        P1–P2b: rebuilt, session-balanced data; R2–R12: random-split experiments; R7: signing keys and liboqs build
 notebooks/v3/        A1–A3, B1–B5: random-split analyses; C1–C2: grouped splits; Z: split IDs and hash manifest
-notebooks/v4/        D1–D4b: the proposed defense on the grouped splits, attacks against it, provenance layer
+notebooks/v4/        D1–D4b: the proposed defense on the grouped splits, attacks against it, provenance layer;
+                     E1: exact white-box attack, feature importance, distinct flows, throughput
 results/v2/          result files of R4, R5, R8–R12
 results/v3/          result files of A1–C2; release/: split flow IDs, per-split feature lists, hash manifest
-results/v4/          result files of D1–D4b; provenance/: signed manifest (v4) and decision configurations
+results/v4/          result files of D1–D4b; provenance/: signed manifest (v4) and decision configurations;
+                     e1/: result files of E1
 ```
 
 Notebook outputs are cleared. Every number above comes from the JSON/CSV files in `results/`.
@@ -97,6 +111,10 @@ Notebook outputs are cleared. Every number above comes from the JSON/CSV files i
 | Benign–benign splices, black-box attacks, retrained forest | `v4/D2` | `results/v4/d2_results.json` |
 | Proposed defense: all constructions and generators, anomaly detectors, more controlled features, PGD transfer, 0.1% / 0.01% budgets, throughput, poisoning | `v4/D3` | `results/v4/d3_*.csv`, `d3_results.json` |
 | Three QGAN seeds per split, cross-seed retraining, ensemble seeds | `v4/D4a`, `v4/D4b` (Part S) | `results/v4/d4_S_*.csv` |
+| Exact white-box attack (8, 12, 16 features; shapeable features; surrogate-chosen features), per class and split | `v4/E1` (Part G) | `results/v4/e1/e1_A3_white_box_milp.csv` |
+| Permutation importance, attacker-shapeable features, surrogate-forest attack | `v4/E1` (Part F) | `results/v4/e1/e1_A4_importance.csv`, `e1_results.json` |
+| Distinct flows per attack set, per-split Table 10 values, held-out tools, matched realised FPR, mimicry pools, plain OR retrained forest | `v4/E1` (Part E) | `results/v4/e1/e1_A7_*`, `e1_C1_*`, `e1_C2_*`, `e1_C3_*`, `e1_A2_*` |
+| Throughput on one CPU | `v4/E1` (Part H) | `results/v4/e1/e1_results.json` |
 | Provenance layer, tampering, chain attacks, decision log, encrypted bundle, overheads | `v4/D4b` (Part P) | `results/v4/d4_P_tamper.csv`, `results/v4/provenance/` |
 | Generators compared (classical GAN, GMM, copula, TVAE, CTGAN) | `v2/R4`, `v2/R10`, `v3/B2` | `results/v2/r4_results.json`, `r10_results.json`, `results/v3/b2_results.json` |
 | Random split: retraining stages S0–S4, labelling, per-model results | `v2/R3`, `R5`, `R8`, `R9`, `R12`, `v3/A1` | `results/v2/`, `results/v3/a1/` |
@@ -115,7 +133,7 @@ All notebooks run on Google Colab with Google Drive mounted.
    - Run `pipeline/01–03` (feature lists), then `v2/P1` and `v2/P2` (rebuilt data and splits). `audit/R0`, `R0b` and `R0c` need the first data version; they are included as the record of the audit.
 2. **Random split.** Run `v2/R2` (QGAN, 5 seeds), then `R3`, then `R4`, `R5`, `R8`–`R12`, then `v3/A1`–`B5`.
    - Order within `v3`: B1b before B3; B3 before B2 and B4; B4 before B4b and B5.
-3. **Grouped splits.** `v3/C1` → `v3/C2` → `v4/D1`, `v4/D2` → `v4/D3` → `v4/D4a` → `v4/D4b`.
+3. **Grouped splits.** `v3/C1` → `v3/C2` → `v4/D1`, `v4/D2` → `v4/D3` → `v4/D4a` → `v4/D4b` → `v4/E1`.
    - `D4b` needs Cell 1 of `v2/R7`, which builds liboqs once and creates the signing and node key pairs in `revision2/r7/keys/`.
 
 | Notebook | Hardware | Time |
@@ -127,6 +145,7 @@ All notebooks run on Google Colab with Google Drive mounted.
 | `v4/D3` | T4 GPU | 2.5–3.5 h |
 | `v4/D4a` | CPU | ~1 h per QGAN, 6 QGANs |
 | `v4/D4b` | T4 GPU | ~1–1.5 h |
+| `v4/E1` | CPU | Parts E, F, H: ~4–5 h; Part G: ~20–25 h, several sessions |
 
 Outputs go to `QRD_QGAN_IDS/revision2/` (`v2` notebooks), `revision2/v3/` (`v3` notebooks) and `revision2/v4/` (`v4` notebooks).
 
@@ -151,13 +170,17 @@ Packages: `pennylane` (QGAN notebooks) and `liboqs-python==0.16.0.2` (`R7`, `D4b
 | Paper | Code |
 |---|---|
 | split 1, 2, 3 (grouped) | `fold0`, `fold1`, `fold2` |
-| controlled / generator features (8) | `k_quantum` |
+| controlled features (8) | `k_quantum` |
 | classifier features (25) | `k_classical` |
 | feature suitability score | `QRSf` |
 | fidelity score | `QFS` (filter threshold 0.70) |
 | retrained random forest | `rfR` (100 trees, `max_features='sqrt'`, `max_samples=0.2`) |
 | decision configuration | `decision_config_fold<k>.json` (alert when −log P(attack) is below the threshold) |
 | retraining stages S0–S4 (random split, ensemble) | undefended, + retraining, + F1 weights, + temperature, + override |
+
+## Licence and archive
+
+The code is released under the MIT licence ([`LICENSE`](LICENSE)). Each release of this repository is archived on Zenodo.
 
 ## Ethics
 

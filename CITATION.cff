@@ -1,8 +1,17 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper below."
-version: "3.0"
+version: "1.0.0"
+date-released: "2026-12-18"
 title: "QRD-QGAN-IDS: Defending Network Intrusion Detection Against Hybrid-QGAN Feature-Space Evasion"
 type: software
+abstract: "Code and result files for a study of hybrid quantum GAN (QGAN) feature-space evasion of a network intrusion detection system on BCCC-CSE-CIC-IDS2018, an adversarially retrained random-forest defense evaluated on grouped splits (black-box, exact white-box and feature-control attacks), and a post-quantum (ML-DSA-44, ML-KEM-512) model provenance layer."
+keywords:
+  - intrusion detection
+  - adversarial machine learning
+  - quantum GAN
+  - random forest
+  - post-quantum cryptography
+  - model provenance
 license: MIT
 repository-code: "https://github.com/shaheerbinshafqat/QRD-QGAN-IDS"
 authors:
