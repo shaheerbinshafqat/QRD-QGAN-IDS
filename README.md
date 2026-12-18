@@ -1,5 +1,7 @@
 # QRD-QGAN-IDS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25380539.svg)](https://doi.org/10.5281/zenodo.25380539)
+
 Code and results for the paper
 
 > **Defending Network Intrusion Detection Against Hybrid-QGAN Feature-Space Evasion, with Post-Quantum Model Provenance**
@@ -180,7 +182,7 @@ Packages: `pennylane` (QGAN notebooks) and `liboqs-python==0.16.0.2` (`R7`, `D4b
 
 ## Licence and archive
 
-The code is released under the MIT licence ([`LICENSE`](LICENSE)). Each release of this repository is archived on Zenodo.
+The code is released under the MIT licence ([`LICENSE`](LICENSE)). Each release of this repository is archived on Zenodo: all versions, [10.5281/zenodo.25380539](https://doi.org/10.5281/zenodo.25380539); version 2.0, [10.5281/zenodo.25380540](https://doi.org/10.5281/zenodo.25380540).
 
 ## Ethics
 
