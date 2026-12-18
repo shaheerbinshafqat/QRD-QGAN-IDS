@@ -1,0 +1,129 @@
+detector,attack,class,per split (%),mean,all-or-none in every split
+Ensemble + k-NN,"score search, from real attacks",Botnet,97/92/24,71.0,False
+Ensemble + k-NN,"score search, from real attacks",BruteForce,0/0/0,0.0,True
+Ensemble + k-NN,"score search, from real attacks",DDoS,98/88/83,89.7,False
+Ensemble + k-NN,"score search, from real attacks",DoS,0/0/0,0.0,True
+Ensemble + k-NN,"score search, from mimicry",Botnet,100/99/100,99.7,False
+Ensemble + k-NN,"score search, from mimicry",BruteForce,0/100/100,66.7,True
+Ensemble + k-NN,"score search, from mimicry",DDoS,95/85/79,86.3,False
+Ensemble + k-NN,"score search, from mimicry",DoS,0/38/48,28.7,False
+Ensemble + k-NN,"label-only search, from real attacks",Botnet,21/77/1,33.0,False
+Ensemble + k-NN,"label-only search, from real attacks",BruteForce,0/1/1,0.7,False
+Ensemble + k-NN,"label-only search, from real attacks",DDoS,88/78/62,76.0,False
+Ensemble + k-NN,"label-only search, from real attacks",DoS,0/0/0,0.0,True
+Ensemble + k-NN,"label-only search, from mimicry",Botnet,76/99/100,91.7,False
+Ensemble + k-NN,"label-only search, from mimicry",BruteForce,0/100/100,66.7,True
+Ensemble + k-NN,"label-only search, from mimicry",DDoS,91/79/70,80.0,False
+Ensemble + k-NN,"label-only search, from mimicry",DoS,0/5/15,6.7,False
+Ensemble + k-NN,best-of-K mimicry (own traffic),Botnet,76/99/100,91.7,False
+Ensemble + k-NN,best-of-K mimicry (own traffic),BruteForce,0/100/100,66.7,True
+Ensemble + k-NN,best-of-K mimicry (own traffic),DDoS,90/58/17,55.0,False
+Ensemble + k-NN,best-of-K mimicry (own traffic),DoS,0/96/96,64.0,False
+Retrained RF (proposed),"score search, from real attacks",Botnet,0/0/0,0.0,True
+Retrained RF (proposed),"score search, from real attacks",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"score search, from real attacks",DDoS,0/0/0,0.0,True
+Retrained RF (proposed),"score search, from real attacks",DoS,0/0/0,0.0,True
+Retrained RF (proposed),"score search, from mimicry",Botnet,0/0/0,0.0,True
+Retrained RF (proposed),"score search, from mimicry",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"score search, from mimicry",DDoS,0/0/0,0.0,True
+Retrained RF (proposed),"score search, from mimicry",DoS,0/0/1,0.3,False
+Retrained RF (proposed),"label-only search, from real attacks",Botnet,0/0/0,0.0,True
+Retrained RF (proposed),"label-only search, from real attacks",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"label-only search, from real attacks",DDoS,0/0/0,0.0,True
+Retrained RF (proposed),"label-only search, from real attacks",DoS,0/0/0,0.0,True
+Retrained RF (proposed),"label-only search, from mimicry",Botnet,0/0/0,0.0,True
+Retrained RF (proposed),"label-only search, from mimicry",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"label-only search, from mimicry",DDoS,0/0/0,0.0,True
+Retrained RF (proposed),"label-only search, from mimicry",DoS,0/0/0,0.0,True
+Retrained RF (proposed),best-of-K mimicry (own traffic),Botnet,0/0/0,0.0,True
+Retrained RF (proposed),best-of-K mimicry (own traffic),BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),best-of-K mimicry (own traffic),DDoS,0/0/0,0.0,True
+Retrained RF (proposed),best-of-K mimicry (own traffic),DoS,0/0/0,0.0,True
+Retrained RF (proposed),"8 features (most important to the retrained RF), best-of-K mimicry",Botnet,0/0/0,0.0,True
+Retrained RF (proposed),"8 features (most important to the retrained RF), best-of-K mimicry",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"8 features (most important to the retrained RF), best-of-K mimicry",DDoS,0/0/0,0.0,True
+Retrained RF (proposed),"8 features (most important to the retrained RF), best-of-K mimicry",DoS,0/0/0,0.0,True
+Retrained RF (proposed),"8 features (most important to the retrained RF), label-only search",Botnet,0/0/0,0.0,True
+Retrained RF (proposed),"8 features (most important to the retrained RF), label-only search",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"8 features (most important to the retrained RF), label-only search",DDoS,0/0/0,0.0,True
+Retrained RF (proposed),"8 features (most important to the retrained RF), label-only search",DoS,0/0/0,0.0,True
+Ensemble + k-NN,"8 features (most important to the retrained RF), best-of-K mimicry",Botnet,76/99/100,91.7,False
+Ensemble + k-NN,"8 features (most important to the retrained RF), best-of-K mimicry",BruteForce,0/100/100,66.7,True
+Ensemble + k-NN,"8 features (most important to the retrained RF), best-of-K mimicry",DDoS,90/58/17,55.0,False
+Ensemble + k-NN,"8 features (most important to the retrained RF), best-of-K mimicry",DoS,0/96/96,64.0,False
+Ensemble + k-NN,"8 features (most important to the retrained RF), label-only search",Botnet,21/77/1,33.0,False
+Ensemble + k-NN,"8 features (most important to the retrained RF), label-only search",BruteForce,0/1/1,0.7,False
+Ensemble + k-NN,"8 features (most important to the retrained RF), label-only search",DDoS,88/78/62,76.0,False
+Ensemble + k-NN,"8 features (most important to the retrained RF), label-only search",DoS,0/0/0,0.0,True
+Retrained RF (proposed),"12 features (most important to the retrained RF), best-of-K mimicry",Botnet,74/0/0,24.7,False
+Retrained RF (proposed),"12 features (most important to the retrained RF), best-of-K mimicry",BruteForce,0/99/0,33.0,False
+Retrained RF (proposed),"12 features (most important to the retrained RF), best-of-K mimicry",DDoS,96/3/5,34.7,False
+Retrained RF (proposed),"12 features (most important to the retrained RF), best-of-K mimicry",DoS,0/0/94,31.3,False
+Retrained RF (proposed),"12 features (most important to the retrained RF), label-only search",Botnet,0/0/0,0.0,True
+Retrained RF (proposed),"12 features (most important to the retrained RF), label-only search",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"12 features (most important to the retrained RF), label-only search",DDoS,0/0/0,0.0,True
+Retrained RF (proposed),"12 features (most important to the retrained RF), label-only search",DoS,0/0/1,0.3,False
+Ensemble + k-NN,"12 features (most important to the retrained RF), best-of-K mimicry",Botnet,76/99/100,91.7,False
+Ensemble + k-NN,"12 features (most important to the retrained RF), best-of-K mimicry",BruteForce,0/100/100,66.7,True
+Ensemble + k-NN,"12 features (most important to the retrained RF), best-of-K mimicry",DDoS,90/84/99,91.0,False
+Ensemble + k-NN,"12 features (most important to the retrained RF), best-of-K mimicry",DoS,3/99/100,67.3,False
+Ensemble + k-NN,"12 features (most important to the retrained RF), label-only search",Botnet,7/29/1,12.3,False
+Ensemble + k-NN,"12 features (most important to the retrained RF), label-only search",BruteForce,0/0/0,0.0,True
+Ensemble + k-NN,"12 features (most important to the retrained RF), label-only search",DDoS,83/69/34,62.0,False
+Ensemble + k-NN,"12 features (most important to the retrained RF), label-only search",DoS,0/0/0,0.0,True
+Retrained RF (proposed),"12 features (random), best-of-K mimicry",Botnet,74/2/0,25.3,False
+Retrained RF (proposed),"12 features (random), best-of-K mimicry",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"12 features (random), best-of-K mimicry",DDoS,1/0/0,0.3,False
+Retrained RF (proposed),"12 features (random), best-of-K mimicry",DoS,0/1/0,0.3,False
+Ensemble + k-NN,"12 features (random), best-of-K mimicry",Botnet,76/99/100,91.7,False
+Ensemble + k-NN,"12 features (random), best-of-K mimicry",BruteForce,0/100/100,66.7,True
+Ensemble + k-NN,"12 features (random), best-of-K mimicry",DDoS,90/57/17,54.7,False
+Ensemble + k-NN,"12 features (random), best-of-K mimicry",DoS,0/97/96,64.3,False
+Retrained RF (proposed),"16 features (most important to the retrained RF), best-of-K mimicry",Botnet,100/78/0,59.3,False
+Retrained RF (proposed),"16 features (most important to the retrained RF), best-of-K mimicry",BruteForce,100/100/100,100.0,True
+Retrained RF (proposed),"16 features (most important to the retrained RF), best-of-K mimicry",DDoS,98/100/85,94.3,False
+Retrained RF (proposed),"16 features (most important to the retrained RF), best-of-K mimicry",DoS,93/92/99,94.7,False
+Retrained RF (proposed),"16 features (most important to the retrained RF), label-only search",Botnet,0/0/1,0.3,False
+Retrained RF (proposed),"16 features (most important to the retrained RF), label-only search",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"16 features (most important to the retrained RF), label-only search",DDoS,8/0/15,7.7,False
+Retrained RF (proposed),"16 features (most important to the retrained RF), label-only search",DoS,0/0/0,0.0,True
+Ensemble + k-NN,"16 features (most important to the retrained RF), best-of-K mimicry",Botnet,100/99/100,99.7,False
+Ensemble + k-NN,"16 features (most important to the retrained RF), best-of-K mimicry",BruteForce,100/100/100,100.0,True
+Ensemble + k-NN,"16 features (most important to the retrained RF), best-of-K mimicry",DDoS,98/84/100,94.0,False
+Ensemble + k-NN,"16 features (most important to the retrained RF), best-of-K mimicry",DoS,100/99/100,99.7,False
+Ensemble + k-NN,"16 features (most important to the retrained RF), label-only search",Botnet,3/2/1,2.0,False
+Ensemble + k-NN,"16 features (most important to the retrained RF), label-only search",BruteForce,0/0/0,0.0,True
+Ensemble + k-NN,"16 features (most important to the retrained RF), label-only search",DDoS,69/27/23,39.7,False
+Ensemble + k-NN,"16 features (most important to the retrained RF), label-only search",DoS,0/0/1,0.3,False
+Retrained RF (proposed),"16 features (random), best-of-K mimicry",Botnet,74/2/0,25.3,False
+Retrained RF (proposed),"16 features (random), best-of-K mimicry",BruteForce,0/0/100,33.3,True
+Retrained RF (proposed),"16 features (random), best-of-K mimicry",DDoS,1/0/0,0.3,False
+Retrained RF (proposed),"16 features (random), best-of-K mimicry",DoS,1/6/1,2.7,False
+Ensemble + k-NN,"16 features (random), best-of-K mimicry",Botnet,76/99/100,91.7,False
+Ensemble + k-NN,"16 features (random), best-of-K mimicry",BruteForce,0/100/100,66.7,True
+Ensemble + k-NN,"16 features (random), best-of-K mimicry",DDoS,94/82/82,86.0,False
+Ensemble + k-NN,"16 features (random), best-of-K mimicry",DoS,99/99/99,99.0,False
+Retrained RF (proposed),"20 features (most important to the retrained RF), best-of-K mimicry",Botnet,100/100/100,100.0,True
+Retrained RF (proposed),"20 features (most important to the retrained RF), best-of-K mimicry",BruteForce,100/100/100,100.0,True
+Retrained RF (proposed),"20 features (most important to the retrained RF), best-of-K mimicry",DDoS,100/100/100,100.0,True
+Retrained RF (proposed),"20 features (most important to the retrained RF), best-of-K mimicry",DoS,100/100/100,100.0,True
+Retrained RF (proposed),"20 features (most important to the retrained RF), label-only search",Botnet,2/0/0,0.7,False
+Retrained RF (proposed),"20 features (most important to the retrained RF), label-only search",BruteForce,0/0/0,0.0,True
+Retrained RF (proposed),"20 features (most important to the retrained RF), label-only search",DDoS,1/0/0,0.3,False
+Retrained RF (proposed),"20 features (most important to the retrained RF), label-only search",DoS,0/0/0,0.0,True
+Ensemble + k-NN,"20 features (most important to the retrained RF), best-of-K mimicry",Botnet,100/100/100,100.0,True
+Ensemble + k-NN,"20 features (most important to the retrained RF), best-of-K mimicry",BruteForce,100/100/100,100.0,True
+Ensemble + k-NN,"20 features (most important to the retrained RF), best-of-K mimicry",DDoS,100/99/99,99.3,False
+Ensemble + k-NN,"20 features (most important to the retrained RF), best-of-K mimicry",DoS,100/100/100,100.0,True
+Ensemble + k-NN,"20 features (most important to the retrained RF), label-only search",Botnet,0/0/0,0.0,True
+Ensemble + k-NN,"20 features (most important to the retrained RF), label-only search",BruteForce,0/0/0,0.0,True
+Ensemble + k-NN,"20 features (most important to the retrained RF), label-only search",DDoS,34/6/12,17.3,False
+Ensemble + k-NN,"20 features (most important to the retrained RF), label-only search",DoS,0/0/0,0.0,True
+Retrained RF (proposed),"20 features (random), best-of-K mimicry",Botnet,98/98/0,65.3,False
+Retrained RF (proposed),"20 features (random), best-of-K mimicry",BruteForce,100/99/100,99.7,False
+Retrained RF (proposed),"20 features (random), best-of-K mimicry",DDoS,8/16/0,8.0,False
+Retrained RF (proposed),"20 features (random), best-of-K mimicry",DoS,95/48/97,80.0,False
+Ensemble + k-NN,"20 features (random), best-of-K mimicry",Botnet,100/99/100,99.7,False
+Ensemble + k-NN,"20 features (random), best-of-K mimicry",BruteForce,100/100/100,100.0,True
+Ensemble + k-NN,"20 features (random), best-of-K mimicry",DDoS,100/93/88,93.7,False
+Ensemble + k-NN,"20 features (random), best-of-K mimicry",DoS,99/99/100,99.3,False

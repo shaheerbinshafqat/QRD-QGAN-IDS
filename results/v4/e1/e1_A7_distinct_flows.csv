@@ -1,0 +1,43 @@
+set,flows,distinct (3 decimals),distinct uncontrolled part
+QGAN|0,2000/2000/2000,2000/1999/2000,729/917/859
+GMM|0,736/676/516,716/671/509,337/363/308
+QGAN|1,2000/2000/2000,2000/2000/2000,705/903/869
+GMM|1,736/676/516,718/675/511,339/396/290
+mimicry|Botnet,500/500/500,16/4/1,16/4/1
+mimicry|BruteForce,500/500/500,15/20/15,12/19/14
+mimicry|DDoS,500/500/500,81/175/171,71/166/161
+mimicry|DoS,500/500/500,56/84/66,38/69/51
+"QGAN, no filter",2000/2000/2000,2000/2000/2000,787/904/858
+"QGAN, nearest-neighbour donor",2000/2000/2000,1989/1977/1994,688/619/526
+other 8 features,2000/2000/2000,1987/1997/1985,1000/1046/932
+4 controlled features,2000/2000/2000,1989/1981/2000,982/1069/880
+12 features,2000/2000/2000,2000/2000/2000,685/809/845
+Tuned classical GAN,2000/2000/2000,1998/1994/1998,721/934/824
+Gaussian copula,2000/2000/2000,2000/2000/2000,760/923/867
+QGAN on Botnet flows,1000/1000/1000,999/997/1000,17/7/1
+QGAN on BruteForce flows,1000/1000/1000,1000/997/1000,15/22/17
+QGAN on DDoS flows,1000/1000/1000,998/997/1000,86/267/249
+QGAN on DoS flows,1000/1000/1000,999/1000/1000,56/92/82
+QGAN|0 (repaired),2000/2000/2000,1999/1997/2000,729/917/859
+GMM|0 (repaired),736/676/516,710/670/509,337/363/308
+Tuned classical GAN (repaired),2000/2000/2000,1996/1977/1995,721/934/824
+Gaussian copula (repaired),2000/2000/2000,2000/1999/2000,760/923/867
+"QGAN, no filter (repaired)",2000/2000/2000,2000/2000/2000,787/904/858
+"QGAN, nearest-neighbour donor (repaired)",2000/2000/2000,1976/1977/1993,688/619/526
+QGAN on Botnet flows (repaired),1000/1000/1000,957/965/993,17/7/1
+QGAN on BruteForce flows (repaired),1000/1000/1000,989/990/1000,15/22/17
+QGAN on DDoS flows (repaired),1000/1000/1000,993/989/999,86/267/249
+QGAN on DoS flows (repaired),1000/1000/1000,998/1000/1000,56/92/82
+PGD on the ensemble (repaired),400/400/400,98/137/99,58/93/71
+Table 10 starting flows|Botnet,100/100/100,4/4/1,2/3/1
+PGD on the ensemble (repaired)|Botnet,100/100/100,6/5/1,2/3/1
+all test flows of the split|Botnet,21438/21439/21439,274/99/1,253/96/1
+Table 10 starting flows|BruteForce,100/100/100,28/31/23,7/15/8
+PGD on the ensemble (repaired)|BruteForce,100/100/100,17/22/18,7/15/8
+all test flows of the split|BruteForce,14131/14132/14131,109/152/81,38/39/22
+Table 10 starting flows|DDoS,100/100/100,49/41/45,35/37/41
+PGD on the ensemble (repaired)|DDoS,100/100/100,52/58/56,35/37/41
+all test flows of the split|DDoS,22500/22500/22500,549/784/506,111/770/500
+Table 10 starting flows|DoS,100/100/100,23/53/25,15/38/21
+PGD on the ensemble (repaired)|DoS,100/100/100,23/52/24,15/38/21
+all test flows of the split|DoS,22500/22500/22500,562/821/522,160/313/284
