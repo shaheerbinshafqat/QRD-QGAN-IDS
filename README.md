@@ -185,7 +185,7 @@ Packages: `pennylane` (QGAN notebooks) and `liboqs-python==0.16.0.2` (`R7`, `D4b
 
 ## Licence and archive
 
-The code is released under the MIT licence ([`LICENSE`](LICENSE)). Each release of this repository is archived on Zenodo: all versions, [10.5281/zenodo.25380539](https://doi.org/10.5281/zenodo.25380539); version 2.0, [10.5281/zenodo.25380540](https://doi.org/10.5281/zenodo.25380540).
+The code is released under the MIT licence ([`LICENSE`](LICENSE)). Each release of this repository is archived on Zenodo: all versions, [10.5281/zenodo.25380539](https://doi.org/10.5281/zenodo.25380539); version 2.1, [10.5281/zenodo.25626845](https://doi.org/10.5281/zenodo.25626845); version 2.0, [10.5281/zenodo.25380540](https://doi.org/10.5281/zenodo.25380540).
 
 ## Ethics
 
