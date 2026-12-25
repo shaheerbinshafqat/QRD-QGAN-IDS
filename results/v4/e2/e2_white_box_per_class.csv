@@ -1,0 +1,25 @@
+setting,split,class,E1 evades,E1 robust,E1 undecided,E2 evades,E2 robust,E2 undecided
+A3 | retrained RF | 8 controlled | any value in range,1,Botnet,0,98,2,0,100,0
+A3 | retrained RF | 8 controlled | any value in range,1,BruteForce,0,100,0,0,100,0
+A3 | retrained RF | 8 controlled | any value in range,1,DDoS,1,18,81,1,99,0
+A3 | retrained RF | 8 controlled | any value in range,1,DoS,0,100,0,0,100,0
+A3 | retrained RF | 8 controlled | any value in range,2,Botnet,0,99,1,1,99,0
+A3 | retrained RF | 8 controlled | any value in range,2,BruteForce,0,100,0,0,100,0
+A3 | retrained RF | 8 controlled | any value in range,2,DDoS,0,100,0,0,100,0
+A3 | retrained RF | 8 controlled | any value in range,2,DoS,0,9,91,0,100,0
+A3 | retrained RF | 8 controlled | any value in range,3,Botnet,0,100,0,0,100,0
+A3 | retrained RF | 8 controlled | any value in range,3,BruteForce,0,100,0,0,100,0
+A3 | retrained RF | 8 controlled | any value in range,3,DDoS,0,100,0,0,100,0
+A3 | retrained RF | 8 controlled | any value in range,3,DoS,1,96,3,1,99,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",1,Botnet,0,100,0,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",1,BruteForce,0,100,0,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",1,DDoS,0,99,1,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",1,DoS,0,100,0,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",2,Botnet,0,99,1,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",2,BruteForce,0,100,0,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",2,DDoS,0,100,0,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",2,DoS,0,12,88,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",3,Botnet,0,100,0,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",3,BruteForce,0,100,0,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",3,DDoS,0,100,0,0,100,0
+"A3 | retrained RF | 8 controlled | in range, consistent with the rules",3,DoS,1,97,2,1,99,0

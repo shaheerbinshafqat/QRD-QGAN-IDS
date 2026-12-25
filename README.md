@@ -35,7 +35,7 @@ The grouped splits hold out whole benign capture days and attack time blocks (3 
 - **Other ways of building the attack.** 0% for: no fidelity filter, QGAN values written into real attack flows, the tuned classical GAN, the Gaussian copula, 12 controlled features (`d3`, Part A).
 - **Weakest constructions.** The nearest-neighbour donor gives 0.4% and eight other controlled features give 8.1% (`d3`, Part A).
 - **Black-box attacks, 300 queries.** Score-based and label-only search, and best-of-K mimicry, all give 0% (`d2`).
-- **Exact white-box attack (MILP of Kantchelian et al., 2016)** on the 8 controlled features, 1,200 real attack flows (100 per class and split), 120 s per flow: 2 flows evade (0.2%), 85.0% are proven robust, 14.8% are undecided at the time limit. With values consistent with the rules: 1 flow (0.1%), 92.2% proven robust (`e1`, Part G).
+- **Exact white-box attack (MILP of Kantchelian et al., 2016)** on the 8 controlled features, 1,200 real attack flows (100 per class and split): 3 flows evade (one DDoS flow in split 1, one Botnet flow in split 2, one DoS flow in split 3) and the other 1,197 are proven robust. With values consistent with the rules: 1 flow evades, 1,199 are proven robust. With 120 s per flow, 14.8% (rules: 7.7%) were undecided; solving them again with 600 s and then 1,800 s decided every flow (`e1`, Part G; `e2`).
 - **Attacker-shapeable features only** (the 10–11 forward-direction and duration features an attacker can change on a real network, after Apruzzese et al. 2020): black-box evasion 0%; white-box 5.5% (66% of the DDoS flows of one split, none elsewhere) (`e1`, Parts F and G).
 - **Gradient attack (PGD).** PGD transferred from the ensemble gives 0% (`d3`, Part B).
 - **Unseen attack tools.** Detection rates: GoldenEye 100%, XSS 99.1%, Slowloris 69.2%, web brute force 49.5%.
@@ -91,11 +91,12 @@ notebooks/audit/     R0, R0b, R0c: audit of the first data version (found the ti
 notebooks/v2/        P1–P2b: rebuilt, session-balanced data; R2–R12: random-split experiments; R7: signing keys and liboqs build
 notebooks/v3/        A1–A3, B1–B5: random-split analyses; C1–C2: grouped splits; Z: split IDs and hash manifest
 notebooks/v4/        D1–D4b: the proposed defense on the grouped splits, attacks against it, provenance layer;
-                     E1: exact white-box attack, feature importance, distinct flows, throughput
+                     E1: exact white-box attack, feature importance, distinct flows, throughput;
+                     E2: the flows E1 left undecided, solved again with 600 s and 1,800 s per flow
 results/v2/          result files of R4, R5, R8–R12
 results/v3/          result files of A1–C2; release/: split flow IDs, per-split feature lists, hash manifest
 results/v4/          result files of D1–D4b; provenance/: signed manifest (v4) and decision configurations;
-                     e1/: result files of E1
+                     e1/, e2/: result files of E1 and E2
 ```
 
 Notebook outputs are cleared. Every number above comes from the JSON/CSV files in `results/`.
@@ -114,6 +115,7 @@ Notebook outputs are cleared. Every number above comes from the JSON/CSV files i
 | Proposed defense: all constructions and generators, anomaly detectors, more controlled features, PGD transfer, 0.1% / 0.01% budgets, throughput, poisoning | `v4/D3` | `results/v4/d3_*.csv`, `d3_results.json` |
 | Three QGAN seeds per split, cross-seed retraining, ensemble seeds | `v4/D4a`, `v4/D4b` (Part S) | `results/v4/d4_S_*.csv` |
 | Exact white-box attack (8, 12, 16 features; shapeable features; surrogate-chosen features), per class and split | `v4/E1` (Part G) | `results/v4/e1/e1_A3_white_box_milp.csv` |
+| Exact white-box attack on the 8 controlled features with longer time limits (rows 1–2 of the white-box table) | `v4/E2` | `results/v4/e2/e2_white_box_per_class.csv`, `e2_undecided_flows.csv`, `e2_results.json` |
 | Permutation importance, attacker-shapeable features, surrogate-forest attack | `v4/E1` (Part F) | `results/v4/e1/e1_A4_importance.csv`, `e1_results.json` |
 | Distinct flows per attack set, per-split Table 10 values, held-out tools, matched realised FPR, mimicry pools, plain OR retrained forest | `v4/E1` (Part E) | `results/v4/e1/e1_A7_*`, `e1_C1_*`, `e1_C2_*`, `e1_C3_*`, `e1_A2_*` |
 | Throughput on one CPU | `v4/E1` (Part H) | `results/v4/e1/e1_results.json` |
@@ -135,7 +137,7 @@ All notebooks run on Google Colab with Google Drive mounted.
    - Run `pipeline/01–03` (feature lists), then `v2/P1` and `v2/P2` (rebuilt data and splits). `audit/R0`, `R0b` and `R0c` need the first data version; they are included as the record of the audit.
 2. **Random split.** Run `v2/R2` (QGAN, 5 seeds), then `R3`, then `R4`, `R5`, `R8`–`R12`, then `v3/A1`–`B5`.
    - Order within `v3`: B1b before B3; B3 before B2 and B4; B4 before B4b and B5.
-3. **Grouped splits.** `v3/C1` → `v3/C2` → `v4/D1`, `v4/D2` → `v4/D3` → `v4/D4a` → `v4/D4b` → `v4/E1`.
+3. **Grouped splits.** `v3/C1` → `v3/C2` → `v4/D1`, `v4/D2` → `v4/D3` → `v4/D4a` → `v4/D4b` → `v4/E1` → `v4/E2`.
    - `D4b` needs Cell 1 of `v2/R7`, which builds liboqs once and creates the signing and node key pairs in `revision2/r7/keys/`.
 
 | Notebook | Hardware | Time |
@@ -148,6 +150,7 @@ All notebooks run on Google Colab with Google Drive mounted.
 | `v4/D4a` | CPU | ~1 h per QGAN, 6 QGANs |
 | `v4/D4b` | T4 GPU | ~1–1.5 h |
 | `v4/E1` | CPU | Parts E, F, H: ~4–5 h; Part G: ~20–25 h, several sessions |
+| `v4/E2` | CPU | ~15 h, 2–3 sessions |
 
 Outputs go to `QRD_QGAN_IDS/revision2/` (`v2` notebooks), `revision2/v3/` (`v3` notebooks) and `revision2/v4/` (`v4` notebooks).
 
