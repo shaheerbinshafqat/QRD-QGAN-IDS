@@ -35,7 +35,7 @@ The grouped splits hold out whole benign capture days and attack time blocks (3 
 - **Other ways of building the attack.** 0% for: no fidelity filter, QGAN values written into real attack flows, the tuned classical GAN, the Gaussian copula, 12 controlled features (`d3`, Part A).
 - **Weakest constructions.** The nearest-neighbour donor gives 0.4% and eight other controlled features give 8.1% (`d3`, Part A).
 - **Black-box attacks, 300 queries.** Score-based and label-only search, and best-of-K mimicry, all give 0% (`d2`).
-- **Exact white-box attack (MILP of Kantchelian et al., 2016)** on the 8 controlled features, 1,200 real attack flows (100 per class and split): 3 flows evade (one DDoS flow in split 1, one Botnet flow in split 2, one DoS flow in split 3) and the other 1,197 are proven robust. With values consistent with the rules: 1 flow evades, 1,199 are proven robust. With 120 s per flow, 14.8% (rules: 7.7%) were undecided; solving them again with 600 s and then 1,800 s decided every flow (`e1`, Part G; `e2`).
+- **Exact white-box attack (MILP of Kantchelian et al., 2016)** on the 8 controlled features, 1,200 real attack flows (100 per class and split): 3 flows evade (one DDoS flow in split 1, one Botnet flow in split 2, one DoS flow in split 3) and the other 1,197 are proven robust. The 1,200 start flows hold 327 distinct vectors (three decimals); 3 of them evade (0.9%). With values consistent with the rules: 1 flow evades, 1,199 are proven robust. With 120 s per flow, 14.8% (rules: 7.7%) were undecided; solving them again with 600 s and then 1,800 s decided every flow (`e1`, Part G; `e2`).
 - **Attacker-shapeable features only** (the 10–11 forward-direction and duration features an attacker can change on a real network, after Apruzzese et al. 2020): black-box evasion 0%; white-box 5.5% (66% of the DDoS flows of one split, none elsewhere) (`e1`, Parts F and G).
 - **Gradient attack (PGD).** PGD transferred from the ensemble gives 0% (`d3`, Part B).
 - **Unseen attack tools.** Detection rates: GoldenEye 100%, XSS 99.1%, Slowloris 69.2%, web brute force 49.5%.
@@ -92,7 +92,8 @@ notebooks/v2/        P1–P2b: rebuilt, session-balanced data; R2–R12: random-
 notebooks/v3/        A1–A3, B1–B5: random-split analyses; C1–C2: grouped splits; Z: split IDs and hash manifest
 notebooks/v4/        D1–D4b: the proposed defense on the grouped splits, attacks against it, provenance layer;
                      E1: exact white-box attack, feature importance, distinct flows, throughput;
-                     E2: the flows E1 left undecided, solved again with 600 s and 1,800 s per flow
+                     E2: the flows E1 left undecided, solved again with 600 s and 1,800 s per flow,
+                     and the white-box results per distinct vector
 results/v2/          result files of R4, R5, R8–R12
 results/v3/          result files of A1–C2; release/: split flow IDs, per-split feature lists, hash manifest
 results/v4/          result files of D1–D4b; provenance/: signed manifest (v4) and decision configurations;
@@ -116,6 +117,7 @@ Notebook outputs are cleared. Every number above comes from the JSON/CSV files i
 | Three QGAN seeds per split, cross-seed retraining, ensemble seeds | `v4/D4a`, `v4/D4b` (Part S) | `results/v4/d4_S_*.csv` |
 | Exact white-box attack (8, 12, 16 features; shapeable features; surrogate-chosen features), per class and split | `v4/E1` (Part G) | `results/v4/e1/e1_A3_white_box_milp.csv` |
 | Exact white-box attack on the 8 controlled features with longer time limits (rows 1–2 of the white-box table) | `v4/E2` | `results/v4/e2/e2_white_box_per_class.csv`, `e2_undecided_flows.csv`, `e2_results.json` |
+| Every row of the white-box table per flow and per distinct vector | `v4/E2` (Cell 9) | `results/v4/e2/e2_distinct_vectors.csv` |
 | Permutation importance, attacker-shapeable features, surrogate-forest attack | `v4/E1` (Part F) | `results/v4/e1/e1_A4_importance.csv`, `e1_results.json` |
 | Distinct flows per attack set, per-split Table 10 values, held-out tools, matched realised FPR, mimicry pools, plain OR retrained forest | `v4/E1` (Part E) | `results/v4/e1/e1_A7_*`, `e1_C1_*`, `e1_C2_*`, `e1_C3_*`, `e1_A2_*` |
 | Throughput on one CPU | `v4/E1` (Part H) | `results/v4/e1/e1_results.json` |
