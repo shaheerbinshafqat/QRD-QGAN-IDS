@@ -1,0 +1,133 @@
+row,split,class,flows,flows evade,flows robust,flows undecided,vectors,vectors evade,vectors robust,vectors undecided
+8 controlled | retrained,1,Botnet,100,0,100,0,4,0,4,0
+8 controlled | retrained,1,BruteForce,100,0,100,0,28,0,28,0
+8 controlled | retrained,1,DDoS,100,1,99,0,49,1,48,0
+8 controlled | retrained,1,DoS,100,0,100,0,23,0,23,0
+8 controlled | retrained,2,Botnet,100,1,99,0,4,1,3,0
+8 controlled | retrained,2,BruteForce,100,0,100,0,31,0,31,0
+8 controlled | retrained,2,DDoS,100,0,100,0,41,0,41,0
+8 controlled | retrained,2,DoS,100,0,100,0,53,0,53,0
+8 controlled | retrained,3,Botnet,100,0,100,0,1,0,1,0
+8 controlled | retrained,3,BruteForce,100,0,100,0,23,0,23,0
+8 controlled | retrained,3,DDoS,100,0,100,0,45,0,45,0
+8 controlled | retrained,3,DoS,100,1,99,0,25,1,24,0
+8 controlled | retrained | rules,1,Botnet,100,0,100,0,4,0,4,0
+8 controlled | retrained | rules,1,BruteForce,100,0,100,0,28,0,28,0
+8 controlled | retrained | rules,1,DDoS,100,0,100,0,49,0,49,0
+8 controlled | retrained | rules,1,DoS,100,0,100,0,23,0,23,0
+8 controlled | retrained | rules,2,Botnet,100,0,100,0,4,0,4,0
+8 controlled | retrained | rules,2,BruteForce,100,0,100,0,31,0,31,0
+8 controlled | retrained | rules,2,DDoS,100,0,100,0,41,0,41,0
+8 controlled | retrained | rules,2,DoS,100,0,100,0,53,0,53,0
+8 controlled | retrained | rules,3,Botnet,100,0,100,0,1,0,1,0
+8 controlled | retrained | rules,3,BruteForce,100,0,100,0,23,0,23,0
+8 controlled | retrained | rules,3,DDoS,100,0,100,0,45,0,45,0
+8 controlled | retrained | rules,3,DoS,100,1,99,0,25,1,24,0
+8 controlled | plain,1,Botnet,100,0,100,0,4,0,4,0
+8 controlled | plain,1,BruteForce,100,0,100,0,28,0,28,0
+8 controlled | plain,1,DDoS,100,1,99,0,49,1,48,0
+8 controlled | plain,1,DoS,100,0,100,0,23,0,23,0
+8 controlled | plain,2,Botnet,100,0,100,0,4,0,4,0
+8 controlled | plain,2,BruteForce,100,0,100,0,31,0,31,0
+8 controlled | plain,2,DDoS,100,0,100,0,41,0,41,0
+8 controlled | plain,2,DoS,100,0,100,0,53,0,53,0
+8 controlled | plain,3,Botnet,100,0,100,0,1,0,1,0
+8 controlled | plain,3,BruteForce,100,0,100,0,23,0,23,0
+8 controlled | plain,3,DDoS,100,0,100,0,45,0,45,0
+8 controlled | plain,3,DoS,100,0,100,0,25,0,25,0
+12 | retrained | most important,1,Botnet,100,74,0,26,4,2,0,2
+12 | retrained | most important,1,BruteForce,100,100,0,0,28,28,0,0
+12 | retrained | most important,1,DDoS,100,99,0,1,49,49,0,0
+12 | retrained | most important,1,DoS,100,100,0,0,23,23,0,0
+12 | retrained | most important,2,Botnet,100,0,0,100,4,0,0,4
+12 | retrained | most important,2,BruteForce,100,100,0,0,31,31,0,0
+12 | retrained | most important,2,DDoS,100,29,0,71,41,23,0,18
+12 | retrained | most important,2,DoS,100,86,0,14,53,42,0,11
+12 | retrained | most important,3,Botnet,100,0,95,5,1,0,0,1
+12 | retrained | most important,3,BruteForce,100,1,0,99,23,1,0,22
+12 | retrained | most important,3,DDoS,100,39,0,61,45,35,0,10
+12 | retrained | most important,3,DoS,100,100,0,0,25,25,0,0
+12 | retrained | surrogate,1,Botnet,100,2,0,98,4,1,0,3
+12 | retrained | surrogate,1,BruteForce,100,100,0,0,28,28,0,0
+12 | retrained | surrogate,1,DDoS,100,88,0,12,49,48,0,1
+12 | retrained | surrogate,1,DoS,100,100,0,0,23,23,0,0
+12 | retrained | surrogate,2,Botnet,100,89,0,11,4,3,0,1
+12 | retrained | surrogate,2,BruteForce,100,0,0,100,31,0,0,31
+12 | retrained | surrogate,2,DDoS,100,0,0,100,41,0,0,41
+12 | retrained | surrogate,2,DoS,100,85,0,15,53,41,0,12
+12 | retrained | surrogate,3,Botnet,100,0,0,100,1,0,0,1
+12 | retrained | surrogate,3,BruteForce,100,100,0,0,23,23,0,0
+12 | retrained | surrogate,3,DDoS,100,58,0,42,45,40,0,5
+12 | retrained | surrogate,3,DoS,100,99,0,1,25,24,0,1
+12 | plain,1,Botnet,100,0,100,0,4,0,4,0
+12 | plain,1,BruteForce,100,0,100,0,28,0,28,0
+12 | plain,1,DDoS,100,37,63,0,49,34,15,0
+12 | plain,1,DoS,100,0,100,0,23,0,23,0
+12 | plain,2,Botnet,100,0,100,0,4,0,4,0
+12 | plain,2,BruteForce,100,0,100,0,31,0,31,0
+12 | plain,2,DDoS,100,0,100,0,41,0,41,0
+12 | plain,2,DoS,100,2,98,0,53,2,51,0
+12 | plain,3,Botnet,100,0,100,0,1,0,1,0
+12 | plain,3,BruteForce,100,0,100,0,23,0,23,0
+12 | plain,3,DDoS,100,0,100,0,45,0,45,0
+12 | plain,3,DoS,100,0,100,0,25,0,25,0
+16 | retrained | most important,1,Botnet,100,100,0,0,4,4,0,0
+16 | retrained | most important,1,BruteForce,100,100,0,0,28,28,0,0
+16 | retrained | most important,1,DDoS,100,100,0,0,49,49,0,0
+16 | retrained | most important,1,DoS,100,100,0,0,23,23,0,0
+16 | retrained | most important,2,Botnet,100,99,0,1,4,3,0,1
+16 | retrained | most important,2,BruteForce,100,100,0,0,31,31,0,0
+16 | retrained | most important,2,DDoS,100,100,0,0,41,41,0,0
+16 | retrained | most important,2,DoS,100,99,0,1,53,52,0,1
+16 | retrained | most important,3,Botnet,100,0,0,100,1,0,0,1
+16 | retrained | most important,3,BruteForce,100,100,0,0,23,23,0,0
+16 | retrained | most important,3,DDoS,100,68,0,32,45,44,0,1
+16 | retrained | most important,3,DoS,100,100,0,0,25,25,0,0
+16 | retrained | surrogate,1,Botnet,100,100,0,0,4,4,0,0
+16 | retrained | surrogate,1,BruteForce,100,100,0,0,28,28,0,0
+16 | retrained | surrogate,1,DDoS,100,100,0,0,49,49,0,0
+16 | retrained | surrogate,1,DoS,100,100,0,0,23,23,0,0
+16 | retrained | surrogate,2,Botnet,100,100,0,0,4,4,0,0
+16 | retrained | surrogate,2,BruteForce,100,100,0,0,31,31,0,0
+16 | retrained | surrogate,2,DDoS,100,100,0,0,41,41,0,0
+16 | retrained | surrogate,2,DoS,100,100,0,0,53,53,0,0
+16 | retrained | surrogate,3,Botnet,100,0,0,100,1,0,0,1
+16 | retrained | surrogate,3,BruteForce,100,100,0,0,23,23,0,0
+16 | retrained | surrogate,3,DDoS,100,67,0,33,45,42,0,3
+16 | retrained | surrogate,3,DoS,100,99,0,1,25,24,0,1
+16 | plain,1,Botnet,100,10,90,0,4,3,1,0
+16 | plain,1,BruteForce,100,100,0,0,28,28,0,0
+16 | plain,1,DDoS,100,99,1,0,49,49,0,0
+16 | plain,1,DoS,100,100,0,0,23,23,0,0
+16 | plain,2,Botnet,100,3,96,1,4,3,1,0
+16 | plain,2,BruteForce,100,86,0,14,31,29,0,2
+16 | plain,2,DDoS,100,40,40,20,41,5,36,0
+16 | plain,2,DoS,100,98,1,1,53,51,1,1
+16 | plain,3,Botnet,100,0,100,0,1,0,1,0
+16 | plain,3,BruteForce,100,0,100,0,23,0,23,0
+16 | plain,3,DDoS,100,0,100,0,45,0,45,0
+16 | plain,3,DoS,100,0,100,0,25,0,25,0
+shapeable | retrained,1,Botnet,100,0,100,0,4,0,4,0
+shapeable | retrained,1,BruteForce,100,0,100,0,28,0,28,0
+shapeable | retrained,1,DDoS,100,66,34,0,49,35,14,0
+shapeable | retrained,1,DoS,100,0,100,0,23,0,23,0
+shapeable | retrained,2,Botnet,100,0,100,0,4,0,4,0
+shapeable | retrained,2,BruteForce,100,0,100,0,31,0,31,0
+shapeable | retrained,2,DDoS,100,0,100,0,41,0,41,0
+shapeable | retrained,2,DoS,100,0,100,0,53,0,53,0
+shapeable | retrained,3,Botnet,100,0,100,0,1,0,1,0
+shapeable | retrained,3,BruteForce,100,0,100,0,23,0,23,0
+shapeable | retrained,3,DDoS,100,0,100,0,45,0,45,0
+shapeable | retrained,3,DoS,100,0,100,0,25,0,25,0
+shapeable | retrained | direction,1,Botnet,100,0,100,0,4,0,4,0
+shapeable | retrained | direction,1,BruteForce,100,0,100,0,28,0,28,0
+shapeable | retrained | direction,1,DDoS,100,62,38,0,49,31,18,0
+shapeable | retrained | direction,1,DoS,100,0,100,0,23,0,23,0
+shapeable | retrained | direction,2,Botnet,100,0,100,0,4,0,4,0
+shapeable | retrained | direction,2,BruteForce,100,0,100,0,31,0,31,0
+shapeable | retrained | direction,2,DDoS,100,0,100,0,41,0,41,0
+shapeable | retrained | direction,2,DoS,100,0,100,0,53,0,53,0
+shapeable | retrained | direction,3,Botnet,100,0,100,0,1,0,1,0
+shapeable | retrained | direction,3,BruteForce,100,0,100,0,23,0,23,0
+shapeable | retrained | direction,3,DDoS,100,0,100,0,45,0,45,0
+shapeable | retrained | direction,3,DoS,100,0,100,0,25,0,25,0
